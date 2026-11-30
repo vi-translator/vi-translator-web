@@ -48,7 +48,7 @@
         translation service you choose (below).</p>
       <p>Earlier versions had a <em>Help improve translations</em> feature that sent the English lines
         read on screen (subtitles, instructions, captions) to vitranslator.app. That feature is gone.
-        The lines collected before are kept on the server to build translations, stored only with a
+        The lines collected before are kept, offline, to build translations, stored only with a
         one-way hash of a random install ID: no readable install ID and no names.</p>
 
       <h3>Translation services you choose</h3>
@@ -61,8 +61,8 @@
 
       <h3>Updates and game data</h3>
       <p>The app checks GitHub about once an hour for a new version, and downloads game information
-        and translation data from vitranslator.app. These requests carry no personal data; like any
-        web request, they reveal your IP address to the server that answers.</p>
+        and translation data from vitranslator.app. These are plain file downloads that carry no personal
+        data; like any web request, they reveal your IP address to the host that answers (GitHub, below).</p>
 
       <h3>Phone and OBS pages</h3>
       <p>If you turn on the phone page or the OBS overlay, the app serves the translations on your
@@ -101,20 +101,20 @@
         the TV in the desktop or phone app, erases the pairing.</p>
 
       <h2>This website</h2>
-      <p>vitranslator.app sets no cookies and runs no analytics. It is served through Cloudflare, which
-        processes requests (including IP addresses) to deliver and protect the site, under
-        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.</p>
+      <p>vitranslator.app, and the game and translation data the apps download from it, are static
+        files hosted on GitHub Pages. There is no server of ours behind it. The site sets no cookies and
+        runs no analytics. GitHub processes requests (including IP addresses) to deliver the site, under the
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub
+        General Privacy Statement</a>.</p>
 
-      <h2>What the server keeps, and for how long</h2>
+      <h2>What we keep, and for how long</h2>
       <ul>
         <li><strong>Game lines</strong> collected by <em>Help improve translations</em> before version
-          1.3.1: kept to build and review translations. They are game text, not personal data. No new
+          1.3.1: kept offline to build and review translations. They are game text, not personal data. No new
           lines are collected.</li>
         <li><strong>Install ID hashes</strong>: kept with those lines. No readable install IDs and no
           names are stored.</li>
-        <li><strong>IP addresses</strong>: used in memory only, to limit how many requests one address
-          can make per hour; never stored in the database. The web server's standard access logs, which
-          include IP addresses, are deleted after 14 days.</li>
+        <li><strong>IP addresses</strong>: we receive none; only GitHub sees them, as the host of the site.</li>
       </ul>
 
       <h2>Children</h2>
@@ -126,7 +126,7 @@
         <li>Everything the apps store stays on your devices: the phone and TV apps' data goes when you
           uninstall them (or with <em>Clear storage</em> in Android's app settings), and the desktop app's data is in its folders (<em>Documents\VI Translator</em>, <em>Pictures\VI Translator</em>
           and the app's settings folder), which you can delete.</li>
-        <li>Because the server stores no name, email or readable install ID, it can't tell which lines
+        <li>Because we keep no name, email or readable install ID, it can't tell which lines
           are yours. For any question or request, open an issue on
           <a href="https://github.com/vi-translator/vi-translator-desktop/issues">GitHub</a>.</li>
       </ul>

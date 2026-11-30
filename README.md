@@ -31,9 +31,12 @@ npm run build:any    # dist/: the languages that have their text so far
 
 ## Deploy
 
-The server serves `dist/` from `/var/www/vitranslator.app`, and sends `/v1/` (the API) and
-`/q/health` to the backend. The nginx site is kept in the backend repo
-(`deploy/nginx-vitranslator.app`).
+GitHub Pages (`.github/workflows/pages.yml`), on every push to `main`. The site is `dist/`, plus,
+under `/v1/`, the translation packs and layouts the apps download: the files on the `v1-data`
+branch, which the private `vi-translator-packs` repo's `tools/vtpacks.py publish` builds, pushes and
+deploys. There is no server.
+
+The old `/en/` address (English moved to `/`) and any missing page lead home (`404.html`).
 
 ## Screenshots
 

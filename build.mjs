@@ -127,10 +127,19 @@ ${items}
 }
 
 // the privacy policy (English only), at /privacy/
-const UPDATED = "21 November 2026";
+const UPDATED = "1 December 2026";
 mkdirSync("dist/privacy", { recursive: true });
 writeFileSync("dist/privacy/index.html", versioned(readFileSync("src/privacy.html", "utf8")
   .replace(/\{\{build\}\}/g, build).replace(/\{\{updated\}\}/g, UPDATED)));
+
+// GitHub Pages: the domain, and English's old address /en/ (it moved to /) sent home
+writeFileSync("dist/CNAME", "vitranslator.app\n");
+mkdirSync("dist/en", { recursive: true });
+const home = `<!doctype html><meta charset="utf-8"><title>VI Translator</title><link rel="canonical" href="${SITE}/"><meta http-equiv="refresh" content="0; url=/"><script>location.replace("/")</script><a href="/">VI Translator</a>\n`;
+writeFileSync("dist/en/index.html", home);
+// (any other missing page, /en/… included: home as well)
+writeFileSync("dist/404.html", home);
+writeFileSync("dist/.nojekyll", "");
 
 // for search engines: every language's page
 writeFileSync("dist/sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

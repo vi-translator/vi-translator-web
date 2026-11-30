@@ -1,0 +1,54 @@
+# vitranslator.app on GitHub Pages: the website (build.mjs) and, under /v1/, the translation packs and
+# layouts the apps download: the files on the v1-data branch, which the private
+# vi-translator/vi-translator-packs repo's `tools/vtpacks.py publish` builds and pushes (it then runs
+# this workflow). Runs on every push to main too.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          ref: v1-data
+          path: v1-data
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Website
+        run: node build.mjs --strict
+
+      - name: Packs and layouts (/v1)
+        run: cp -r v1-data/v1 dist/v1
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

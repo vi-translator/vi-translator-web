@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "areas": [
+    {
+      "id": "instructions",
+      "font_family": "Tajawal",
+      "style": {
+        "bold": true
+      }
+    },
+    {
+      "id": "help",
+      "font_family": "Tajawal",
+      "style": {
+        "bold": false
+      },
+      "h": 0.3
+    }
+  ]
+}

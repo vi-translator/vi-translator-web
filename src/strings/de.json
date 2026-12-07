@@ -223,6 +223,7 @@
   "sponsor_title": "Unterstütze VI Translator",
   "sponsor_text": "VI Translator ist kostenlos und Open Source, entwickelt von einer einzigen Person. Wenn es dir hilft, deine Spiele in deiner Sprache zu genießen, kannst du es über GitHub Sponsors unterstützen und neue Funktionen, Übersetzungen und Spiele möglich machen.",
   "sponsor_button": "Auf GitHub sponsern",
+  "sponsor_button_paypal": "Auf PayPal sponsern",
   "sponsor_button_creators": "Auf Creators sponsern",
   "footer_sponsor": "Sponsern"
 }

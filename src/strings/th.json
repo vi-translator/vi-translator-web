@@ -223,5 +223,6 @@
   "sponsor_title": "สนับสนุน VI Translator",
   "sponsor_text": "VI Translator ใช้งานฟรีและเป็นโอเพนซอร์ส พัฒนาโดยนักพัฒนาเพียงคนเดียว หากช่วยให้คุณสนุกกับเกมในภาษาของคุณ คุณสามารถสนับสนุนได้ทาง GitHub Sponsors เพื่อช่วยให้มีฟีเจอร์ คำแปล และเกมใหม่ ๆ",
   "sponsor_button": "สนับสนุนบน GitHub",
+  "sponsor_button_creators": "สนับสนุนบน Creators",
   "footer_sponsor": "สนับสนุน"
 }

@@ -196,6 +196,9 @@ a.dl:hover { text-decoration: none; border-color: var(--pink); transform: transl
 .faq details[open] summary::after { content: "−"; }
 .faq details p { color: var(--muted); padding-bottom: 20px; }
 
+.sponsor .wrap { text-align: center; }
+.sponsor .btn { margin-top: 8px; }
+.sponsor .btn span { color: var(--pink); }
 .cta { padding: 110px 0; text-align: center; position: relative; overflow: hidden;
   background: radial-gradient(50% 70% at 50% 100%, rgba(255, 90, 165, .25), transparent 70%), var(--bg); }
 .cta .wrap { display: flex; flex-direction: column; align-items: center; gap: 28px; }

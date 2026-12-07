@@ -219,5 +219,9 @@
   "guide_4": "電腦 + 螢幕",
   "guide_5": "電腦 + 電視應用程式",
   "guide_6": "電腦 + 任何電視",
-  "guide_7": "實況與通話"
+  "guide_7": "實況與通話",
+  "sponsor_title": "支持 VI Translator",
+  "sponsor_text": "VI Translator 免費且開源，由一位開發者獨立製作。如果它讓你能用自己的語言享受遊戲，歡迎在 GitHub Sponsors 上支持它，幫助帶來新功能、新翻譯和新遊戲。",
+  "sponsor_button": "在 GitHub 上贊助",
+  "footer_sponsor": "贊助"
 }

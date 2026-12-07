@@ -219,5 +219,9 @@
   "guide_4": "PC + monitör",
   "guide_5": "PC + TV uygulaması",
   "guide_6": "PC + herhangi bir TV",
-  "guide_7": "Yayın ve görüşmeler"
+  "guide_7": "Yayın ve görüşmeler",
+  "sponsor_title": "VI Translator'a destek ol",
+  "sponsor_text": "VI Translator ücretsiz ve açık kaynaklıdır, tek bir geliştirici tarafından yapılıyor. Oyunlarını kendi dilinde oynamana yardımcı oluyorsa, GitHub Sponsors üzerinden destek olabilir ve yeni özellikler, çeviriler ve oyunlar gelmesine katkıda bulunabilirsin.",
+  "sponsor_button": "GitHub'da sponsor ol",
+  "footer_sponsor": "Sponsor ol"
 }

@@ -219,5 +219,9 @@
   "guide_4": "PC + monitor",
   "guide_5": "PC + aplikace pro TV",
   "guide_6": "PC + jakákoli TV",
-  "guide_7": "Streamování a hovory"
+  "guide_7": "Streamování a hovory",
+  "sponsor_title": "Podpořte VI Translator",
+  "sponsor_text": "VI Translator je zdarma a open source a vyvíjí ho jediný vývojář. Pokud vám pomáhá užívat si hry ve vašem jazyce, můžete ho podpořit přes GitHub Sponsors a pomoci k novým funkcím, překladům a hrám.",
+  "sponsor_button": "Sponzorovat na GitHubu",
+  "footer_sponsor": "Sponzorovat"
 }

@@ -219,5 +219,9 @@
   "guide_4": "PC + monitor",
   "guide_5": "PC + TV app",
   "guide_6": "PC + kahit anong TV",
-  "guide_7": "Streaming at mga tawag"
+  "guide_7": "Streaming at mga tawag",
+  "sponsor_title": "Suportahan ang VI Translator",
+  "sponsor_text": "Libre at open source ang VI Translator, gawa ng iisang developer. Kung natutulungan ka nitong ma-enjoy ang mga laro sa sarili mong wika, puwede mo itong suportahan sa GitHub Sponsors at tumulong magdala ng mga bagong feature, pagsasalin at laro.",
+  "sponsor_button": "Mag-sponsor sa GitHub",
+  "footer_sponsor": "Mag-sponsor"
 }

@@ -219,5 +219,9 @@
   "guide_4": "PC + 모니터",
   "guide_5": "PC + TV 앱",
   "guide_6": "PC + 어떤 TV든",
-  "guide_7": "방송과 통화"
+  "guide_7": "방송과 통화",
+  "sponsor_title": "VI Translator 후원하기",
+  "sponsor_text": "VI Translator는 무료 오픈 소스이며 개발자 한 명이 만들고 있습니다. 내 언어로 게임을 즐기는 데 도움이 된다면 GitHub Sponsors에서 후원해 새로운 기능, 번역, 게임 지원을 도와주세요.",
+  "sponsor_button": "GitHub에서 후원하기",
+  "footer_sponsor": "후원"
 }

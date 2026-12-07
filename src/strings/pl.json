@@ -219,5 +219,9 @@
   "guide_4": "PC + monitor",
   "guide_5": "PC + aplikacja na TV",
   "guide_6": "PC + dowolny telewizor",
-  "guide_7": "Streaming i rozmowy"
+  "guide_7": "Streaming i rozmowy",
+  "sponsor_title": "Wesprzyj VI Translator",
+  "sponsor_text": "VI Translator jest darmowy i open source, tworzony przez jednego programistę. Jeśli pomaga ci cieszyć się grami w twoim języku, możesz wesprzeć go w GitHub Sponsors i pomóc w nowych funkcjach, tłumaczeniach i grach.",
+  "sponsor_button": "Wesprzyj na GitHubie",
+  "footer_sponsor": "Wesprzyj"
 }

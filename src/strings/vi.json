@@ -219,5 +219,9 @@
   "guide_4": "PC + màn hình",
   "guide_5": "PC + ứng dụng TV",
   "guide_6": "PC + TV bất kỳ",
-  "guide_7": "Stream và gọi"
+  "guide_7": "Stream và gọi",
+  "sponsor_title": "Ủng hộ VI Translator",
+  "sponsor_text": "VI Translator miễn phí và mã nguồn mở, do một nhà phát triển làm ra. Nếu ứng dụng giúp bạn chơi game bằng ngôn ngữ của mình, bạn có thể ủng hộ qua GitHub Sponsors để có thêm tính năng, bản dịch và game mới.",
+  "sponsor_button": "Tài trợ trên GitHub",
+  "footer_sponsor": "Tài trợ"
 }

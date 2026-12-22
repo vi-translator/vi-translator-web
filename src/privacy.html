@@ -27,7 +27,7 @@
 
       <p>VI Translator is a free, open-source app that reads a game's subtitles and shows them
         translated. This page covers the desktop app (Windows, macOS, Linux), the Android phone app, the TV
-        apps (Android TV, LG webOS, Samsung Tizen) and this website. There are no accounts, no ads and no trackers.</p>
+        apps (Android TV, LG webOS, Samsung Tizen) and this website. There are no accounts and no ads.</p>
 
       <h2>In short</h2>
       <ul>
@@ -36,7 +36,9 @@
         <li>The desktop app sends us nothing about you or what you play. Since version 1.3.1 it sends
           no game lines: it only downloads translations from us and new versions from GitHub.</li>
         <li>The phone app sends us nothing about you or what you play either. It talks to your console,
-          to Sony or Microsoft when you sign in to play remotely, and to the translation service you choose.</li>
+          to Sony or Microsoft when you sign in to play remotely, and to the translation service you choose.
+          Google's ML Kit, which reads and translates text inside the app, sends Google some diagnostics
+          (<a href="#ml-kit">below</a>).</li>
         <li>The TV apps only talk to your own computer or phone, on your home network.</li>
         <li>We don't sell or share data, and we don't use it for advertising.</li>
       </ul>
@@ -90,6 +92,16 @@
         GitHub checks GitHub about every 6 hours for a new version (the Google Play version is updated by
         Google Play). The translations go to the TV apps you connect, and to the live page if you share it,
         on your home network only.</p>
+      <h3 id="ml-kit">Google ML Kit</h3>
+      <p>The phone app reads the game's text, and translates it offline, with Google's ML Kit. This happens on
+        the phone: Google says ML Kit doesn't send it the pictures or the text. ML Kit downloads its offline
+        translation languages from Google, and sends Google diagnostics and usage data: the phone's
+        manufacturer, model and Android version, the app's name and version, an ID made for this installation
+        (not meant to identify you or your phone), the languages chosen, and technical figures such as speed,
+        sizes and error codes. Google uses them for diagnostics and usage analytics, under the
+        <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; Google lists them on its
+        <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data page</a>. We don't
+        receive any of it.</p>
 
       <h2>TV apps</h2>
       <p>The Android TV, LG webOS and Samsung Tizen apps show the translations your computer sends

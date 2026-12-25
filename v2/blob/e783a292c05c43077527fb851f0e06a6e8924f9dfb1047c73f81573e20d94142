@@ -1,0 +1,23 @@
+{
+  "glyphs": {
+    "back": "images/glyphs/ps5/back.png",
+    "dpad_down": "images/glyphs/ps5/dpad_down.png",
+    "dpad_left": "images/glyphs/ps5/dpad_left.png",
+    "dpad_right": "images/glyphs/ps5/dpad_right.png",
+    "dpad_up": "images/glyphs/ps5/dpad_up.png",
+    "face_down": "images/glyphs/ps5/face_down.png",
+    "face_left": "images/glyphs/ps5/face_left.png",
+    "face_right": "images/glyphs/ps5/face_right.png",
+    "face_up": "images/glyphs/ps5/face_up.png",
+    "shoulder_l": "images/glyphs/ps5/shoulder_l.png",
+    "shoulder_r": "images/glyphs/ps5/shoulder_r.png",
+    "stick_l": "images/glyphs/ps5/stick_l.png",
+    "stick_l_press": "images/glyphs/ps5/stick_l_press.png",
+    "stick_r": "images/glyphs/ps5/stick_r.png",
+    "stick_r_press": "images/glyphs/ps5/stick_r_press.png",
+    "trigger_l": "images/glyphs/ps5/trigger_l.png",
+    "trigger_r": "images/glyphs/ps5/trigger_r.png",
+    "view_touchpad": "images/glyphs/ps5/view_touchpad.png"
+  },
+  "platform": "ps5"
+}

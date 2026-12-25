@@ -1,0 +1,710 @@
+{"en":"A crime has been reported to the cops, and they're on their way to the scene.","id":"u.help.a_crime_has_been_reporte_9c4a44","ns":"ui.help"}
+{"en":"A criminal with a hardened profile uses force to achieve their goals and doesn't hesitate to kill enemies, even if it means being detected.","id":"u.help.a_criminal_with_a_harden_da1643","ns":"ui.help"}
+{"en":"A criminal with a professional profile commits crimes cleanly, avoiding casualties and unnecessary aggression, and doing only what's required to get the job done.","id":"u.help.a_criminal_with_a_profes_0f4ba9","ns":"ui.help"}
+{"en":"A criminal with a psycho profile indulges in extreme violence.","id":"u.help.a_criminal_with_a_psycho_0966cd","ns":"ui.help"}
+{"en":"A criminal with a violent profile attacks cops and civilians indiscriminately, ignoring non-lethal options.","id":"u.help.a_criminal_with_a_violen_7a8642","ns":"ui.help"}
+{"en":"A hold will register as a full hold when the button is pressed for 2x, 3x, or 4x less time than the default.","id":"u.help.a_hold_will_register_as_f9a985","ns":"ui.help"}
+{"en":"A longer lock-on time makes it easier to track moving targets.","id":"u.help.a_longer_lock_on_time_ma_9cd78a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"A new Ultimate Edition unique weapon variant is available at any Ammu-Nation weapon locker.","id":"u.help.a_new_ultimate_edition_u_a9ae34","ns":"ui.help"}
+{"en":"A personal vehicle is your legally registered ride. Jason and Lucia can each have a vehicle of their own.","id":"u.help.a_personal_vehicle_is_yo_aee3bc","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"A psycho criminal profile puts you at risk of becoming irredeemable. If you reach a breaking point you may want to reconsider your actions to avoid a permanent impact to your profile.","id":"u.help.a_psycho_criminal_profil_9d43b7","ns":"ui.help"}
+{"en":"A single press can register as 2, 3, or 4 presses, or can be swapped to a hold.","id":"u.help.a_single_press_can_regis_848eb9","ns":"ui.help"}
+{"critical":true,"en":"A very small percentage of individuals may experience epileptic seizures when exposed to certain light patterns or flashing lights, including some of the visual effects that appear in certain video games. Symptoms may even be experienced by individuals with no history of epilepsy or photosensitivity.","id":"u.help.a_very_small_percentage_b947a8","ns":"ui.help"}
+{"en":"Activates the light bar on your DualSense® wireless controller in various situations, such as when you're wanted.","id":"u.help.activates_the_light_bar_e50af6","ns":"ui.help"}
+{"en":"Adjust the brightness of your game.","id":"u.help.adjust_the_brightness_of_aa9bc8","ns":"ui.help"}
+{"en":"Adjust the safe zone to fit your screen.","id":"u.help.adjust_the_safe_zone_to_7e4a93","ns":"ui.help"}
+{"en":"After losing the cops, you'll still have heat in the area around your last known location, marked on the map.","id":"u.help.after_losing_the_cops_yo_eaa39d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Aggressive: Aim responsiveness is always fast when using and has less precision when partially pushed.","id":"u.help.aggressive_aim_responsiv_544c8d","ns":"ui.help"}
+{"ctx":"icons in order: face_left","en":"Aim your weapon at the staff and press to threaten them and demand cash. Keep your gun on them so they don't pull anything.","id":"u.help.aim_your_weapon_at_the_s_95a277","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l, shoulder_r","en":"All motorcycles, scooters, and bicycles come with a helmet. Access it by opening your loadout then press","id":"u.help.all_motorcycles_scooters_146df0","ns":"ui.help"}
+{"en":"Always Off: Arc will never display.","id":"u.help.always_off_arc_will_neve_5cceaa","ns":"ui.help"}
+{"en":"Always On: Arc will always display.","id":"u.help.always_on_arc_will_alway_51dfad","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Ammo and explosives packs will be sent to your personal vehicle trunk on purchase. Taking them out of your trunk will refill your equipped weapon ammunition and explosives.","id":"u.help.ammo_and_explosives_pack_a375ef","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Ammu-Nations offer equipment for purchase, such as body armor, ammo packs, and explosives packs.","id":"u.help.ammu_nations_offer_equip_cdc186","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Ammu-Nations will expand their stock as you purchase more weapons.","id":"u.help.ammu_nations_will_expand_1631ff","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Ammu-Nations will offer weapon mods to improve its stats and performance.","id":"u.help.ammu_nations_will_offer_be3f4d","ns":"ui.help"}
+{"en":"An advanced tracker will transmit the vehicle's location to the cops unless moving at high speed.","id":"u.help.an_advanced_tracker_will_3bbd42","ns":"ui.help"}
+{"en":"An incident has been reported, but the cops don't yet know your identity and you're reported as an unknown suspect. They will struggle to link you to the crime if you keep a low profile.","id":"u.help.an_incident_has_been_rep_388c94","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Appearance recognized","id":"u.help.appearance_recognized_5532ae","ns":"ui.help"}
+{"en":"Applies a filter to the world that softens the output of bright lights without impacting the HUD.","id":"u.help.applies_a_filter_to_the_a7054b","ns":"ui.help"}
+{"en":"Applies a high contrast color to entities and interactions in world.","id":"u.help.applies_a_high_contrast_8736fa","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Applies a vibration response to and on your DualSense® wireless controller for actions that use the adaptive triggers, such as shooting and driving.","id":"u.help.applies_a_vibration_resp_cda5df","ns":"ui.help"}
+{"en":"Applies boosted colors on trails to assist with visibility and colorblindness.","id":"u.help.applies_boosted_colors_o_f338d7","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Applies simulated resistance to and on your DualSense® wireless controller for actions that use the adaptive triggers, such as shooting and driving.","id":"u.help.applies_simulated_resist_b44c03","ns":"ui.help"}
+{"ctx":"icons in order: face_down, face_down","en":"Approach a body of water and press to dive in, or hold to perform a trick.","id":"u.help.approach_a_body_of_water_2b80fc","ns":"ui.help"}
+{"ctx":"icons in order: stick_l, face_left","en":"Approach a vehicle from the front or the back and use to push it. Hold to shove it harder.","id":"u.help.approach_a_vehicle_from_1679bf","ns":"ui.help"}
+{"en":"Approach Andrew","id":"u.help.approach_andrew_dbbcd8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Asphalt rating","id":"u.help.asphalt_rating_26e34b","ns":"ui.help"}
+{"en":"Assign the input for using focus and combat focus.","id":"u.help.assign_the_input_for_usi_6a7ce6","ns":"ui.help"}
+{"en":"Assists with tracking targets that are within close proximity.","id":"u.help.assists_with_tracking_ta_ddfa89","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON, ICON","en":"Attachments include custom grips magazines optics and more. Suppressors and tactical flashlights can be equipped and removed in your loadout. Other attachments can only be managed at an Ammu-Nation.","id":"u.help.attachments_include_cust_f01cd6","ns":"ui.help"}
+{"en":"Automatically equips your helmet when getting on certain vehicles, such as motorcycles and bikes. The helmet will be unequipped when you get off.","id":"u.help.automatically_equips_you_2332d8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Bang For Your Buck is an arcade game where you hunt animals to earn rewards.","id":"u.help.bang_for_your_buck_is_an_489e2b","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Be sure to choose the right lure for the fish species you want to catch. You can buy fishing lures at certain Ammu-Nations","id":"u.help.be_sure_to_choose_the_ri_a7c8b4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Body armor is sold at Ammu-Nations While equipped, your health is protected from gunshots or explosive damage until it fully breaks.","id":"u.help.body_armor_is_sold_at_am_2c51da","ns":"ui.help"}
+{"en":"Both: Push up to look down, and down to look up. Push left to look right, and right to look left.","id":"u.help.both_push_up_to_look_dow_e383c3","ns":"ui.help"}
+{"en":"Both: Push up to look down, and push down to look up.","id":"u.help.both_push_up_to_look_dow_eb785f","ns":"ui.help"}
+{"en":"Both: Push up to move backwards, and down to move forwards. Push left to move right, and right to move left.","id":"u.help.both_push_up_to_move_bac_85647c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Build Jason and Lucia's relationship by spending time together, paying attention to each other, and showing affection.","id":"u.help.build_jason_and_lucia_s_02ad11","ns":"ui.help"}
+{"en":"Buying a weapon will give it to both Jason and Lucia, and can be modified and equipped independently.","id":"u.help.buying_a_weapon_will_giv_ec4f42","ns":"ui.help"}
+{"critical":true,"en":"Cabs and rideshares will drive you to most locations in Leonida, as long as it's reachable by car. You can talk to the driver to speed up the journey or skip it altogether.","id":"u.help.cabs_and_rideshares_will_627fb5","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Can be recalled by pressing","id":"u.help.can_be_recalled_by_press_f411af","ns":"ui.help"}
+{"en":"Captions will still display for music when turned on and licensed music is muted.","id":"u.help.captions_will_still_disp_cac9b8","ns":"ui.help"}
+{"en":"Cardio and a balanced diet will lead to a leaner physique, while strength exercises will lead to an increase in muscle mass.","id":"u.help.cardio_and_a_balanced_di_8806f4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Cardio workouts can permanently extend your stamina bar and burn calories to help with weight loss.","id":"u.help.cardio_workouts_can_perm_9a078f","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Catching fish","id":"u.help.catching_fish_8e8678","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Change your accessories to prevent the cops from recognizing you after a crime. Be sure to change all the accessories you're wearing","id":"u.help.change_your_accessories_9053c1","ns":"ui.help"}
+{"en":"Change your clothes if the cops can recognize your outfit.","id":"u.help.change_your_clothes_if_t_9d06f8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Changing your outfit is a useful way to prevent the cops from recognizing you","id":"u.help.changing_your_outfit_is_8e3383","ns":"ui.help"}
+{"ctx":"icons in order: ICON, view_touchpad","en":"Check the Activities section of the map index for clubs you've discovered.","id":"u.help.check_the_activities_sec_81e17c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Check the map regularly for new opportunities. Anything new will be marked on the index","id":"u.help.check_the_map_regularly_91f747","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Check the Personal section of the map index to see where your vehicle is impounded. Any bags you had stashed in your trunk may be lost or locked in a police vehicle nearby.","id":"u.help.check_the_personal_secti_dd4083","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Check the Robberies section of the map index for a list of known operations.","id":"u.help.check_the_robberies_sect_28c48f","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Check the Robberies section of the map index for locations to hit.","id":"u.help.check_the_robberies_sect_b2e619","ns":"ui.help"}
+{"en":"Choose how to access your loadout.","id":"u.help.choose_how_to_access_you_93fb6c","ns":"ui.help"}
+{"en":"Choose how to complete actions requiring holds.","id":"u.help.choose_how_to_complete_a_2634ce","ns":"ui.help"}
+{"en":"Choose how to complete actions requiring repeated presses.","id":"u.help.choose_how_to_complete_a_c48142","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Choose how to perform directional button hold actions, such as using quick navigation or the radio .","id":"u.help.choose_how_to_perform_di_3309c0","ns":"ui.help"}
+{"en":"Choose the audio type for any GPS directions while driving.","id":"u.help.choose_the_audio_type_fo_22ac98","ns":"ui.help"}
+{"en":"Choose the background for subtitles and closed captions.","id":"u.help.choose_the_background_fo_41baf5","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose the direction of the camera when using to rotate the 3D map.","id":"u.help.choose_the_direction_of_e08429","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose the direction of the camera when using to look around.","id":"u.help.choose_the_direction_of_f72688","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose the movement direction when using on foot and in a vehicle.","id":"u.help.choose_the_movement_dire_db7773","ns":"ui.help"}
+{"en":"Choose the point of view when using the phone.","id":"u.help.choose_the_point_of_view_2ec642","ns":"ui.help"}
+{"en":"Choose the reeling controls when fishing.","id":"u.help.choose_the_reeling_contr_4f700c","ns":"ui.help"}
+{"en":"Choose to automatically or manually holster drawn weapons after a short time while in a vehicle and not in combat.","id":"u.help.choose_to_automatically_e11bf3","ns":"ui.help"}
+{"en":"Choose when the compass displays on the HUD.","id":"u.help.choose_when_the_compass_c29287","ns":"ui.help"}
+{"en":"Choose when the minimap displays on the HUD.","id":"u.help.choose_when_the_minimap_44f5ab","ns":"ui.help"}
+{"en":"Choose when to display closed captions.","id":"u.help.choose_when_to_display_c_9660c1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose when to display nearby in-world markers. They can also be recalled by holding","id":"u.help.choose_when_to_display_n_a595e0","ns":"ui.help"}
+{"en":"Choose when to display subtitles.","id":"u.help.choose_when_to_display_s_ab9109","ns":"ui.help"}
+{"en":"Choose when to display upcoming directions on the HUD when in a vehicle.","id":"u.help.choose_when_to_display_u_04e82f","ns":"ui.help"}
+{"en":"Choose whether flashbangs display a bright or a dark flash.","id":"u.help.choose_whether_flashbang_5a4be3","ns":"ui.help"}
+{"en":"Choose whether the camera orientation is considered when finding a position to take cover.","id":"u.help.choose_whether_the_camer_70a1d4","ns":"ui.help"}
+{"en":"Choose whether the radio is on or off when you enter a vehicle.","id":"u.help.choose_whether_the_radio_e33713","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose whether to open the map or toggle the camera view when pressing .","id":"u.help.choose_whether_to_open_t_3525e3","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose whether you hold or press when using the vehicle nitrous.","id":"u.help.choose_whether_you_hold_14de57","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose whether you hold or press when interacting with people and items.","id":"u.help.choose_whether_you_hold_a84583","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Choose whether you hold or press to aim.","id":"u.help.choose_whether_you_hold_fbe959","ns":"ui.help"}
+{"en":"Choose your preference for aiming lock-on.","id":"u.help.choose_your_preference_f_83b363","ns":"ui.help"}
+{"en":"Clothing stores will offer different options for Jason and Lucia. Try visiting a store as each of them to see what's on offer.","id":"u.help.clothing_stores_will_off_b7c5a1","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Collectible cards will be kept in a box in your safehouse until you sell them. You can track entire collections in the Progress menu.","id":"u.help.collectible_cards_will_b_496dcc","ns":"ui.help"}
+{"en":"Companion","id":"u.help.companion_1dadb3","ns":"ui.help"}
+{"en":"Complex: The reticle is unique between different weapon types.","id":"u.help.complex_the_reticle_is_u_c30d4d","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Consumables like food and drinks can restore and temporarily extend your stamina bar","id":"u.help.consumables_like_food_an_0ae26c","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Consumables like food and drinks can restore and temporarily extend your focus bar","id":"u.help.consumables_like_food_an_20caaf","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Consumables like food and drinks can restore and temporarily extend your health bar","id":"u.help.consumables_like_food_an_9525cd","ns":"ui.help"}
+{"en":"Consuming a surplus of calories without working out will increase weight and reduce definition.","id":"u.help.consuming_a_surplus_of_c_5ebc3f","ns":"ui.help"}
+{"en":"Continue Jason and Lucia's story to learn more.","id":"u.help.continue_jason_and_lucia_b55735","ns":"ui.help"}
+{"en":"Convenience stores, restaurants, and liquor stores will have cash in their registers.","id":"u.help.convenience_stores_resta_8c920a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Crazy in Love (3/4)","id":"u.help.crazy_in_love_3_4_f8bab1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Critical damage","id":"u.help.critical_damage_ed30e6","ns":"ui.help"}
+{"en":"Default: If the previous driver was listening to the radio, it will resume automatically.","id":"u.help.default_if_the_previous_5f3f30","ns":"ui.help"}
+{"en":"Default: Push up to look up, and down to look down.","id":"u.help.default_push_up_to_look_dbc0eb","ns":"ui.help"}
+{"en":"Default: Push up to move forwards, and down to move backwards. Push left to move left, and right to move right.","id":"u.help.default_push_up_to_move_928829","ns":"ui.help"}
+{"en":"Delays holds to avoid accidental presses.","id":"u.help.delays_holds_to_avoid_ac_57f567","ns":"ui.help"}
+{"en":"Displays a marker in proximity to certain things that can be interacted with.","id":"u.help.displays_a_marker_in_pro_86f702","ns":"ui.help"}
+{"en":"Displays a marker on any interior or exterior door that can be opened.","id":"u.help.displays_a_marker_on_any_674105","ns":"ui.help"}
+{"en":"Displays a notification when a challenge is completed.","id":"u.help.displays_a_notification_248067","ns":"ui.help"}
+{"en":"Displays a notification when a new vehicle is discovered.","id":"u.help.displays_a_notification_2529c0","ns":"ui.help"}
+{"en":"Displays a notification when a new weapon is discovered.","id":"u.help.displays_a_notification_4b11bd","ns":"ui.help"}
+{"en":"Displays a notification when scoring a basketball hoop for the first time at a new location.","id":"u.help.displays_a_notification_64eb7b","ns":"ui.help"}
+{"en":"Displays a notification when a new animal is discovered.","id":"u.help.displays_a_notification_7a3b98","ns":"ui.help"}
+{"en":"Displays a notification when a new stunt is discovered.","id":"u.help.displays_a_notification_c568b9","ns":"ui.help"}
+{"en":"Displays a notification when a new location or task is added.","id":"u.help.displays_a_notification_d1fbe8","ns":"ui.help"}
+{"en":"Displays a notification when a new collectible is discovered.","id":"u.help.displays_a_notification_e947b7","ns":"ui.help"}
+{"en":"Displays a prompt on vehicles that can be entered.","id":"u.help.displays_a_prompt_on_veh_45b224","ns":"ui.help"}
+{"en":"Displays a small scoreboard during activities.","id":"u.help.displays_a_small_scorebo_32d998","ns":"ui.help"}
+{"en":"Displays a stylized area name on the HUD when you first discover it.","id":"u.help.displays_a_stylized_area_b871e4","ns":"ui.help"}
+{"en":"Displays additional prompts on the HUD, commonly used for interactions and menus.","id":"u.help.displays_additional_prom_d810bf","ns":"ui.help"}
+{"en":"Displays ammo for your equipped weapon on the HUD.","id":"u.help.displays_ammo_for_your_e_488282","ns":"ui.help"}
+{"en":"Displays an arc when you aim a throwable item.","id":"u.help.displays_an_arc_when_you_26a8dd","ns":"ui.help"}
+{"en":"Displays feedback and confirmations on the HUD for interactions, such as for pick-ups and purchases.","id":"u.help.displays_feedback_and_co_8ee68a","ns":"ui.help"}
+{"en":"Displays help and suggestions after failing, being busted, or wanted.","id":"u.help.displays_help_and_sugges_2e10b3","ns":"ui.help"}
+{"en":"Displays how much money you have on the HUD.","id":"u.help.displays_how_much_money_3a4d6b","ns":"ui.help"}
+{"en":"Displays icons on the HUD to let you know what the cops can use to identify you for a crime.","id":"u.help.displays_icons_on_the_hu_6d2535","ns":"ui.help"}
+{"en":"Displays incoming and outgoing calls, texts, and app notifications on the HUD.","id":"u.help.displays_incoming_and_ou_827554","ns":"ui.help"}
+{"en":"Displays information during activities, such as timers, medals, and progress.","id":"u.help.displays_information_dur_434e27","ns":"ui.help"}
+{"en":"Displays information during activities, such as placement, scores, and medals.","id":"u.help.displays_information_dur_84c741","ns":"ui.help"}
+{"en":"Displays instructional prompts to complete certain actions, such as hotwiring, lockpicking, and cloning keys.","id":"u.help.displays_instructional_p_25ce98","ns":"ui.help"}
+{"en":"Displays meters for your health, stamina, and focus.","id":"u.help.displays_meters_for_your_c28738","ns":"ui.help"}
+{"en":"Displays notifications that track updates in the Progress menu, such as for collectibles and challenges, and for newly discovered map locations and tasks.","id":"u.help.displays_notifications_t_057452","ns":"ui.help"}
+{"en":"Displays onboarding and relevant information on the HUD. Help text can be viewed in the Brief.","id":"u.help.displays_onboarding_and_6777c4","ns":"ui.help"}
+{"en":"Displays prompts for any items that you can interact with in world.","id":"u.help.displays_prompts_for_any_12b478","ns":"ui.help"}
+{"en":"Displays score updates near the reticle during activities, such as at shooting ranges.","id":"u.help.displays_score_updates_n_b7850b","ns":"ui.help"}
+{"en":"Displays stars to show your current wanted level.","id":"u.help.displays_stars_to_show_y_4cb233","ns":"ui.help"}
+{"en":"Displays the altimeter when flying an aircraft.","id":"u.help.displays_the_altimeter_w_a6ac2d","ns":"ui.help"}
+{"en":"Displays the area name on the HUD when you cross an area boundary.","id":"u.help.displays_the_area_name_o_b2e9d2","ns":"ui.help"}
+{"en":"Displays the mission name when you start a new task and a confirmation check when it's completed.","id":"u.help.displays_the_mission_nam_e76bfc","ns":"ui.help"}
+{"en":"Displays the name of the character in subtitles and closed captions.","id":"u.help.displays_the_name_of_the_921603","ns":"ui.help"}
+{"en":"Displays the street name on the HUD when you enter a different street.","id":"u.help.displays_the_street_name_331449","ns":"ui.help"}
+{"en":"Displays updates on the HUD for any changes to Jason and Lucia's criminal profiles.","id":"u.help.displays_updates_on_the_46dafc","ns":"ui.help"}
+{"en":"Displays updates on the HUD for any changes to Jason and Lucia's relationship.","id":"u.help.displays_updates_on_the_83775b","ns":"ui.help"}
+{"en":"Displays vehicle name, fuel, and condition when you enter a vehicle.","id":"u.help.displays_vehicle_name_fu_041001","ns":"ui.help"}
+{"en":"Displays visual effects to highlight vulnerable areas on targets when using combat focus.","id":"u.help.displays_visual_effects_a00783","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Displays your current objective on the HUD. Can be recalled by pressing","id":"u.help.displays_your_current_ob_53456c","ns":"ui.help"}
+{"en":"Displays your equipped weapon on the HUD.","id":"u.help.displays_your_equipped_w_21e853","ns":"ui.help"}
+{"en":"Distance and height is measured in inches, feet, yards, and miles.","id":"u.help.distance_and_height_is_m_53e851","ns":"ui.help"}
+{"en":"Distance and height is measured in centimeters, meters, and kilometers.","id":"u.help.distance_and_height_is_m_986f20","ns":"ui.help"}
+{"en":"Dot: A dot only.","id":"u.help.dot_a_dot_only_595702","ns":"ui.help"}
+{"ctx":"icons in order: face_up","en":"Double tap to jump out of a parked or moving vehicle and leave the engine running. If you're moving fast enough, this will jam the accelerator and send the vehicle speeding forward.","id":"u.help.double_tap_to_jump_out_o_7d6533","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Draws your last equipped weapon when using and pressing . If carrying two longarms, your off-hand weapon will be drawn instead.","id":"u.help.draws_your_last_equipped_7058a3","ns":"ui.help"}
+{"en":"Drives you automatically to your set destination. Auto Drive can only be enabled when in cinematic camera.","id":"u.help.drives_you_automatically_5fad74","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Dynamic: Compass will display when driving, wanted, or when pressing","id":"u.help.dynamic_compass_will_dis_dbb76a","ns":"ui.help"}
+{"en":"Dynamic: Door markers will always appear, but at a reduced distance.","id":"u.help.dynamic_door_markers_wil_ded112","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Dynamic: Minimap will display dynamically for gameplay purposes or when pressing","id":"u.help.dynamic_minimap_will_dis_858e6d","ns":"ui.help"}
+{"en":"Dynamic: Prompt will appear on a delay.","id":"u.help.dynamic_prompt_will_appe_1d3253","ns":"ui.help"}
+{"en":"Enable exclusive GTA+ boosts that may be available. This applies to active GTA+ members only.","id":"u.help.enable_exclusive_gta_boo_8dceb6","ns":"ui.help"}
+{"en":"Enemy","id":"u.help.enemy_0021d5","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Engine destroyed","id":"u.help.engine_destroyed_63fedf","ns":"ui.help"}
+{"en":"Enter the mod shop","id":"u.help.enter_the_mod_shop_4b0fa9","ns":"ui.help"}
+{"en":"Environment: Displays text detailing environmental sounds only.","id":"u.help.environment_displays_tex_7cc20b","ns":"ui.help"}
+{"en":"Equally balances audio across left and right channels.","id":"u.help.equally_balances_audio_a_8b891b","ns":"ui.help"}
+{"en":"Extreme violence may turn your profile from violent to psycho. To move it back toward hardened, avoid unnecessary violence and do only what's required to get the job done.","id":"u.help.extreme_violence_may_tur_30466a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Fast Walk: Your max speed will be a fast walk when is fully pushed. Ease off the stick to move at slower speeds.","id":"u.help.fast_walk_your_max_speed_e442e0","ns":"ui.help"}
+{"en":"Find a club and head to the nearest tee. Play all holes in any order, taking the fewest strokes possible for the best result.","id":"u.help.find_a_club_and_head_to_e5077d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Fish can be caught in Leonida's rivers, lakes, and oceans. When you discover the best spots for catching the biggest fish, they'll be marked on the map","id":"u.help.fish_can_be_caught_in_le_5f4a90","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"Fleeing on foot by vaulting and climbing can sometimes give you more ways to evade the police. If a vehicle is in your way, press at the right moment to slide over the hood and keep momentum. Some door and gate controls can be triggered by gunfire, opening the way ahead.","id":"u.help.fleeing_on_foot_by_vault_b273e4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"For more expensive purchases you'll generally need to pay via BuckMe","id":"u.help.for_more_expensive_purch_d09665","ns":"ui.help"}
+{"en":"Free Aim: Aiming will never lock on to a target.","id":"u.help.free_aim_aiming_will_nev_8199d1","ns":"ui.help"}
+{"en":"Frontier Adventure Golf is a Wild West-themed course in Leonard County.","id":"u.help.frontier_adventure_golf_d1921a","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Fuel empty","id":"u.help.fuel_empty_fedee0","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Fuel high","id":"u.help.fuel_high_fcc49e","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Fuel low","id":"u.help.fuel_low_30014a","ns":"ui.help"}
+{"en":"Get help with any technical issues using our online tools, support articles, and agent assistance.","id":"u.help.get_help_with_any_techni_cf7627","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Golf putting","id":"u.help.golf_putting_cec751","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Good condition","id":"u.help.good_condition_4ebc46","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hail a cab or order one from Paradise Taxi by calling them from the Contacts app","id":"u.help.hail_a_cab_or_order_one_b062c5","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hardened","id":"u.help.hardened_c590bc","ns":"ui.help"}
+{"en":"Harming civilians or killing cops may turn your profile from hardened to violent.","id":"u.help.harming_civilians_or_kil_9d6d1d","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left, face_down","en":"Headphones allow you to listen to the radio on foot. Hold to select a station, and press to turn them on or off.","id":"u.help.headphones_allow_you_to_898eec","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Hiding from the cops can be your best bet. Your player arrow will change color if you're hidden or if the cops know your location","id":"u.help.hiding_from_the_cops_can_c39571","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"High-end vehicles are often fitted with advanced trackers that notify the cops if the vehicle is stolen.","id":"u.help.high_end_vehicles_are_of_29561e","ns":"ui.help"}
+{"en":"Highways: Turn indicators will only display on highways.","id":"u.help.highways_turn_indicators_83d2e1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hold: Hold or repeatedly tap to reel in a fish.","id":"u.help.hold_hold_or_repeatedly_0d1203","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hold: Hold to open your loadout.","id":"u.help.hold_hold_to_open_your_l_200237","ns":"ui.help"}
+{"ctx":"icons in order: stick_r","en":"Hold in any direction to stop a hooked fish pulling out more line, but be careful not to snap it.","id":"u.help.hold_in_any_direction_to_17c402","ns":"ui.help"}
+{"ctx":"icons in order: face_left, face_right","en":"Hold or to adjust the yaw and make slight adjustments left and right.","id":"u.help.hold_or_to_adjust_the_ya_9b3270","ns":"ui.help"}
+{"ctx":"icons in order: face_left, face_right","en":"Hold or to perform a turn left or right. When landing, choose a flat area clear of obstacles and descend gently.","id":"u.help.hold_or_to_perform_a_tur_ebb717","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Hold & Release: Hold and release to open your loadout and press again to close it.","id":"u.help.hold_release_hold_and_re_87169f","ns":"ui.help"}
+{"ctx":"icons in order: dpad_up, shoulder_r","en":"Hold then hold to scan these locations with WAiNK.","id":"u.help.hold_then_hold_to_scan_t_2994d4","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l","en":"Hold to aim a grenade and other explosives.","id":"u.help.hold_to_aim_a_grenade_an_d32f96","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hold to block.","id":"u.help.hold_to_block_062c5f","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"Hold to block melee attacks.","id":"u.help.hold_to_block_melee_atta_795967","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Hold to check your weapon stats and attached mods anytime in your loadout.","id":"u.help.hold_to_check_your_weapo_bb7c7f","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, face_left, face_left","en":"Hold to grapple your opponent. While grappling, press to perform a follow-up attack. Hold to put your opponent in a vulnerable position.","id":"u.help.hold_to_grapple_your_opp_2b2b77","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hold to interact with Andrew","id":"u.help.hold_to_interact_with_an_9e7fe2","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hold to look at Joey","id":"u.help.hold_to_look_at_joey_b322f4","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l, shoulder_r","en":"Hold to open your loadout, then press to view your items.","id":"u.help.hold_to_open_your_loadou_0d3226","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Hold to open your loadout.","id":"u.help.hold_to_open_your_loadou_9a7cc6","ns":"ui.help"}
+{"ctx":"icons in order: dpad_up, ICON, shoulder_r","en":"Hold to quickly open WAiNK then hold to scan a vehicle.","id":"u.help.hold_to_quickly_open_wai_e73a9a","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Hold to select a weapon if the aircraft is armed.","id":"u.help.hold_to_select_a_weapon_b18b13","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, face_left","en":"Hold when you sneak up behind an enemy to grab them, then repeatedly press to perform a stealth takedown.","id":"u.help.hold_when_you_sneak_up_b_921d67","ns":"ui.help"}
+{"ctx":"icons in order: face_up","en":"Hold while driving to fully stop your vehicle before getting out.","id":"u.help.hold_while_driving_to_fu_ef45ae","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l","en":"Hold while looking at an enemy and whistle to lure them towards you. This can help you isolate individual enemies, making them easier to take out.","id":"u.help.hold_while_looking_at_an_a66546","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"Hold while turning at speed to perform a handbrake turn and drift around sharp corners. This is handy for changing directions or making a U-turn in a hurry.","id":"u.help.hold_while_turning_at_sp_2d7e68","ns":"ui.help"}
+{"en":"Horizontal: Push left to rotate right, and right to rotate left.","id":"u.help.horizontal_push_left_to_6b9005","ns":"ui.help"}
+{"en":"Horizontal: Push left to move right, and right to move left.","id":"u.help.horizontal_push_left_to_bdaba5","ns":"ui.help"}
+{"en":"Horizontal: Push left to look right, and right to look left.","id":"u.help.horizontal_push_left_to_d5192a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Hot Together (4/4)","id":"u.help.hot_together_4_4_819f83","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"How far you have to move to register movement. A higher deadzone means you'll have to push further.","id":"u.help.how_far_you_have_to_move_7a098e","ns":"ui.help"}
+{"en":"How much the camera bobs in situations such as walking, running, or swimming.","id":"u.help.how_much_the_camera_bobs_5f0d6b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"How quickly your camera reaches the highest speed when using while aiming.","id":"u.help.how_quickly_your_camera_758463","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"How quickly your camera reaches the highest speed when using while looking around.","id":"u.help.how_quickly_your_camera_77d7b6","ns":"ui.help"}
+{"en":"How the weapon reticle is displayed on screen.","id":"u.help.how_the_weapon_reticle_i_25a16e","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"If a vehicle has a tracker, it can't be modified until it's registered as yours. Once available, you can take vehicles with these trackers to a Pay 'n' Spray to register as your own, or sell for cash.","id":"u.help.if_a_vehicle_has_a_track_7412d9","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"If a vehicle has a tracker, it can't be modified until it's registered as yours. Once available, you can take it to a Pay 'n' Spray to register or sell it.","id":"u.help.if_a_vehicle_has_a_track_799a93","ns":"ui.help"}
+{"en":"If a venue has a pool table, it will appear on the details card when selecting it on the map.","id":"u.help.if_a_venue_has_a_pool_ta_ea1365","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"If dropped or lost, they can be recovered from your trunk or a weapon locker","id":"u.help.if_dropped_or_lost_they_e87e94","ns":"ui.help"}
+{"en":"If lost, they can't be recovered. They will also be removed if you get wasted or busted.","id":"u.help.if_lost_they_can_t_be_re_1be677","ns":"ui.help"}
+{"en":"If the cops can recognize your vehicle, try getting a quick respray or find a new ride.","id":"u.help.if_the_cops_can_recogniz_14c3ff","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"If the engine isn't running, you might need to hotwire it. Keyless vehicles can't be started without a key cloner.","id":"u.help.if_the_engine_isn_t_runn_9fc15a","ns":"ui.help"}
+{"en":"If the rating doesn't meet the requirements, you'll have to bring another vehicle or rent one for a fee.","id":"u.help.if_the_rating_doesn_t_me_29116b","ns":"ui.help"}
+{"en":"If this happens to your personal vehicle it can be recovered. Unowned vehicles can't be recovered and are permanently destroyed.","id":"u.help.if_this_happens_to_your_53d685","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"If you break into a locked vehicle you'll need to hotwire it to start the engine.","id":"u.help.if_you_break_into_a_lock_8e673f","ns":"ui.help"}
+{"en":"If you don't have a ride, race organizers have vehicles for rent, for a small fee.","id":"u.help.if_you_don_t_have_a_ride_6714ac","ns":"ui.help"}
+{"en":"If you experience any of the following symptoms while playing any of our video games, immediately discontinue use and consult your physician before resuming play: dizziness, altered vision, eye or muscle twitches, loss of awareness, disorientation, any involuntary movement, or convulsions.","id":"u.help.if_you_experience_any_of_d7c5e3","ns":"ui.help"}
+{"en":"If you leave the cops' search radius without getting spotted, your wanted stars will flash and you'll eventually lose the cops.","id":"u.help.if_you_leave_the_cops_se_7a64d4","ns":"ui.help"}
+{"en":"If you or anyone in your family have an epileptic or photosensitivity condition, please consult your physician before playing any of our video games.","id":"u.help.if_you_or_anyone_in_your_4d21f2","ns":"ui.help"}
+{"en":"If you're spotted or commit another crime in that area, you'll regain your wanted level.","id":"u.help.if_you_re_spotted_or_com_d35df5","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"If you're wasted or busted by the cops, you'll lose your pocket cash plus a small BuckMe maintenance fee You'll also lose any unowned weapons, and stash bags you were carrying will most likely be lost.","id":"u.help.if_you_re_wasted_or_bust_54b17a","ns":"ui.help"}
+{"en":"If you're wasted or busted by the cops while using your personal vehicle, it may get impounded.","id":"u.help.if_you_re_wasted_or_bust_ed9d57","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"If your facial appearance can be recognized by the cops, put on or take off accessories from your loadout to change your look.","id":"u.help.if_your_facial_appearanc_fc915d","ns":"ui.help"}
+{"en":"If your vehicle takes enough damage, it will be destroyed and undrivable.","id":"u.help.if_your_vehicle_takes_en_15b809","ns":"ui.help"}
+{"en":"Ignoring your partner's calls and messages, spending lots of time apart, or abandoning them while traveling together can all drive a wedge between you and hurt your relationship.","id":"u.help.ignoring_your_partner_s_41dda5","ns":"ui.help"}
+{"en":"IMPORTANT HEALTH WARNING: READ BEFORE PLAYING","id":"u.help.important_health_warning_a6758a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Inverts the vertical movement of when controlling an aircraft.","id":"u.help.inverts_the_vertical_mov_1b0f3b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Irredeemable","id":"u.help.irredeemable_eccd73","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"It's a good idea to travel with a spare set of clothes in the trunk of your personal vehicle just in case.","id":"u.help.it_s_a_good_idea_to_trav_a5139f","ns":"ui.help"}
+{"en":"Jason and Lucia can each carry up to $20,000 in pocket cash and it's accepted by most businesses for smaller purchases.","id":"u.help.jason_and_lucia_can_each_297353","ns":"ui.help"}
+{"ctx":"icons in order: view_touchpad, dpad_right","en":"Jason and Lucia's behavior and actions are reflected in their criminal profiles. Keep track of them in the Jason & Lucia menu or check them quickly on the HUD by holding","id":"u.help.jason_and_lucia_s_behavi_09c49d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Jason and Lucia's criminal profiles are affected by their behavior. If they avoid violence and complete objectives cleanly, this will push their profiles toward professional","id":"u.help.jason_and_lucia_s_crimin_c42190","ns":"ui.help"}
+{"ctx":"icons in order: view_touchpad, dpad_right","en":"Jason and Lucia's relationship will change based on your choices, actions, and time spent together. Track it in the Jason & Lucia menu or by holding","id":"u.help.jason_and_lucia_s_relati_b336c4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Jason and Lucia's relationship will suffer if you neglect or mistreat your partner.","id":"u.help.jason_and_lucia_s_relati_cf3493","ns":"ui.help"}
+{"en":"Jason or Lucia's body shape will change depending on their fitness levels and calorie intake.","id":"u.help.jason_or_lucia_s_body_sh_9bd65e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Jog: Your max speed will be a brisk jog when is fully pushed. Ease off the stick to move at slower speeds.","id":"u.help.jog_your_max_speed_will_fef998","ns":"ui.help"}
+{"en":"Keep an eye on the News app and Snapmatic for the latest around Leonida.","id":"u.help.keep_an_eye_on_the_news_640bd7","ns":"ui.help"}
+{"en":"Keep an eye on your vehicle's fuel level as you drive. A warning will appear on the HUD if it gets too low.","id":"u.help.keep_an_eye_on_your_vehi_9f9a3a","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Keep cash safe by storing it in your stash at home.","id":"u.help.keep_cash_safe_by_storin_23b5c9","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Keep track of any important notifications or calls you may have missed by checking your Reminders","id":"u.help.keep_track_of_any_import_7316e8","ns":"ui.help"}
+{"en":"Keeps your aim locked on to a target before reverting to free aim.","id":"u.help.keeps_your_aim_locked_on_78ad2c","ns":"ui.help"}
+{"en":"Killing cops and attacking fleeing civilians can contribute to a violent criminal profile, but acting in self-defense will not.","id":"u.help.killing_cops_and_attacki_071d4f","ns":"ui.help"}
+{"en":"Killing cops will provoke a more aggressive police response. Aim at non-lethal areas or body armor to incapacitate them without raising the stakes.","id":"u.help.killing_cops_will_provok_e4a332","ns":"ui.help"}
+{"en":"King Gator Adventure Golf is a swamp-themed course in Kelly County.","id":"u.help.king_gator_adventure_gol_718a1a","ns":"ui.help"}
+{"en":"Leaf Links is an exclusive 9-hole course in Vice Beach.","id":"u.help.leaf_links_is_an_exclusi_4ad8a0","ns":"ui.help"}
+{"en":"Leave the area or find a good spot to lie low and avoid being seen.","id":"u.help.leave_the_area_or_find_a_f4f800","ns":"ui.help"}
+{"en":"Leave when ready","id":"u.help.leave_when_ready_93fa7d","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Leonida has many popular nightlife spots from local dive bars to high-end nightclubs","id":"u.help.leonida_has_many_popular_317efa","ns":"ui.help"}
+{"en":"Leonida is home to two traditional golf courses.","id":"u.help.leonida_is_home_to_two_t_c52f80","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Linear: Aim responsiveness matches raw input with how much is pushed.","id":"u.help.linear_aim_responsivenes_8aa503","ns":"ui.help"}
+{"en":"Lock-On: Aiming will always attempt to lock on to the nearest target.","id":"u.help.lock_on_aiming_will_alwa_04cbb8","ns":"ui.help"}
+{"en":"Look for a Top Fun van in spots around Leonida to enter drone time trials and win cash prizes.","id":"u.help.look_for_a_top_fun_van_i_d332eb","ns":"ui.help"}
+{"en":"Look for places to perform stunt jumps around Leonida. These include ramps, construction sites, and more. Track how many you've completed in the Progress menu.","id":"u.help.look_for_places_to_perfo_c46426","ns":"ui.help"}
+{"en":"Look out for illegal operations run by Leonida's criminals and gangs. They usually have a lot of valuables for the taking, but locations will be heavily guarded.","id":"u.help.look_out_for_illegal_ope_7aa9fd","ns":"ui.help"}
+{"en":"Lowering this value can result in unexpected movement from the stick.","id":"u.help.lowering_this_value_can_3dc416","ns":"ui.help"}
+{"en":"Lucia will appreciate this","id":"u.help.lucia_will_appreciate_th_d64aac","ns":"ui.help"}
+{"en":"Lures come in various sizes for both freshwater and saltwater fish.","id":"u.help.lures_come_in_various_si_7b2cc2","ns":"ui.help"}
+{"en":"Main Missions","id":"u.help.main_missions_90c101","ns":"ui.help"}
+{"en":"Maintain a professional criminal profile by generally avoiding violence unless threatened, and going undetected while committing certain crimes. Making threats won't affect your profile.","id":"u.help.maintain_a_professional_1f4ced","ns":"ui.help"}
+{"en":"Maintain certain prompts on the screen-edge while the prompt's object is off-screen.","id":"u.help.maintain_certain_prompts_b77559","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Maintains the vehicle at a reasonable speed for the road you're on when you hold to the resistance point.","id":"u.help.maintains_the_vehicle_at_c0942c","ns":"ui.help"}
+{"en":"Mission Only: Subtitles will only display during moments critical to gameplay and story.","id":"u.help.mission_only_subtitles_w_70383c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Moderate damage","id":"u.help.moderate_damage_a78f18","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Most Ammu-Nations have a weapon locker.","id":"u.help.most_ammu_nations_have_a_3f1f83","ns":"ui.help"}
+{"en":"Mount Hailes Country Club has an 18-hole course in Leonard County.","id":"u.help.mount_hailes_country_clu_828d34","ns":"ui.help"}
+{"en":"Move back toward professional by using non-lethal tactics, like shooting to incapacitate.","id":"u.help.move_back_toward_profess_038b8d","ns":"ui.help"}
+{"en":"Mutes any licensed music.","id":"u.help.mutes_any_licensed_music_3db943","ns":"ui.help"}
+{"en":"Narrates on-screen text for most menus and UI.","id":"u.help.narrates_on_screen_text_d03647","ns":"ui.help"}
+{"en":"Non-Speech: Displays text detailing non-speech sounds only.","id":"u.help.non_speech_displays_text_c4c5f1","ns":"ui.help"}
+{"critical":true,"en":"None: No reticle.","id":"u.help.none_no_reticle_40b6c2","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Not So Hot (2/4)","id":"u.help.not_so_hot_2_4_a771e4","ns":"ui.help"}
+{"en":"Objectives: Nearby in-world markers will only appear for mission objectives and manually set destinations.","id":"u.help.objectives_nearby_in_wor_5c2ba9","ns":"ui.help"}
+{"en":"Off: Closed captions will never display.","id":"u.help.off_closed_captions_will_7281b4","ns":"ui.help"}
+{"en":"Off: Compass will never display.","id":"u.help.off_compass_will_never_d_4c24c7","ns":"ui.help"}
+{"en":"Off: Door markers will never appear.","id":"u.help.off_door_markers_will_ne_72baa5","ns":"ui.help"}
+{"en":"Off: Minimap will never display.","id":"u.help.off_minimap_will_never_d_90e9a9","ns":"ui.help"}
+{"en":"Off: Nearby in-world markers will never appear.","id":"u.help.off_nearby_in_world_mark_050226","ns":"ui.help"}
+{"critical":true,"en":"Off: No background.","id":"u.help.off_no_background_3e8b37","ns":"ui.help"}
+{"en":"Off: Prompt will never appear.","id":"u.help.off_prompt_will_never_ap_a2b2c1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Off-road rating","id":"u.help.off_road_rating_b2f0be","ns":"ui.help"}
+{"en":"Off: Subtitles will never display.","id":"u.help.off_subtitles_will_never_f1d2e8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Off (Toggle On): Arc doesn't display by default. It can be toggled on with while aiming.","id":"u.help.off_toggle_on_arc_doesn_e9d198","ns":"ui.help"}
+{"en":"Off: Turn indicators will never display.","id":"u.help.off_turn_indicators_will_9ce712","ns":"ui.help"}
+{"en":"On: Compass will always display, except during cinematic moments and cutscenes.","id":"u.help.on_compass_will_always_d_74efb3","ns":"ui.help"}
+{"en":"On: Displays text detailing non-speech and environmental sounds.","id":"u.help.on_displays_text_detaili_61e9aa","ns":"ui.help"}
+{"en":"On: Door markers will always appear on approach.","id":"u.help.on_door_markers_will_alw_4eb23d","ns":"ui.help"}
+{"en":"On: Minimap will always display, except during cinematic moments and cutscenes.","id":"u.help.on_minimap_will_always_d_4d3352","ns":"ui.help"}
+{"en":"On: Nearby in-world markers will always appear.","id":"u.help.on_nearby_in_world_marke_10a54e","ns":"ui.help"}
+{"en":"On: Prompt will always appear on approach.","id":"u.help.on_prompt_will_always_ap_2a85fe","ns":"ui.help"}
+{"en":"On: Subtitles will always display.","id":"u.help.on_subtitles_will_always_59e8d1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"On (Toggle Off): Arc displays by default. It can be toggled off with while aiming.","id":"u.help.on_toggle_off_arc_displa_4e45d8","ns":"ui.help"}
+{"en":"On: Turn indicators will display on all roads.","id":"u.help.on_turn_indicators_will_7fa463","ns":"ui.help"}
+{"en":"On: Turns the radio on when entering a vehicle.","id":"u.help.on_turns_the_radio_on_wh_3abfb0","ns":"ui.help"}
+{"en":"Once picked up, a unique variant is permanently unlocked for both characters.","id":"u.help.once_picked_up_a_unique_9e4723","ns":"ui.help"}
+{"en":"Only available in English.","id":"u.help.only_available_in_englis_02873d","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Openly carrying a weapon can draw more attention from cops or civilians. You can quickly holster it by pressing","id":"u.help.openly_carrying_a_weapon_e3b52e","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Openly carrying weapons can be dangerous in Leonida. Manage them at any weapon locker and your vehicle's trunk","id":"u.help.openly_carrying_weapons_ac787b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Outfit recognized","id":"u.help.outfit_recognized_9e1195","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Owned weapons are purchased from Ammu-Nations around Leonida.","id":"u.help.owned_weapons_are_purcha_219aec","ns":"ui.help"}
+{"critical":true,"en":"Owners will notice if you buy up a lot of their stock. They'll eventually expand their range of products and some higher-end items will become available for purchase.","id":"u.help.owners_will_notice_if_yo_2b536c","ns":"ui.help"}
+{"en":"Partial: Aiming will move towards a nearby target but will not lock on.","id":"u.help.partial_aiming_will_move_4e64b4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Partner recognized","id":"u.help.partner_recognized_a1aca3","ns":"ui.help"}
+{"en":"Pay attention to your surroundings and look out for anything unusual. Investigating strange noises, confrontations, and accidents may lead to new opportunities.","id":"u.help.pay_attention_to_your_su_0aff69","ns":"ui.help"}
+{"en":"Perform a knife flight by rolling an airplane 90 degrees to slip through a tight gap between tall buildings in Vice City.","id":"u.help.perform_a_knife_flight_b_d973d6","ns":"ui.help"}
+{"en":"Perform an under the bridge stunt by flying an aircraft safely under a bridge.","id":"u.help.perform_an_under_the_bri_e134b3","ns":"ui.help"}
+{"en":"Perform base jumps from towers, clifftops, and other high places. Any you've discovered or completed can be viewed in the Progress menu.","id":"u.help.perform_base_jumps_from_40cdb4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Permanently extend your focus bar with activities that require concentration or mindfulness. These include:","id":"u.help.permanently_extend_your_4e2e2b","ns":"ui.help"}
+{"en":"Personal","id":"u.help.personal_845f92","ns":"ui.help"}
+{"en":"Personal vehicles can always be recovered if lost or destroyed.","id":"u.help.personal_vehicles_can_al_fbd26a","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, trigger_l","en":"Pilot a drone around a variety of courses as fast as possible without missing any checkpoints. While racing, hold to fly up and to fly down.","id":"u.help.pilot_a_drone_around_a_v_63e9b9","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"Plan your approach and come properly equipped. Focus to scope out a location and find opportunities to distract enemies or gain an advantage.","id":"u.help.plan_your_approach_and_c_029a60","ns":"ui.help"}
+{"en":"Play console games at home and arcade games in bars and venues around Leonida.","id":"u.help.play_console_games_at_ho_167fc9","ns":"ui.help"}
+{"en":"Play each hole in order, taking the fewest strokes possible to maximize your score.","id":"u.help.play_each_hole_in_order_1b7dbc","ns":"ui.help"}
+{"en":"Play either 9 or 18 holes of mini golf at two locations in Leonida.","id":"u.help.play_either_9_or_18_hole_54329d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Play pool at various venues around Leonida like the Rusty Anchor You can practice solo or take on an opponent to win some cash.","id":"u.help.play_pool_at_various_ven_505aa5","ns":"ui.help"}
+{"en":"Player","id":"u.help.player_64aee8","ns":"ui.help"}
+{"en":"Plays the cop radio, phone, GPS, and some mini game audio through your controller speaker.","id":"u.help.plays_the_cop_radio_phon_398c62","ns":"ui.help"}
+{"en":"Plays the cop scanner audio on the controller speaker.","id":"u.help.plays_the_cop_scanner_au_9cdc37","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Pool","id":"u.help.pool_f13024","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Precision: Aim responsiveness is slower when partially pushing and will increase quickly when fully pushed.","id":"u.help.precision_aim_responsive_e478e6","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"Press again to leave cover.","id":"u.help.press_again_to_leave_cov_4da154","ns":"ui.help"}
+{"ctx":"icons in order: face_down, face_left","en":"Press before an incoming attack to counter, then follow up with to attack during an opening.","id":"u.help.press_before_an_incoming_c079c4","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"Press immediately after climbing an obstacle to jump again. Chain your jumps together to keep momentum.","id":"u.help.press_immediately_after_181f89","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l, trigger_r, stick_l, stick_l","en":"Press or to make sharp turns. Hold to descend faster or to slow down.","id":"u.help.press_or_to_make_sharp_t_38cc89","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Press to browse the shop menu","id":"u.help.press_to_browse_the_shop_0edb42","ns":"ui.help"}
+{"ctx":"icons in order: face_up, face_left","en":"Press to check the door handle of a parked vehicle to see if it's locked. A quick but loud way to break in is to press to smash the window.","id":"u.help.press_to_check_the_door_644866","ns":"ui.help"}
+{"ctx":"icons in order: face_right","en":"Press to crouch. While crouched, you'll be harder to detect and moving slowly will reduce the amount of noise you make.","id":"u.help.press_to_crouch_while_cr_144d3c","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press","en":"Press to deploy any landing gear if needed. When close to the ground, keep the nose up until you touch down.","id":"u.help.press_to_deploy_any_land_af4200","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"Press to deploy your parachute at the right moment.","id":"u.help.press_to_deploy_your_par_23c819","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Press to dodge.","id":"u.help.press_to_dodge_ac1888","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Press to fight.","id":"u.help.press_to_fight_bb05bd","ns":"ui.help"}
+{"ctx":"icons in order: view_touchpad, face_down, ICON","en":"Press to open the map, then press to set a destination","id":"u.help.press_to_open_the_map_th_305030","ns":"ui.help"}
+{"ctx":"icons in order: view_touchpad, dpad_right","en":"Press to open the map, then press to view the index.","id":"u.help.press_to_open_the_map_th_695798","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Press to talk","id":"u.help.press_to_talk_d3eb14","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, trigger_r","en":"Press to throw a grenade, or hold to pull the pin and prime it before throwing.","id":"u.help.press_to_throw_a_grenade_3bb36c","ns":"ui.help"}
+{"ctx":"icons in order: dpad_up","en":"Press to use your phone.","id":"u.help.press_to_use_your_phone_46f3c2","ns":"ui.help"}
+{"ctx":"icons in order: stick_r_press","en":"Press to yell at nearby pedestrians or drivers.","id":"u.help.press_to_yell_at_nearby_fdacd9","ns":"ui.help"}
+{"ctx":"icons in order: face_up","en":"Press while aiming to swap to another weapon without opening your loadout.","id":"u.help.press_while_aiming_to_sw_a24451","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"Press while in a vehicle to give the middle finger.","id":"u.help.press_while_in_a_vehicle_d8ab42","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Professional","id":"u.help.professional_19c73a","ns":"ui.help"}
+{"en":"Prove your marksmanship and earn rewards at Leonida's shooting ranges.","id":"u.help.prove_your_marksmanship_85221e","ns":"ui.help"}
+{"en":"Provides audio descriptions for cutscenes.","id":"u.help.provides_audio_descripti_18e135","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Psycho","id":"u.help.psycho_4d796c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Pull: Pull to reel in a fish.","id":"u.help.pull_pull_to_reel_in_a_f_290639","ns":"ui.help"}
+{"critical":true,"en":"Purchase a longarm","id":"u.help.purchase_a_longarm_63025f","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON, shoulder_l, shoulder_r","en":"Purchase headphones at any electronics store Access them by opening your loadout then pressing","id":"u.help.purchase_headphones_at_a_2ee8a1","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Purchase, modify, and manage your weapons at Ammu-Nations across Leonida.","id":"u.help.purchase_modify_and_mana_0d0d4a","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Purchase new weapons, equipment, and mods at any Ammu-Nation","id":"u.help.purchase_new_weapons_equ_e8f751","ns":"ui.help"}
+{"en":"Push left to look left, and right to look right.","id":"u.help.push_left_to_look_left_a_a706f1","ns":"ui.help"}
+{"en":"Push left to rotate left, and right to rotate right.","id":"u.help.push_left_to_rotate_left_575d80","ns":"ui.help"}
+{"en":"Push left to rotate right, and right to rotate left.","id":"u.help.push_left_to_rotate_righ_cd4e06","ns":"ui.help"}
+{"en":"Race tracks, off-roading courses, and illegal street races can be found across Leonida, offering opportunities to compete to earn rewards.","id":"u.help.race_tracks_off_roading_b7a198","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Recorded by CCTV","id":"u.help.recorded_by_cctv_54f867","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Recorded by cloud CCTV","id":"u.help.recorded_by_cloud_cctv_7eabc4","ns":"ui.help"}
+{"en":"Recover focus faster or extend it by consuming certain drinks, like coffee or tea.","id":"u.help.recover_focus_faster_or_12c61b","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON, ICON","en":"Recover it fully by taking Zombix, consuming certain food and drinks, and sleeping at your safehouse Zombix is available to buy at local grocery stores but can also be found around Leonida.","id":"u.help.recover_it_fully_by_taki_61617b","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Recover owned weapons from the trunk of your personal vehicle or from an Ammu-Nation weapon locker","id":"u.help.recover_owned_weapons_fr_9df566","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Recover stamina faster or temporarily extend it by consuming certain food and drinks, like protein bars and sodas. Sleeping at your safehouse will also buff your stamina capacity.","id":"u.help.recover_stamina_faster_o_ef6208","ns":"ui.help"}
+{"en":"Reduces damage taken by your vehicle.","id":"u.help.reduces_damage_taken_by_f6a961","ns":"ui.help"}
+{"en":"Reduces enemy health and damage taken by your character.","id":"u.help.reduces_enemy_health_and_99cf15","ns":"ui.help"}
+{"en":"Reduces ringing effects after explosions.","id":"u.help.reduces_ringing_effects_ad234c","ns":"ui.help"}
+{"en":"Regular CCTV recordings are stored on site and can be destroyed.","id":"u.help.regular_cctv_recordings_60e62a","ns":"ui.help"}
+{"en":"Regularly murdering defenseless civilians, killing a lot of cops, and killing domestic and vulnerable animals will contribute to a psycho profile.","id":"u.help.regularly_murdering_defe_a78201","ns":"ui.help"}
+{"en":"Remembers your camera preferences in different situations, such as for on foot, vehicles, bikes, boats, or aircraft.","id":"u.help.remembers_your_camera_pr_574639","ns":"ui.help"}
+{"en":"Removing these recognition icons makes it much easier to escape an area that has heat.","id":"u.help.removing_these_recogniti_3d953e","ns":"ui.help"}
+{"critical":true,"en":"Restore the engine","id":"u.help.restore_the_engine_566214","ns":"ui.help"}
+{"en":"Restricted: Only available in safe scenarios.","id":"u.help.restricted_only_availabl_08d5ce","ns":"ui.help"}
+{"ctx":"icons in order: face_up","en":"Robbing people on the street is a quick way to make some cash. Aim your weapon at them and press to demand their valuables.","id":"u.help.robbing_people_on_the_st_16790c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Rotate: Rotate to reel in a fish.","id":"u.help.rotate_rotate_to_reel_in_0cf941","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Run: Your max speed will be a run when is fully pushed. Ease off the stick to move at slower speeds.","id":"u.help.run_your_max_speed_will_57fb12","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Running on Empty (1/4)","id":"u.help.running_on_empty_1_4_40f947","ns":"ui.help"}
+{"en":"Scan the QR code with your phone, or visit support.rockstargames.com/","id":"u.help.scan_the_qr_code_with_yo_1e0d88","ns":"ui.help"}
+{"en":"Scan the QR code with your phone, or visit rockstargames.com/VI/credits","id":"u.help.scan_the_qr_code_with_yo_7eb980","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON, ICON","en":"Scanning will show a vehicle's stats, condition, and what kind of security it has installed, including alarms and trackers","id":"u.help.scanning_will_show_a_veh_8d1aac","ns":"ui.help"}
+{"en":"Shakes the camera in situations such as running or crashing a car.","id":"u.help.shakes_the_camera_in_sit_0d86cf","ns":"ui.help"}
+{"en":"Shoot while running towards the hoop to do a layup.","id":"u.help.shoot_while_running_towa_a041ac","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Shooting ranges","id":"u.help.shooting_ranges_bd98a4","ns":"ui.help"}
+{"en":"Shows a persistent dot in the center of the screen that may aid with motion sickness.","id":"u.help.shows_a_persistent_dot_i_06dbab","ns":"ui.help"}
+{"en":"Shows dismemberment for certain types of damage and injuries.","id":"u.help.shows_dismemberment_for_c0f1f0","ns":"ui.help"}
+{"en":"Shows hit markers around the reticle when damaging targets.","id":"u.help.shows_hit_markers_around_020976","ns":"ui.help"}
+{"en":"Side Missions","id":"u.help.side_missions_fe6e45","ns":"ui.help"}
+{"en":"Simple: A dot with a ring that varies with accuracy.","id":"u.help.simple_a_dot_with_a_ring_f93c57","ns":"ui.help"}
+{"en":"Simplifies the interactions needed for situations such as exercising, hotwiring, and basketball.","id":"u.help.simplifies_the_interacti_dfbd08","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Sleep at your safehouse to move time forward.","id":"u.help.sleep_at_your_safehouse_7a22ea","ns":"ui.help"}
+{"en":"Sleeping also restores your health and focus, and temporarily buffs your stamina.","id":"u.help.sleeping_also_restores_y_e56edc","ns":"ui.help"}
+{"en":"Slows down the movement of the reticle while aiming at a target.","id":"u.help.slows_down_the_movement_d8e5e6","ns":"ui.help"}
+{"en":"Small things can make a difference, like greeting your partner when you meet up, buying them a drink, or holding hands.","id":"u.help.small_things_can_make_a_7cb9f0","ns":"ui.help"}
+{"en":"Small will affect some of the HUD but not menus.","id":"u.help.small_will_affect_some_o_bf3ac0","ns":"ui.help"}
+{"en":"Solid: Displays an opaque background.","id":"u.help.solid_displays_an_opaque_a955c5","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Some businesses use CCTV to protect their premises. If you're recorded committing a crime, the cops can use this footage to identify you once they arrive.","id":"u.help.some_businesses_use_cctv_02135f","ns":"ui.help"}
+{"en":"Some services around Leonida are digital only, and will require a BuckMe account.","id":"u.help.some_services_around_leo_0c2172","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Some vehicles are fitted with standard trackers","id":"u.help.some_vehicles_are_fitted_ba5d9e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Sports cards and other collectible trading cards can be found around Leonida and sold at a pawn shop","id":"u.help.sports_cards_and_other_c_90507f","ns":"ui.help"}
+{"en":"Standard: Aim responsiveness is balanced between speed and precision.","id":"u.help.standard_aim_responsiven_a9bed3","ns":"ui.help"}
+{"en":"Stands you up automatically when activating sprint instead of staying in a crouch.","id":"u.help.stands_you_up_automatica_b41242","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Start a game by picking up a cue or take on an opponent by interacting with them.","id":"u.help.start_a_game_by_picking_f8da77","ns":"ui.help"}
+{"en":"Stay in touch with people via the Contacts app and on WhatUp.","id":"u.help.stay_in_touch_with_peopl_6e9ad3","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Stores and businesses in Leonida take pocket cash for purchases up to $1,000.","id":"u.help.stores_and_businesses_in_43ad12","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Stow stash bags in the trunk of your vehicle before heading to a drop-off for easy transport.","id":"u.help.stow_stash_bags_in_the_t_8abea3","ns":"ui.help"}
+{"en":"Street Trash 3: DeZombifier is an extraction shooter, available on arcade machines and home consoles.","id":"u.help.street_trash_3_dezombifi_a2aa56","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Strength workouts can permanently extend your health bar while building muscle.","id":"u.help.strength_workouts_can_pe_ced3ca","ns":"ui.help"}
+{"en":"Studying an animal tells you more about the species, including the best weapon to take it down clean.","id":"u.help.studying_an_animal_tells_9826b1","ns":"ui.help"}
+{"en":"Sustained fire may reduce your accuracy, so firing in shorter bursts can help keep your shots on target.","id":"u.help.sustained_fire_may_reduc_8ae0c5","ns":"ui.help"}
+{"en":"Sways your weapon while aiming for a more realistic feel.","id":"u.help.sways_your_weapon_while_59305e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Switch between customizable owned weapons and any unique variants you've found at a weapon locker","id":"u.help.switch_between_customiza_d24973","ns":"ui.help"}
+{"en":"Switches to cinematic views when you've been inactive for a while.","id":"u.help.switches_to_cinematic_vi_dcc804","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"Taking cover makes you harder to hit. Press to find cover and duck behind the nearest obstacle.","id":"u.help.taking_cover_makes_you_h_330e52","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The best place to do cardio exercises is in a gym via running, cycling, and using the punching bag.","id":"u.help.the_best_place_to_do_car_48f6b1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The best place to do strength exercises is in a gym via bench presses, chest flys, deadlifts, and more.","id":"u.help.the_best_place_to_do_str_f01f92","ns":"ui.help"}
+{"en":"The best times to catch large fish are sunrise and sunset. Bad weather will make fish harder to catch.","id":"u.help.the_best_times_to_catch_670aca","ns":"ui.help"}
+{"en":"The camera height while on foot.","id":"u.help.the_camera_height_while_1a02ee","ns":"ui.help"}
+{"en":"The camera height while in any vehicle including aircraft.","id":"u.help.the_camera_height_while_b5a6fa","ns":"ui.help"}
+{"en":"The camera will align to the horizon inside this deadzone.","id":"u.help.the_camera_will_align_to_f90714","ns":"ui.help"}
+{"en":"The camera will follow an aircraft if it rolls.","id":"u.help.the_camera_will_follow_a_f0b697","ns":"ui.help"}
+{"en":"The clock format used for time.","id":"u.help.the_clock_format_used_fo_7660f1","ns":"ui.help"}
+{"en":"The colors across the UI and HUD.","id":"u.help.the_colors_across_the_ui_6242b3","ns":"ui.help"}
+{"en":"The compass can be used to support the minimap or as an alternate method of navigation.","id":"u.help.the_compass_can_be_used_051b59","ns":"ui.help"}
+{"en":"The cops are coming for you. They have visual on you and your identity is known.","id":"u.help.the_cops_are_coming_for_89f436","ns":"ui.help"}
+{"en":"The cops don't have a visual description of you, your partner, or your vehicle.","id":"u.help.the_cops_don_t_have_a_vi_882ab9","ns":"ui.help"}
+{"en":"The cops have lost visual, but they're still in pursuit and will keep looking for you.","id":"u.help.the_cops_have_lost_visua_f38e81","ns":"ui.help"}
+{"en":"The different clothing stores you've discovered are categorized in the map index, ranging from thrift to formalwear.","id":"u.help.the_different_clothing_s_a5484f","ns":"ui.help"}
+{"en":"The follow speed delay before the camera returns behind your character as a passenger in a land or water vehicle.","id":"u.help.the_follow_speed_delay_b_b201c2","ns":"ui.help"}
+{"en":"The follow speed delay before the camera returns behind your character while driving a land or water vehicle.","id":"u.help.the_follow_speed_delay_b_cb7ea4","ns":"ui.help"}
+{"en":"The frequency of the slow motion, cinematic view during certain kills.","id":"u.help.the_frequency_of_the_slo_087520","ns":"ui.help"}
+{"en":"The frequency of the slow motion, cinematic view during certain vehicle crashes.","id":"u.help.the_frequency_of_the_slo_d9c8ec","ns":"ui.help"}
+{"en":"The Ganado has seen better days. Get it fixed up and a new coat of paint at Joey's mod shop before Lucia's release.","id":"u.help.the_ganado_has_seen_bett_0578ae","ns":"ui.help"}
+{"en":"The horizontal speed of the camera when returning behind your character while underwater.","id":"u.help.the_horizontal_speed_of_040102","ns":"ui.help"}
+{"en":"The horizontal speed of the camera when returning behind your character while on foot.","id":"u.help.the_horizontal_speed_of_81f349","ns":"ui.help"}
+{"en":"The horizontal speed of the camera when returning behind your character while driving a land or water vehicle.","id":"u.help.the_horizontal_speed_of_978dde","ns":"ui.help"}
+{"en":"The horizontal speed of the camera when returning behind your character as a passenger in a land or water vehicle.","id":"u.help.the_horizontal_speed_of_d7b999","ns":"ui.help"}
+{"en":"The horizontal speed of the camera when returning behind your character while flying an aircraft.","id":"u.help.the_horizontal_speed_of_f9933a","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON, ICON","en":"The HUD will display other important info, like health stamina focus and more.","id":"u.help.the_hud_will_display_oth_04d679","ns":"ui.help"}
+{"en":"The index shows all the tasks and locations you've discovered. Explore the different sections and hover over a task or location to learn more about it.","id":"u.help.the_index_shows_all_the_e56e50","ns":"ui.help"}
+{"en":"The intensity of blood and gore for damage and injuries.","id":"u.help.the_intensity_of_blood_a_56b675","ns":"ui.help"}
+{"en":"The intensity of motion blur effects when moving your character or the camera quickly.","id":"u.help.the_intensity_of_motion_6a3ce1","ns":"ui.help"}
+{"en":"The intensity of screen edge effects that warn of cops and off-screen threats.","id":"u.help.the_intensity_of_screen_6e8414","ns":"ui.help"}
+{"en":"The intensity of screen edge hit effects, such as blood spatters, bullet whizz by, and armor hits.","id":"u.help.the_intensity_of_screen_78655a","ns":"ui.help"}
+{"en":"The intensity of screen effects for your character status, such as being low on health or stamina.","id":"u.help.the_intensity_of_screen_fae574","ns":"ui.help"}
+{"en":"The language of the UI.","id":"u.help.the_language_of_the_ui_1aa69d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The last unowned vehicle you drove will be marked on the map","id":"u.help.the_last_unowned_vehicle_1be981","ns":"ui.help"}
+{"en":"The loadout will show anything you're carrying, including smokes, accessories, and gear.","id":"u.help.the_loadout_will_show_an_a796af","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The max movement speed when using .","id":"u.help.the_max_movement_speed_w_b5e6f4","ns":"ui.help"}
+{"en":"The more serious your offenses, the higher your wanted level and the harder the cops will come after you.","id":"u.help.the_more_serious_your_of_f3b3a3","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The movement speed when using during combat.","id":"u.help.the_movement_speed_when_cedb72","ns":"ui.help"}
+{"en":"The overall volume of the game.","id":"u.help.the_overall_volume_of_th_590d79","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The sensitivity of the horizontal camera speed when using while aiming.","id":"u.help.the_sensitivity_of_the_h_1b87e4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The sensitivity of the horizontal camera speed when using to look around.","id":"u.help.the_sensitivity_of_the_h_fdf4f8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The sensitivity of the vertical camera speed when using while aiming.","id":"u.help.the_sensitivity_of_the_v_93d1ad","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The sensitivity of the vertical camera speed when using to look around.","id":"u.help.the_sensitivity_of_the_v_d0d791","ns":"ui.help"}
+{"en":"The size of blips on the map.","id":"u.help.the_size_of_blips_on_the_ccbb17","ns":"ui.help"}
+{"en":"The size of blips on the minimap.","id":"u.help.the_size_of_blips_on_the_fb49e7","ns":"ui.help"}
+{"en":"The size of in-world markers and blips on the compass.","id":"u.help.the_size_of_in_world_mar_771349","ns":"ui.help"}
+{"en":"The size of text, icons, and button prompts.","id":"u.help.the_size_of_text_icons_a_ae340f","ns":"ui.help"}
+{"en":"The size of the deadzone applied to the aircraft's roll.","id":"u.help.the_size_of_the_deadzone_d58822","ns":"ui.help"}
+{"en":"The size of the minimap on the HUD.","id":"u.help.the_size_of_the_minimap_40e86a","ns":"ui.help"}
+{"en":"The size of the subtitles and closed captions.","id":"u.help.the_size_of_the_subtitle_cbc088","ns":"ui.help"}
+{"en":"The size of the weapon reticle displayed on screen.","id":"u.help.the_size_of_the_weapon_r_9d7925","ns":"ui.help"}
+{"en":"The speed of the camera when following an aircraft's roll.","id":"u.help.the_speed_of_the_camera_af1ba1","ns":"ui.help"}
+{"en":"The strength of vibration from your controller.","id":"u.help.the_strength_of_vibratio_668e91","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The trunk of a personal vehicle allows you to manage your loadout, change your outfit, and store and transport items like stash bags","id":"u.help.the_trunk_of_a_personal_3ca56e","ns":"ui.help"}
+{"en":"The unit of measurement used for temperature.","id":"u.help.the_unit_of_measurement_050c77","ns":"ui.help"}
+{"en":"The unit of measurement used for weight.","id":"u.help.the_unit_of_measurement_a326b9","ns":"ui.help"}
+{"en":"The vertical speed of the camera when returning behind your character while flying an aircraft.","id":"u.help.the_vertical_speed_of_th_08f168","ns":"ui.help"}
+{"en":"The vertical speed of the camera when returning behind your character while underwater.","id":"u.help.the_vertical_speed_of_th_13cb33","ns":"ui.help"}
+{"en":"The vertical speed of the camera when returning behind your character as a passenger in a land or water vehicle.","id":"u.help.the_vertical_speed_of_th_3570ec","ns":"ui.help"}
+{"en":"The vertical speed of the camera when returning behind your character while on foot.","id":"u.help.the_vertical_speed_of_th_7833e5","ns":"ui.help"}
+{"en":"The vertical speed of the camera when returning behind your character while driving a land or water vehicle.","id":"u.help.the_vertical_speed_of_th_a1f09c","ns":"ui.help"}
+{"en":"The visibility of prompts when they are hidden behind your character.","id":"u.help.the_visibility_of_prompt_d3d3e1","ns":"ui.help"}
+{"en":"The visibility of the reticle when a weapon is equipped and not aiming.","id":"u.help.the_visibility_of_the_re_d63f6b","ns":"ui.help"}
+{"en":"The visibility of the reticle when aiming.","id":"u.help.the_visibility_of_the_re_fbeadc","ns":"ui.help"}
+{"en":"The volume of all sound effects.","id":"u.help.the_volume_of_all_sound_a6e85d","ns":"ui.help"}
+{"en":"The volume of in-world media, such as the TV and radio.","id":"u.help.the_volume_of_in_world_m_272a1a","ns":"ui.help"}
+{"en":"The volume of the dialogue.","id":"u.help.the_volume_of_the_dialog_ffb262","ns":"ui.help"}
+{"en":"The volume of the music.","id":"u.help.the_volume_of_the_music_488a69","ns":"ui.help"}
+{"en":"The volume of the UI.","id":"u.help.the_volume_of_the_ui_3e035b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"The way responds while aiming.","id":"u.help.the_way_responds_while_a_3bedbc","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, trigger_r","en":"There are basketball hoops all around Leonida. Find a ball nearby, then hold and release to shoot. Increase your accuracy by releasing at the right point of your shot.","id":"u.help.there_are_basketball_hoo_2803e4","ns":"ui.help"}
+{"en":"These icons indicate information the cops can use to identify you after a crime.","id":"u.help.these_icons_indicate_inf_21f528","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"These venues offer music and dancing. Some will also have a jukebox, pool tables arcade games, and offer private services.","id":"u.help.these_venues_offer_music_6bd964","ns":"ui.help"}
+{"en":"They will also offer pro builds, installing a custom package of mods and cosmetics.","id":"u.help.they_will_also_offer_pro_2a66a9","ns":"ui.help"}
+{"en":"They will have little to immediately spot you as a suspect, but will still be on the lookout in the area with heat.","id":"u.help.they_will_have_little_to_c428d8","ns":"ui.help"}
+{"en":"This can be handy if your vehicle is out of fuel or otherwise immobilized.","id":"u.help.this_can_be_handy_if_you_d056dc","ns":"ui.help"}
+{"en":"This can help with controllers experiencing stick drift to not register smaller movements.","id":"u.help.this_can_help_with_contr_b0bcdd","ns":"ui.help"}
+{"en":"This is a subtitle.","id":"u.help.this_is_a_subtitle_d9420f","ns":"ui.help"}
+{"en":"Time Jackers: Rewind is a twin-stick sci-fi shooter, and Tenebrae Lux is an indie puzzle game. Both are available on home consoles.","id":"u.help.time_jackers_rewind_is_a_39a075","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: A limited amount of unowned weapons can be stowed in your trunk","id":"u.help.tip_a_limited_amount_of_4404f0","ns":"ui.help"}
+{"en":"Tip: After you hit an illegal operation, the criminals will disperse for a while before returning.","id":"u.help.tip_after_you_hit_an_ill_a6ed73","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Tip: Any new clothing you purchase will be added to Jason or Lucia's wardrobe","id":"u.help.tip_any_new_clothing_you_8ba35e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Be on the lookout for CCTV and destroy any footage for a cleaner getaway.","id":"u.help.tip_be_on_the_lookout_fo_5438a7","ns":"ui.help"}
+{"en":"Tip: Being irredeemable will have a lasting impact on Jason and Lucia.","id":"u.help.tip_being_irredeemable_w_d5baf6","ns":"ui.help"}
+{"ctx":"icons in order: dpad_up","en":"Tip: Browse your phone during a journey by pressing","id":"u.help.tip_browse_your_phone_du_76474b","ns":"ui.help"}
+{"en":"Tip: Buying more weapons will expand the range of products offered at Ammu-Nations.","id":"u.help.tip_buying_more_weapons_9c8e1b","ns":"ui.help"}
+{"en":"Tip: Catching a fish will also add its information and its recommended lure to the Progress menu.","id":"u.help.tip_catching_a_fish_will_369d5c","ns":"ui.help"}
+{"en":"Tip: Chaining jumps allows faster traversal, especially when you're being pursued.","id":"u.help.tip_chaining_jumps_allow_ca9fd3","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Change your accessories to prevent the cops from recognizing your appearance","id":"u.help.tip_change_your_accessor_8954ab","ns":"ui.help"}
+{"en":"Tip: Change your appearance or vehicle to help reduce your chance of being recognized.","id":"u.help.tip_change_your_appearan_dbdfbf","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Check the Fitness app to keep track of your calorie intake and body shape.","id":"u.help.tip_check_the_fitness_ap_d41eed","ns":"ui.help"}
+{"en":"Tip: Check the Progress menu to review information about the animals you've studied.","id":"u.help.tip_check_the_progress_m_5d20cd","ns":"ui.help"}
+{"en":"Tip: Collectible cards will range in value based on their rarity and color variant.","id":"u.help.tip_collectible_cards_wi_b13530","ns":"ui.help"}
+{"en":"Tip: Countering requires precise timing. Watch your opponent's movements closely.","id":"u.help.tip_countering_requires_43cbfd","ns":"ui.help"}
+{"en":"Tip: Depending on your current criminal profile, incapacitations or headshots against enemies can increase your focus.","id":"u.help.tip_depending_on_your_cu_9d6ef8","ns":"ui.help"}
+{"en":"Tip: Different mods can improve or change your vehicle's race rating, like wheel kits, tires, and engine upgrades.","id":"u.help.tip_different_mods_can_i_94684d","ns":"ui.help"}
+{"ctx":"icons in order: face_up","en":"Tip: Double tap to leave the engine running on a boat and it will continue on its course, allowing you to move around the vessel freely.","id":"u.help.tip_double_tap_to_leave_9ec283","ns":"ui.help"}
+{"en":"Tip: Each app offers specific features worth checking out, and more will unlock as you progress.","id":"u.help.tip_each_app_offers_spec_cc1c83","ns":"ui.help"}
+{"en":"Tip: Each stunt jump has a unique challenge to complete. View the challenge in the map after the jump is discovered.","id":"u.help.tip_each_stunt_jump_has_a2e40e","ns":"ui.help"}
+{"en":"Tip: Even if you're on foot, find a parked vehicle and use this tactic to avoid detection.","id":"u.help.tip_even_if_you_re_on_fo_1ebacf","ns":"ui.help"}
+{"en":"Tip: Even small acts of affection and consideration can add up over time to improve a relationship.","id":"u.help.tip_even_small_acts_of_a_99d059","ns":"ui.help"}
+{"en":"Tip: Explore mods from different shops to optimize your vehicle's stats.","id":"u.help.tip_explore_mods_from_di_82ab2a","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Tip: Fill up at a gas station If you're driving an electric vehicle, recharge at an electric charging station","id":"u.help.tip_fill_up_at_a_gas_sta_12a72a","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"Tip: Fire your sidearm while driving by pressing","id":"u.help.tip_fire_your_sidearm_wh_4d1b88","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"Tip: Focus to keep a close eye on enemies nearby and check your surroundings for any objects to draw them away.","id":"u.help.tip_focus_to_keep_a_clos_fa1c99","ns":"ui.help"}
+{"en":"Tip: For an easier landing, choose your angle of approach early and avoid last-minute course corrections.","id":"u.help.tip_for_an_easier_landin_f6ba6b","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left","en":"Tip: Get in a vehicle and hold to reveal a vehicle's stats, including its race ratings.","id":"u.help.tip_get_in_a_vehicle_and_59334c","ns":"ui.help"}
+{"critical":true,"en":"Tip: Getting in an aircraft automatically equips you with a parachute in case you need to make an emergency exit.","id":"u.help.tip_getting_in_an_aircra_79844e","ns":"ui.help"}
+{"en":"Tip: Getting into a fight can knock off your headphones. Be sure to pick them up afterwards if you get in an altercation.","id":"u.help.tip_getting_into_a_fight_dd46f3","ns":"ui.help"}
+{"en":"Tip: Having bloodstains on you may raise suspicion from the cops. You can shower to clean yourself up.","id":"u.help.tip_having_bloodstains_o_1f61b6","ns":"ui.help"}
+{"critical":true,"en":"Tip: Helicopters will hover in midair if no controls are used.","id":"u.help.tip_helicopters_will_hov_637ab7","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l, stick_r_press","en":"Tip: Hold and press to more closely inspect your surroundings.","id":"u.help.tip_hold_and_press_to_mo_1728c5","ns":"ui.help"}
+{"ctx":"icons in order: stick_l, stick_r","en":"Tip: Hold and steer with to keep your momentum when flying the drone.","id":"u.help.tip_hold_and_steer_with_891ce6","ns":"ui.help"}
+{"ctx":"icons in order: dpad_down","en":"Tip: Hold to view tasks or locations nearby on the HUD.","id":"u.help.tip_hold_to_view_tasks_o_68d098","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Tip: Hold with a weapon equipped to quickly compare stats with a found weapon on the ground.","id":"u.help.tip_hold_with_a_weapon_e_f6b587","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: If the CCTV footage is stored on the cloud you won't be able to destroy it, and an alarm will eventually go off.","id":"u.help.tip_if_the_cctv_footage_0573e9","ns":"ui.help"}
+{"ctx":"icons in order: view_touchpad","en":"Tip: If you accidentally die or lose your bag in a less populated area, it may be recoverable. Check the map to see if it's still there.","id":"u.help.tip_if_you_accidentally_ef2b0c","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"Tip: If you lose sight of the ball, focus to highlight it.","id":"u.help.tip_if_you_lose_sight_of_1b6b21","ns":"ui.help"}
+{"en":"Tip: If you notice an enemy is starting to detect your location, find cover quick and get out of their line of sight.","id":"u.help.tip_if_you_notice_an_ene_1f489d","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Tip: If you're planning a larger purchase, make sure your BuckMe account has enough funds. You can deposit cash at any ATM","id":"u.help.tip_if_you_re_planning_a_65cf9d","ns":"ui.help"}
+{"ctx":"icons in order: face_left","en":"Tip: If you're riding a bike or a scooter, press to kick anything next to you.","id":"u.help.tip_if_you_re_riding_a_b_7b6b34","ns":"ui.help"}
+{"en":"Tip: If you're wanted by the cops but didn't bring a change of clothes, you can steal an outfit from a clothing store.","id":"u.help.tip_if_you_re_wanted_by_099b6d","ns":"ui.help"}
+{"en":"Tip: If you run out of ammo, swapping weapons can be faster than reloading.","id":"u.help.tip_if_you_run_out_of_am_e56e0d","ns":"ui.help"}
+{"en":"Tip: If you've committed a crime, this is your best chance to escape without incident. Flee the scene fast and you may avoid the cops entirely.","id":"u.help.tip_if_you_ve_committed_cc9d08","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Tip: If your criminal profile is psycho, headshots will increase your focus but surrendering to the cops is no longer an option.","id":"u.help.tip_if_your_criminal_pro_0634ff","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: If your criminal profile is professional, thoughtful actions and non-lethal incapacitations will increase your focus","id":"u.help.tip_if_your_criminal_pro_41f3de","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: If your criminal profile is hardened, thoughtful actions and non-lethal incapacitations will increase your focus","id":"u.help.tip_if_your_criminal_pro_6f2f9c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: If your criminal profile is violent, headshots will increase your focus","id":"u.help.tip_if_your_criminal_pro_f14f7c","ns":"ui.help"}
+{"ctx":"icons in order: face_left","en":"Tip: If your vehicle lands on its side or roof, approach it and hold to try and shove it back onto its wheels.","id":"u.help.tip_if_your_vehicle_land_c49f5f","ns":"ui.help"}
+{"en":"Tip: It's easier to evade the cops if you can break their line of sight.","id":"u.help.tip_it_s_easier_to_evade_0c5cd4","ns":"ui.help"}
+{"en":"Tip: Jason and Lucia can also play pool together.","id":"u.help.tip_jason_and_lucia_can_c485ff","ns":"ui.help"}
+{"en":"Tip: Jason and Lucia's profiles will change over time, and their status may have a lasting impact.","id":"u.help.tip_jason_and_lucia_s_pr_1c3421","ns":"ui.help"}
+{"en":"Tip: Jason and Lucia's profiles are separate, but their actions can influence each other when together.","id":"u.help.tip_jason_and_lucia_s_pr_3a47ce","ns":"ui.help"}
+{"en":"Tip: K9 units will track you relentlessly. If they're called in, keep moving or they'll hunt you down.","id":"u.help.tip_k9_units_will_track_a8d047","ns":"ui.help"}
+{"en":"Tip: Keep a low profile. Commit a new crime in the area and you run the risk of being recognized and regaining your wanted level.","id":"u.help.tip_keep_a_low_profile_c_2a7a7e","ns":"ui.help"}
+{"en":"Tip: Keep extra equipment in your trunk to restock your supplies on the go or ahead of a job.","id":"u.help.tip_keep_extra_equipment_76fc9a","ns":"ui.help"}
+{"en":"Tip: Keep some extra Zombix in your loadout in case you ever need it.","id":"u.help.tip_keep_some_extra_zomb_05c815","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Keyless vehicles can't be physically hotwired and you'll need the right tools to steal one.","id":"u.help.tip_keyless_vehicles_can_bb239e","ns":"ui.help"}
+{"critical":true,"en":"Tip: Larger stores will sell a wider range of weapons and offer exclusive cosmetic options.","id":"u.help.tip_larger_stores_will_s_2a566c","ns":"ui.help"}
+{"en":"Tip: Leave the scene without drawing attention and you may avoid a pursuit.","id":"u.help.tip_leave_the_scene_with_f2dedb","ns":"ui.help"}
+{"en":"Tip: Make sure to get some sleep before and after a workout. It will help with stamina performance and general recovery.","id":"u.help.tip_make_sure_to_get_som_801a7e","ns":"ui.help"}
+{"en":"Tip: Make sure you're well-rested before a workout. If you're tired, it will impact your stamina recovery.","id":"u.help.tip_make_sure_you_re_wel_14f441","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Tip: Manage your loadout and swap weapons at a weapon locker in an Ammu-Nation, or use your personal vehicle's trunk","id":"u.help.tip_manage_your_loadout_bc88b0","ns":"ui.help"}
+{"en":"Tip: Manage your stamina. If it's fully drained, you'll be too tired to perform some actions for a short time.","id":"u.help.tip_manage_your_stamina_e5e9a6","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Melee attacks drain your stamina bar If it's completely drained, your attacks will be less effective until you recover.","id":"u.help.tip_melee_attacks_drain_9911e3","ns":"ui.help"}
+{"en":"Tip: Other factors can affect recognition, like bloodstains or exploded dye packs.","id":"u.help.tip_other_factors_can_af_ba284b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Pay 'n' Sprays may not service some vehicles depending on the tracker installed.","id":"u.help.tip_pay_n_sprays_may_not_bd4661","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r","en":"Tip: Press to flick the lure. This will attract fish, but overuse will scare them away.","id":"u.help.tip_press_to_flick_the_l_e94831","ns":"ui.help"}
+{"critical":true,"en":"Tip: Put on a mask to cover your face before committing a crime and remove it when you're out of sight.","id":"u.help.tip_put_on_a_mask_to_cov_afcca7","ns":"ui.help"}
+{"critical":true,"en":"Tip: Save any found accessories in the wardrobe so you don't lose them when changing outfits.","id":"u.help.tip_save_any_found_acces_0a1e06","ns":"ui.help"}
+{"ctx":"icons in order: ICON, dpad_down","en":"Tip: Scan a vehicle with WAiNK to check if it has a tracker, or press while driving to check the vehicle stats on the HUD.","id":"u.help.tip_scan_a_vehicle_with_8b1801","ns":"ui.help"}
+{"en":"Tip: Sidearms can be concealed, but longarms can't. Drop them or stow them in a vehicle's trunk to hide them from the cops.","id":"u.help.tip_sidearms_can_be_conc_493c43","ns":"ui.help"}
+{"en":"Tip: Small, agile aircraft are best suited for aerial stunts. Maneuverability is more useful than speed.","id":"u.help.tip_small_agile_aircraft_874156","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Smashing the window is a fast way in, but it can also set off an alarm","id":"u.help.tip_smashing_the_window_65fd37","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"Tip: Some vehicles will have weapons installed. Hold to select a vehicle weapon.","id":"u.help.tip_some_vehicles_will_h_40fe9f","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Stash bags in your trunk may be lost if you don't escape the cops after hitting a location.","id":"u.help.tip_stash_bags_in_your_t_a88703","ns":"ui.help"}
+{"en":"Tip: Stay hidden for long enough and they'll lose you completely, but you may still have heat in the area.","id":"u.help.tip_stay_hidden_for_long_b1f637","ns":"ui.help"}
+{"en":"Tip: Swapping shoulders can give you a better angle for easier aiming in some situations.","id":"u.help.tip_swapping_shoulders_c_888114","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Take adrenaline to significantly overpower your stats, filling your focus and reducing the rate it drains.","id":"u.help.tip_take_adrenaline_to_s_9b45a9","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Take adrenaline to significantly overpower your stats, filling your stamina and reducing the rate it drains.","id":"u.help.tip_take_adrenaline_to_s_b6e5bc","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Take adrenaline to significantly overpower all of your stats for a short time, filling your health and reducing damage taken.","id":"u.help.tip_take_adrenaline_to_s_d6c851","ns":"ui.help"}
+{"critical":true,"en":"Tip: The HUD will show relevant information in the moment, like your money before making a purchase. You can adjust what appears on the HUD in the Settings menu.","id":"u.help.tip_the_hud_will_show_re_8c6293","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Tip: The location of your personal vehicle is always marked on the map and can be found in the Personal section.","id":"u.help.tip_the_location_of_your_12412d","ns":"ui.help"}
+{"en":"Tip: These courses are private property. Be wary of on-site security as you play.","id":"u.help.tip_these_courses_are_pr_df79bf","ns":"ui.help"}
+{"en":"Tip: This can be useful while being pursued by the cops, and allows you to keep moving without losing momentum.","id":"u.help.tip_this_can_be_useful_w_9b3c00","ns":"ui.help"}
+{"ctx":"icons in order: dpad_right, shoulder_r","en":"Tip: To have the strongest relationship, both Jason and Lucia need to contribute. Hold and press to switch characters.","id":"u.help.tip_to_have_the_stronges_382f07","ns":"ui.help"}
+{"en":"Tip: Track which unique variants you've discovered using the Weapons section of the Progress menu.","id":"u.help.tip_track_which_unique_v_645796","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"Tip: Use combat focus to line up your shots and improve your accuracy.","id":"u.help.tip_use_combat_focus_to_8a91a9","ns":"ui.help"}
+{"en":"Tip: Using focus out of combat, like when searching your surroundings, won't drain your focus bar.","id":"u.help.tip_using_focus_out_of_c_5e5615","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left","en":"Tip: View a vehicle's info while driving it by holding","id":"u.help.tip_view_a_vehicle_s_inf_87937b","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: View regular bars and restaurants in the Food & Drink section of the map index.","id":"u.help.tip_view_regular_bars_an_ded1d7","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: Wear a mask during a mugging, then take it off when you're out of sight so it's harder for cops to recognize you","id":"u.help.tip_wear_a_mask_during_a_cefc65","ns":"ui.help"}
+{"ctx":"icons in order: face_left","en":"Tip: When breaking into a trunk, hold to clear it out and to stash your own items.","id":"u.help.tip_when_breaking_into_a_b116bb","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"Tip: While aiming a firearm, you can hold to quickly throw your last equipped explosive.","id":"u.help.tip_while_aiming_a_firea_0ed248","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: view_touchpad","en":"Tip: While playing, press to open the game's pause menu while playing to exit or restart.","id":"u.help.tip_while_playing_press_a771ad","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l","en":"Tip: While underwater, hold to strafe in the water or swim backwards.","id":"u.help.tip_while_underwater_hol_7c10de","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: You can also change clothes in the changing room at some stores.","id":"u.help.tip_you_can_also_change_1ae4fc","ns":"ui.help"}
+{"en":"Tip: You can also do this while driving watercraft when you need to make a tight turn.","id":"u.help.tip_you_can_also_do_this_d30d88","ns":"ui.help"}
+{"en":"Tip: You can also find workout equipment like weight benches around Leonida.","id":"u.help.tip_you_can_also_find_wo_bd4f7c","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: You can also get minor repairs at a gas station","id":"u.help.tip_you_can_also_get_min_283202","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: You can also move weapons to your personal vehicle's trunk for easier access on the go.","id":"u.help.tip_you_can_also_move_we_3c72a7","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Tip: You can buy headphones at an electronics shop to listen to the radio on foot.","id":"u.help.tip_you_can_buy_headphon_64ee9b","ns":"ui.help"}
+{"en":"Tip: You can lose all your pocket cash if you're wasted or busted, so it's a good idea to not carry too much.","id":"u.help.tip_you_can_lose_all_you_c72eaa","ns":"ui.help"}
+{"en":"Tip: You can only set one destination at a time, but can add multiple markers to the map to help remember useful locations.","id":"u.help.tip_you_can_only_set_one_df4c09","ns":"ui.help"}
+{"en":"Tip: You can play for free at the abandoned Dino Golf course in Frogswater.","id":"u.help.tip_you_can_play_for_fre_db33f3","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r","en":"Tip: You can press while behind cover to fire your gun, then quickly duck back.","id":"u.help.tip_you_can_press_while_043184","ns":"ui.help"}
+{"en":"Tip: You can review information about WAiNK locations you've scanned in the Progress menu.","id":"u.help.tip_you_can_review_infor_3449f2","ns":"ui.help"}
+{"en":"Tip: You can set your helmet to auto equip in the Gameplay tab of the Settings menu.","id":"u.help.tip_you_can_set_your_hel_2f7534","ns":"ui.help"}
+{"en":"Tip: You can shoot from the hip without aiming, and sacrifice accuracy for mobility.","id":"u.help.tip_you_can_shoot_from_t_df7b1d","ns":"ui.help"}
+{"en":"Tip: You can steal clothing from some stores while wanted to quickly change your outfit.","id":"u.help.tip_you_can_steal_clothi_ed6117","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Tip: You can store extra body armor in your trunk when purchasing it at Ammu-Nations.","id":"u.help.tip_you_can_store_extra_b0cfc4","ns":"ui.help"}
+{"en":"Tip: You can try stealing your vehicle and stash bags back from the impound lot, but get out quick before the cops ID you.","id":"u.help.tip_you_can_try_stealing_ab5535","ns":"ui.help"}
+{"en":"Tip: You'll usually find a parachute at the site of a base jump.","id":"u.help.tip_you_ll_usually_find_5e5743","ns":"ui.help"}
+{"en":"Tip: You're more likely to get away if you focus on slowing the cops down rather than shooting to kill. Shooting out cop car tires will slow their pursuit, and helicopters may retreat if shot at.","id":"u.help.tip_you_re_more_likely_t_72ea08","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l, trigger_r","en":"To aim your shot, hold then hold and release when the two reticle rings overlap.","id":"u.help.to_aim_your_shot_hold_th_fbb5c0","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"To have your vehicle repaired, visit a Pay 'n' Spray or mod shop","id":"u.help.to_have_your_vehicle_rep_ab3715","ns":"ui.help"}
+{"ctx":"icons in order: stick_l, stick_r","en":"To hotwire a vehicle, bring together and at the right spots to fill the semi-circles and start the engine.","id":"u.help.to_hotwire_a_vehicle_bri_d27cfb","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l, dpad_up","en":"To interact with anyone, hold while looking at them. While in a vehicle, hold to interact with people.","id":"u.help.to_interact_with_anyone_d476a9","ns":"ui.help"}
+{"ctx":"icons in order: trigger_l, stick_l","en":"To land safely, hold to reduce your speed and use to reduce your altitude steadily.","id":"u.help.to_land_safely_hold_to_r_d10fb4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"To lessen the risk of losing cash, deposit it at an ATM","id":"u.help.to_lessen_the_risk_of_lo_66dc77","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l, shoulder_r, face_down","en":"To manage body armor on the move, hold and press to access it. Select the armor and press to equip or unequip it.","id":"u.help.to_manage_body_armor_on_8a2cfc","ns":"ui.help"}
+{"en":"To move your profile from hardened to professional, find ways to avoid violence and keep the destruction you cause to a minimum.","id":"u.help.to_move_your_profile_fro_13db43","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"To race, you will need a vehicle with a high enough race rating suitable for the course.","id":"u.help.to_race_you_will_need_a_77c85f","ns":"ui.help"}
+{"critical":true,"en":"To use a gym, buy a membership at the front desk. Leonida's gyms range from basic to high-end, with different facilities and equipment.","id":"u.help.to_use_a_gym_buy_a_membe_42d5f6","ns":"ui.help"}
+{"en":"Transparent: Displays a partially transparent background.","id":"u.help.transparent_displays_a_p_1ddca0","ns":"ui.help"}
+{"en":"Unavailable when using headphones.","id":"u.help.unavailable_when_using_h_c9853f","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Unique variants are bespoke weapons discovered while exploring, and can't be modified.","id":"u.help.unique_variants_are_besp_8284d2","ns":"ui.help"}
+{"en":"Unowned vehicles can't be recovered if lost or destroyed. Items will be removed from the trunk if you get wasted or busted.","id":"u.help.unowned_vehicles_can_t_b_34383e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Unowned weapons are dropped by enemies or found in the world ambiently. They cannot be owned or modified.","id":"u.help.unowned_weapons_are_drop_f22458","ns":"ui.help"}
+{"en":"Unowned weapons are lost if dropped. Any you own can be recovered from a weapon locker.","id":"u.help.unowned_weapons_are_lost_486bd2","ns":"ui.help"}
+{"en":"Unrestricted: Available in all scenarios, including situations that are less safe or may lead to collisions.","id":"u.help.unrestricted_available_i_81f6e1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use it to recover owned weapons, manage your loadout, or select weapon variants","id":"u.help.use_it_to_recover_owned_d8b687","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use the Fitness app to track your workouts, body shape, and overall progression. If you miss your workout window enough times, you'll risk going down a level.","id":"u.help.use_the_fitness_app_to_t_468424","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use the Fitness app to track your workouts, calorie intake, and overall progress.","id":"u.help.use_the_fitness_app_to_t_8b9452","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Use the shower or sink at your safehouse to restore and temporarily buff your focus.","id":"u.help.use_the_shower_or_sink_a_2d49c0","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use the trunk of your personal vehicle to store and transport items, swap weapons in your loadout, and change outfits.","id":"u.help.use_the_trunk_of_your_pe_b94116","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use the wardrobe in your safehouse to change your clothes. It contains any clothing you've bought at stores.","id":"u.help.use_the_wardrobe_in_your_6bca11","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: ICON","en":"Use the wardrobe to create and save up to 10 custom outfits.","id":"u.help.use_the_wardrobe_to_crea_821a5e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use the wardrobe to manage accessories, like masks, headwear, and eyewear. You can put on or take off accessories in your loadout.","id":"u.help.use_the_wardrobe_to_mana_fc8ea9","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Use WAiNK to learn more about landmarks, sculptures, and curiosities you find. The app will notify you if something is nearby.","id":"u.help.use_waink_to_learn_more_96c71b","ns":"ui.help"}
+{"ctx":"icons in order: face_right","en":"Use your environment. Climb ladders and slip through unlocked doors. In rural areas, look for woodland and bushes. When in a stationary vehicle, hold to duck down and hide.","id":"u.help.use_your_environment_cli_357d16","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Using extreme violence can have the opposite effect, pushing their criminal profiles toward violent or even psycho","id":"u.help.using_extreme_violence_c_f840b1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Vehicle recognized","id":"u.help.vehicle_recognized_83f863","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left, stick_r","en":"Vehicles will have other functions you can control, like headlights, windows, and more. Hold and use to view the available options.","id":"u.help.vehicles_will_have_other_f77baa","ns":"ui.help"}
+{"en":"Vertical: Push up to look down, and down to look up.","id":"u.help.vertical_push_up_to_look_1cc4d7","ns":"ui.help"}
+{"en":"Vertical: Push up to move backwards, and down to move forwards.","id":"u.help.vertical_push_up_to_move_26f9db","ns":"ui.help"}
+{"en":"View the credits for Grand Theft Auto VI.","id":"u.help.view_the_credits_for_gra_1d3204","ns":"ui.help"}
+{"ctx":"icons in order: dpad_down","en":"View the HUD and current objective at any time by pressing","id":"u.help.view_the_hud_and_current_b6e9d1","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Violent","id":"u.help.violent_92d80f","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Visible weapon","id":"u.help.visible_weapon_d4befe","ns":"ui.help"}
+{"ctx":"icons in order: ICON, ICON","en":"Visit a mod shop to modify your vehicle. Mods can affect a vehicle's performance or its appearance.","id":"u.help.visit_a_mod_shop_to_modi_afa7d3","ns":"ui.help"}
+{"en":"Visit Griffin Shooting Range in Balsero and complete its timed run-and-gun ranges. You can also test your weapons at their free fire range.","id":"u.help.visit_griffin_shooting_r_697b29","ns":"ui.help"}
+{"en":"Visit Rodgers Ranch & Shooting Range near Port Gellhorn and test your aim by taking out stationary and mobile targets.","id":"u.help.visit_rodgers_ranch_shoo_ede395","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Walk: Your max speed will be a walk when is fully pushed.","id":"u.help.walk_your_max_speed_will_445db0","ns":"ui.help"}
+{"en":"Warning: This will affect how the game and scenes are presented.","id":"u.help.warning_this_will_affect_431cbf","ns":"ui.help"}
+{"en":"Warning: This will significantly change the balance and experience of gameplay.","id":"u.help.warning_this_will_signif_7aa2d3","ns":"ui.help"}
+{"en":"Warning: Turning this off may make parts of the game more difficult to play.","id":"u.help.warning_turning_this_off_2a6c87","ns":"ui.help"}
+{"en":"Warning: Turning this off will make parts of the game more difficult to play.","id":"u.help.warning_turning_this_off_414fc0","ns":"ui.help"}
+{"en":"Warning: Turning this off will make parts of the game much more difficult to play.","id":"u.help.warning_turning_this_off_5f0572","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Warning: Using may make other actions on the same input unavailable.","id":"u.help.warning_using_may_make_o_78d7db","ns":"ui.help"}
+{"en":"When a criminal's behavior is excessively violent for long enough, they will become permanently irredeemable.","id":"u.help.when_a_criminal_s_behavi_6ef17b","ns":"ui.help"}
+{"en":"When buffed, your focus bar will remain extended until you get wasted or start a new session.","id":"u.help.when_buffed_your_focus_b_89e504","ns":"ui.help"}
+{"en":"When buffed, your health capacity will increase and regenerate fully until you get wasted or start a new session.","id":"u.help.when_buffed_your_health_ca78e6","ns":"ui.help"}
+{"en":"When buffed, your stamina capacity will increase until you get wasted or start a new session.","id":"u.help.when_buffed_your_stamina_b847a3","ns":"ui.help"}
+{"en":"When in a vehicle, displays GPS route to your set destination.","id":"u.help.when_in_a_vehicle_displa_77cd14","ns":"ui.help"}
+{"ctx":"icons in order: face_right","en":"When in a vehicle, hold to duck down and hide from the cops.","id":"u.help.when_in_a_vehicle_hold_t_f5b7b4","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r, face_down","en":"When in the water, hold to dive deeper or to surface.","id":"u.help.when_in_the_water_hold_t_7886b7","ns":"ui.help"}
+{"en":"When the cops are in pursuit, keep moving and escape their wanted radius to increase your chances of losing them.","id":"u.help.when_the_cops_are_in_pur_b08215","ns":"ui.help"}
+{"en":"When you collect valuables from a robbery, they'll go into your stash bag.","id":"u.help.when_you_collect_valuabl_4175ff","ns":"ui.help"}
+{"ctx":"icons in order: stick_r_press","en":"While aiming a firearm, press to zoom in for greater accuracy.","id":"u.help.while_aiming_a_firearm_p_7ca040","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left","en":"While aiming a firearm, press to swap your view from one shoulder to the other.","id":"u.help.while_aiming_a_firearm_p_df458e","ns":"ui.help"}
+{"ctx":"icons in order: stick_r, trigger_r, dpad","en":"While choosing your clothes, examine your appearance by using to spin around or to zoom in. While zoomed in, use to focus on different items of clothing.","id":"u.help.while_choosing_your_clot_594349","ns":"ui.help"}
+{"en":"While driving, firing a weapon auto-aims to nearby targets.","id":"u.help.while_driving_firing_a_w_57c527","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l, shoulder_r","en":"While driving, press to draw your sidearm and press to fire.","id":"u.help.while_driving_press_to_d_0fb6c0","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"While fishing, press to focus and see where the fish are, then aim your cast at that spot.","id":"u.help.while_fishing_press_to_f_550664","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, trigger_l","en":"While flying a helicopter, hold to gain altitude or hold to descend.","id":"u.help.while_flying_a_helicopte_f9db0d","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r, trigger_l, stick_l","en":"While flying a plane, hold to accelerate and to slow down. Use to roll left or right, or to adjust the pitch of the aircraft.","id":"u.help.while_flying_a_plane_hol_809229","ns":"ui.help"}
+{"ctx":"icons in order: trigger_r","en":"While hidden, misdirect enemies to prevent detection. You can pick up objects like glass bottles, then press or hold to throw them and draw enemies away from you.","id":"u.help.while_hidden_misdirect_e_195373","ns":"ui.help"}
+{"ctx":"icons in order: dpad_left","en":"While in a vehicle, hold to open the radio.","id":"u.help.while_in_a_vehicle_hold_3a83e7","ns":"ui.help"}
+{"ctx":"icons in order: face_left","en":"While in a vehicle, press to hit someone with your door.","id":"u.help.while_in_a_vehicle_press_1180b5","ns":"ui.help"}
+{"ctx":"icons in order: stick_l, face_down","en":"While in cover, use to look around. Peer around a corner then press to move around it without breaking cover.","id":"u.help.while_in_cover_use_to_lo_adb442","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, shoulder_r, face_down","en":"While in water, press or hold to swim faster. Hold to dive or to surface.","id":"u.help.while_in_water_press_or_53c54d","ns":"ui.help"}
+{"critical":true,"ctx":"icons in order: stick_l, stick_r, stick_r_press","en":"While jumping, use to control your vehicle in the air. Use to change the speed of the cinematic camera, or press to exit it.","id":"u.help.while_jumping_use_to_con_3993be","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"While locked on, allows to switch to other targets nearby.","id":"u.help.while_locked_on_allows_t_a8b69c","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_r","en":"While looking through binoculars or a sniper rifle, hold to study an animal.","id":"u.help.while_looking_through_bi_c009f8","ns":"ui.help"}
+{"ctx":"icons in order: face_down","en":"While running towards a vehicle, press at the right moment to slide over the hood.","id":"u.help.while_running_towards_a_1fd884","ns":"ui.help"}
+{"ctx":"icons in order: face_left, face_left","en":"While unarmed or equipped with a melee weapon, press to attack, or hold for a heavy attack.","id":"u.help.while_unarmed_or_equippe_3fba4e","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"While you're driving a vehicle, the mod shop that specializes in your vehicle type will be visible on the map, and will offer specialty parts and services.","id":"u.help.while_you_re_driving_a_v_5124f9","ns":"ui.help"}
+{"en":"Work out at a gym to improve your stats and change your body shape.","id":"u.help.work_out_at_a_gym_to_imp_2c1dc4","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can also add up to five outfits to the trunk of your personal vehicle to change on the go.","id":"u.help.you_can_also_add_up_to_f_301d45","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can also add up to three of each type of accessory to the trunk of your personal vehicle to change on the go.","id":"u.help.you_can_also_add_up_to_t_40993b","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"You can also approach the hood of a vehicle you've been in and press to check the engine and view its details.","id":"u.help.you_can_also_approach_th_21df25","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can also change hairstyles to adjust your appearance by visiting a salon or barber","id":"u.help.you_can_also_change_hair_769a5f","ns":"ui.help"}
+{"ctx":"icons in order: stick_l_press, stick_r_press","en":"You can also focus to slow time, highlight nearby items, and to pick up on the direction of unusual noises.","id":"u.help.you_can_also_focus_to_sl_5d289f","ns":"ui.help"}
+{"en":"You can also freshen up in restrooms or stores around Leonida.","id":"u.help.you_can_also_freshen_up_db4a90","ns":"ui.help"}
+{"en":"You can also hold off the cops with suppressing fire, slowing their approach without hitting them.","id":"u.help.you_can_also_hold_off_th_438cc0","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can also hold to view nearby locations and set a destination.","id":"u.help.you_can_also_hold_to_vie_77381f","ns":"ui.help"}
+{"en":"You can also improve your relationship by completing certain tasks, doing robberies, and enjoying sports and leisure activities as a couple.","id":"u.help.you_can_also_improve_you_4332b6","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can also order a rideshare on the RydeMe app","id":"u.help.you_can_also_order_a_rid_4cedfd","ns":"ui.help"}
+{"ctx":"icons in order: dpad_down, stick_r_press","en":"You can also set a destination while using quick navigation by holding and pressing on an in-world marker.","id":"u.help.you_can_also_set_a_desti_a9a3f0","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can call Joey from your Contacts to have your vehicle repaired or delivered.","id":"u.help.you_can_call_joey_from_y_2e06a8","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can carry and access up to two sidearms and two longarms from your loadout","id":"u.help.you_can_carry_and_access_684267","ns":"ui.help"}
+{"en":"You can carry two sidearms and two longarms in your loadout at one time. There is also room for explosives, a melee weapon, and equipment like binoculars and a flashlight.","id":"u.help.you_can_carry_two_sidear_b28ac5","ns":"ui.help"}
+{"ctx":"icons in order: shoulder_l","en":"You can check the value and contents of a stash bag in your loadout","id":"u.help.you_can_check_the_value_561f79","ns":"ui.help"}
+{"ctx":"icons in order: face_down, dpad","en":"You can press to put on or take off accessories and to swap the wear style of certain items of clothing.","id":"u.help.you_can_press_to_put_on_cde4ba","ns":"ui.help"}
+{"en":"You can review the stunts you've discovered in the Progress menu.","id":"u.help.you_can_review_the_stunt_b1b6d9","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You can use the trunk of an unowned vehicle to transport items, but not to manage your loadout or change your outfit.","id":"u.help.you_can_use_the_trunk_of_cc116d","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"You may come across standout vehicles as you explore Leonida. These vehicles have unique parts that can be lost if removed at a mod shop.","id":"u.help.you_may_come_across_stan_8e143a","ns":"ui.help"}
+{"en":"You've linked your Rockstar Games account.","id":"u.help.you_ve_linked_your_rocks_5d1bf4","ns":"ui.help"}
+{"en":"Your default movement speed will override this setting if it's faster.","id":"u.help.your_default_movement_sp_e7615a","ns":"ui.help"}
+{"en":"Your focus bar drains when you use combat focus. It will recover fully over time.","id":"u.help.your_focus_bar_drains_wh_3f2c2d","ns":"ui.help"}
+{"en":"Your health bar is shown in the top left of the HUD. You'll lose health if you take damage, but your health bar will partially recover over time.","id":"u.help.your_health_bar_is_shown_195e2c","ns":"ui.help"}
+{"en":"Your stamina bar is shown in the top left of the HUD. Stamina drains when you sprint or exert yourself. It will recover fully when you take a break.","id":"u.help.your_stamina_bar_is_show_6a677d","ns":"ui.help"}
+{"en":"Your vehicle's engine can sustain damage from impacts and other hazards.","id":"u.help.your_vehicle_s_engine_ca_d87886","ns":"ui.help"}
+{"ctx":"icons in order: ICON","en":"Your vehicle will be allowed entry into an organized race only if it has a suitable race rating. Race ratings can be improved by upgrading your vehicle at a mod shop","id":"u.help.your_vehicle_will_be_all_0601e7","ns":"ui.help"}

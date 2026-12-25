@@ -1,0 +1,61 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.icon_like_words.coco",
+      "text": "coco"
+    },
+    {
+      "id": "u.tables.icon_like_words.cocoa",
+      "text": "cocoa"
+    },
+    {
+      "id": "u.tables.icon_like_words.cocoon",
+      "text": "cocoon"
+    },
+    {
+      "id": "u.tables.icon_like_words.coon",
+      "text": "coon"
+    },
+    {
+      "id": "u.tables.icon_like_words.coop",
+      "text": "coop"
+    },
+    {
+      "id": "u.tables.icon_like_words.goo",
+      "text": "goo"
+    },
+    {
+      "id": "u.tables.icon_like_words.goon",
+      "text": "goon"
+    },
+    {
+      "id": "u.tables.icon_like_words.goop",
+      "text": "goop"
+    },
+    {
+      "id": "u.tables.icon_like_words.noon",
+      "text": "noon"
+    },
+    {
+      "id": "u.tables.icon_like_words.poo",
+      "text": "poo"
+    },
+    {
+      "id": "u.tables.icon_like_words.poop",
+      "text": "poop"
+    },
+    {
+      "id": "u.tables.icon_like_words.pogo",
+      "text": "pogo"
+    },
+    {
+      "id": "u.tables.icon_like_words.capo",
+      "text": "capo"
+    },
+    {
+      "id": "u.tables.icon_like_words.agog",
+      "text": "agog"
+    }
+  ],
+  "type": "lex"
+}

@@ -1,0 +1,71 @@
+{
+  "colours": {
+    "busted_blue": "#14a1dc",
+    "failed_red": "#eb2537",
+    "highlight": "#ff7da7",
+    "wasted_red": "#d7303a",
+    "white": "#ffffff"
+  },
+  "styles": {
+    "base": {
+      "bg_color": "#000000",
+      "bg_opacity": 0.65,
+      "bold": true,
+      "font_family": "Segoe UI",
+      "font_size": 26,
+      "keep_colors": true,
+      "line_height": 1.5,
+      "outline_color": "#000000",
+      "outline_width": 0,
+      "padding": 10,
+      "radius": 10,
+      "shadow": true,
+      "text_color": "#ffffff"
+    },
+    "gta6_bordered": {
+      "bg_color": "#000000",
+      "bg_opacity": 0.65,
+      "bold": false,
+      "font_family": "Noto Sans Arabic Medium",
+      "font_size": 26,
+      "keep_colors": true,
+      "line_height": 1.5,
+      "outline_color": "#000000",
+      "outline_width": 1.2,
+      "padding": 10,
+      "radius": 10,
+      "shadow": false,
+      "text_color": "#ffffff"
+    },
+    "gta6_text": {
+      "bg_color": "#000000",
+      "bg_opacity": 0.65,
+      "bold": false,
+      "font_family": "Noto Sans Arabic Medium",
+      "font_size": 26,
+      "keep_colors": true,
+      "line_height": 1.5,
+      "outline_color": "#000000",
+      "outline_width": 0,
+      "padding": 10,
+      "radius": 10,
+      "shadow": true,
+      "text_color": "#ffffff"
+    },
+    "instructions_style": {
+      "bg_color": "#000000",
+      "bg_opacity": 0.65,
+      "bold": true,
+      "font_family": "Noto Sans Arabic Medium",
+      "font_size": 26,
+      "keep_colors": true,
+      "line_height": 1.5,
+      "outline_color": "#000000",
+      "outline_width": 1.2,
+      "padding": 10,
+      "radius": 10,
+      "shadow": false,
+      "text_color": "#ffffff"
+    }
+  }
+}

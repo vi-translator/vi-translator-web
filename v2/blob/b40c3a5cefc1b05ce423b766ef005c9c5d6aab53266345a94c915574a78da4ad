@@ -1,0 +1,371 @@
+{
+  "bubble": {
+    "card": {
+      "cell_h": {
+        "min": 3,
+        "per_h": 180
+      },
+      "emoji": "pkg:emoji.json",
+      "ground": {
+        "corner": [
+          7,
+          10
+        ],
+        "fill_min": [
+          7,
+          10
+        ],
+        "h_pct": [
+          5,
+          28
+        ],
+        "ink_max": 90,
+        "ink_pct": [
+          1,
+          25
+        ],
+        "light": [
+          [
+            140,
+            25
+          ],
+          [
+            195,
+            60
+          ]
+        ],
+        "right_pct": 95,
+        "w_pct": [
+          13,
+          26
+        ]
+      },
+      "rebase_rect": true
+    }
+  },
+  "help": {
+    "box": {
+      "accept": {
+        "left_in": 40,
+        "min_letters": 12
+      },
+      "anchor": {
+        "max_w": 445,
+        "read_h": [
+          3,
+          10
+        ],
+        "ref_h": 1080,
+        "unit": "px_ref",
+        "x": 32,
+        "y": 288,
+        "zone_h": [
+          9,
+          200
+        ]
+      },
+      "classes": {
+        "ground_max": 90,
+        "letter_lum": 190
+      },
+      "glue": [
+        "and",
+        "or",
+        "to",
+        "the",
+        "a",
+        "an",
+        "your",
+        "you",
+        "on",
+        "in",
+        "at",
+        "with",
+        "for",
+        "of",
+        "is",
+        "it",
+        "by",
+        "from",
+        "then",
+        "while",
+        "when",
+        "into",
+        "up",
+        "down"
+      ],
+      "look_alike": "table:icon_like_words",
+      "pitch": 33,
+      "under": 11
+    }
+  },
+  "instructions": {
+    "passes": [
+      "brightest",
+      "white_or_colour",
+      "outlined"
+    ],
+    "word_box_h": [
+      7,
+      10
+    ]
+  },
+  "phone": {
+    "chat": {
+      "debounce_ms": 500,
+      "emoji": "pkg:emoji.json",
+      "sender_colours": [],
+      "side_by": {
+        "b_min": 140,
+        "b_over_r": 100,
+        "share": [
+          3,
+          10
+        ]
+      },
+      "sticky": true
+    },
+    "screen": {
+      "aspect": {
+        "body_max_w": [
+          11,
+          20
+        ],
+        "max_w": [
+          9,
+          20
+        ],
+        "min_h_over_w": [
+          1,
+          2
+        ]
+      },
+      "min_frac": [
+        1,
+        8
+      ],
+      "passes": [
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 175,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 150,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 130,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 115,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 100,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 88,
+          "tint": 30
+        },
+        {
+          "body": false,
+          "grow": true,
+          "light_from": 75,
+          "tint": 30
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 175,
+          "tint": 30
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 150,
+          "tint": 30
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 130,
+          "tint": 30
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 140,
+          "tint": 75
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 105,
+          "tint": 75
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 80,
+          "tint": 75
+        },
+        {
+          "body": false,
+          "grow": false,
+          "light_from": 65,
+          "tint": 75
+        },
+        {
+          "body": false,
+          "grow": false,
+          "light_from": 52,
+          "tint": 75
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 65,
+          "tint": 75
+        },
+        {
+          "body": true,
+          "grow": false,
+          "light_from": 52,
+          "tint": 75
+        }
+      ],
+      "steady_ms": 1200,
+      "still_ms": 2500,
+      "upright_max_px": 1600
+    }
+  },
+  "subtitles": {
+    "band": [
+      1,
+      8
+    ],
+    "layout": {
+      "followers": "areas_with_ride",
+      "ride": true
+    },
+    "max_slots": 16,
+    "merge_below_lh": [
+      9,
+      10
+    ],
+    "passes": [
+      "brightest",
+      "white_or_colour",
+      "outlined"
+    ],
+    "pitch_lh": [
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        5
+      ]
+    ],
+    "row_h": [
+      90,
+      20
+    ],
+    "row_lum": 165,
+    "slot_grace_ms": 1500,
+    "speaker_colour": {
+      "bright_min": 150,
+      "chroma_min": 60,
+      "coloured_frac_min": [
+        1,
+        2
+      ],
+      "highlight": "#ff7da7",
+      "keep_top_frac": [
+        1,
+        4
+      ],
+      "name_color": {
+        "bright_min": 150,
+        "chroma_min": 22,
+        "keep_frac": [
+          2,
+          5
+        ],
+        "min_px": 12,
+        "rest_chroma_gap": 15,
+        "rest_diff": 25,
+        "rest_words": 4
+      },
+      "outline": {
+        "dark_max": 70,
+        "dilate": 3
+      },
+      "run_dist": 80,
+      "vivid_restore": {
+        "apply_to": "prefix",
+        "grey_max": 8,
+        "min_sat": [
+          9,
+          20
+        ]
+      }
+    },
+    "speaker_split": {
+      "cue_colour": "#ffffff",
+      "cues": "table:cues",
+      "grammar": "builtin:colon_name@1",
+      "lang_tags": "table:lang_tags",
+      "names_all": "pkg:speakers_en.json#/primary",
+      "names_primary": "pkg:speakers_en.json#/all",
+      "plain_colour": "#ffffff",
+      "roles": "pkg:speakers_en.json#/roles",
+      "tag": "pkg:speakers_en.json#/all"
+    },
+    "stack_h": [
+      23,
+      50
+    ]
+  },
+  "widgets": [
+    {
+      "id": "phone",
+      "kind": "widget:message_list",
+      "occupies": true,
+      "reader": {
+        "params": "pkg:instances.json#/phone",
+        "recipe": "recipe:core.recipes/screen_chat@1"
+      },
+      "reader_key": "widget:phone",
+      "switch": "phone_text"
+    },
+    {
+      "id": "bubble",
+      "kind": "widget:card",
+      "reader": {
+        "params": "pkg:instances.json#/bubble",
+        "recipe": "recipe:core.recipes/message_toast@1"
+      },
+      "reader_key": "widget:bubble",
+      "suppressed_by": [
+        "widget:phone"
+      ],
+      "switch": "phone_bubble"
+    }
+  ]
+}

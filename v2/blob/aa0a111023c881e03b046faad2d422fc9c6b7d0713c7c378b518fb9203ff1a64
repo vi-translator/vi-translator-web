@@ -1,0 +1,28 @@
+{
+  "lex_keys": {
+    "ui.buttons": "plain",
+    "ui.help": "plain",
+    "ui.help_topics": "plain",
+    "ui.menu": "plain",
+    "ui.tabs": "plain",
+    "ui.wheel": "plain"
+  },
+  "ocr_fixes": {
+    "contractions": "builtin:en_contractions@1"
+  },
+  "ocr_quirks": {
+    "instruction_glow": true,
+    "phone_scroll_fragments": true,
+    "question_as_zero": true
+  },
+  "protected": [
+    "GTA\\+\\S*",
+    "GTA\\$[0-9,.Oo]*",
+    "GTAV",
+    "GTA Online",
+    "GTA V\\b",
+    "\\S*™\\S*",
+    "\\S+\\.\\S+/\\S+",
+    "\\S+\\.com\\b"
+  ]
+}

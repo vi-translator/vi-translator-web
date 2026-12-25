@@ -1,0 +1,415 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.task_verbs.move",
+      "kind": "verb",
+      "text": "move"
+    },
+    {
+      "id": "u.tables.task_verbs.search",
+      "kind": "verb",
+      "text": "search"
+    },
+    {
+      "id": "u.tables.task_verbs.collect",
+      "kind": "verb",
+      "text": "collect"
+    },
+    {
+      "id": "u.tables.task_verbs.catch",
+      "kind": "verb",
+      "text": "catch"
+    },
+    {
+      "id": "u.tables.task_verbs.pawn",
+      "kind": "verb",
+      "text": "pawn"
+    },
+    {
+      "id": "u.tables.task_verbs.check",
+      "kind": "verb",
+      "text": "check"
+    },
+    {
+      "id": "u.tables.task_verbs.meditate",
+      "kind": "verb",
+      "text": "meditate"
+    },
+    {
+      "id": "u.tables.task_verbs.steal",
+      "kind": "verb",
+      "text": "steal"
+    },
+    {
+      "id": "u.tables.task_verbs.fence",
+      "kind": "verb",
+      "text": "fence"
+    },
+    {
+      "id": "u.tables.task_verbs.find",
+      "kind": "verb",
+      "text": "find"
+    },
+    {
+      "id": "u.tables.task_verbs.meet",
+      "kind": "verb",
+      "text": "meet"
+    },
+    {
+      "id": "u.tables.task_verbs.deliver",
+      "kind": "verb",
+      "text": "deliver"
+    },
+    {
+      "id": "u.tables.task_verbs.visit",
+      "kind": "verb",
+      "text": "visit"
+    },
+    {
+      "id": "u.tables.task_verbs.go",
+      "kind": "verb",
+      "text": "go"
+    },
+    {
+      "id": "u.tables.task_verbs.help",
+      "kind": "verb",
+      "text": "help"
+    },
+    {
+      "id": "u.tables.task_verbs.get",
+      "kind": "verb",
+      "text": "get"
+    },
+    {
+      "id": "u.tables.task_verbs.buy",
+      "kind": "verb",
+      "text": "buy"
+    },
+    {
+      "id": "u.tables.task_verbs.sell",
+      "kind": "verb",
+      "text": "sell"
+    },
+    {
+      "id": "u.tables.task_verbs.win",
+      "kind": "verb",
+      "text": "win"
+    },
+    {
+      "id": "u.tables.task_verbs.complete",
+      "kind": "verb",
+      "text": "complete"
+    },
+    {
+      "id": "u.tables.task_verbs.explore",
+      "kind": "verb",
+      "text": "explore"
+    },
+    {
+      "id": "u.tables.task_verbs.take",
+      "kind": "verb",
+      "text": "take"
+    },
+    {
+      "id": "u.tables.task_verbs.rob",
+      "kind": "verb",
+      "text": "rob"
+    },
+    {
+      "id": "u.tables.task_verbs.hunt",
+      "kind": "verb",
+      "text": "hunt"
+    },
+    {
+      "id": "u.tables.task_verbs.race",
+      "kind": "verb",
+      "text": "race"
+    },
+    {
+      "id": "u.tables.task_verbs.follow",
+      "kind": "verb",
+      "text": "follow"
+    },
+    {
+      "id": "u.tables.task_verbs.pick",
+      "kind": "verb",
+      "text": "pick"
+    },
+    {
+      "id": "u.tables.task_verbs.drive",
+      "kind": "verb",
+      "text": "drive"
+    },
+    {
+      "id": "u.tables.task_verbs.escape",
+      "kind": "verb",
+      "text": "escape"
+    },
+    {
+      "id": "u.tables.task_verbs.investigate",
+      "kind": "verb",
+      "text": "investigate"
+    },
+    {
+      "id": "u.tables.task_verbs.talk",
+      "kind": "verb",
+      "text": "talk"
+    },
+    {
+      "id": "u.tables.task_verbs.return",
+      "kind": "verb",
+      "text": "return"
+    },
+    {
+      "id": "u.tables.task_verbs.bring",
+      "kind": "verb",
+      "text": "bring"
+    },
+    {
+      "id": "u.tables.task_verbs.survive",
+      "kind": "verb",
+      "text": "survive"
+    },
+    {
+      "id": "u.tables.task_verbs.destroy",
+      "kind": "verb",
+      "text": "destroy"
+    },
+    {
+      "id": "u.tables.task_verbs.protect",
+      "kind": "verb",
+      "text": "protect"
+    },
+    {
+      "id": "u.tables.task_verbs.track",
+      "kind": "verb",
+      "text": "track"
+    },
+    {
+      "id": "u.tables.task_verbs.photograph",
+      "kind": "verb",
+      "text": "photograph"
+    },
+    {
+      "id": "u.tables.task_verbs.learn",
+      "kind": "verb",
+      "text": "learn"
+    },
+    {
+      "id": "u.tables.task_verbs.start",
+      "kind": "verb",
+      "text": "start"
+    },
+    {
+      "id": "u.tables.task_verbs.play",
+      "kind": "verb",
+      "text": "play"
+    },
+    {
+      "id": "u.tables.task_verbs.finish",
+      "kind": "verb",
+      "text": "finish"
+    },
+    {
+      "id": "u.tables.task_verbs.recover",
+      "kind": "verb",
+      "text": "recover"
+    },
+    {
+      "id": "u.tables.task_verbs.retrieve",
+      "kind": "verb",
+      "text": "retrieve"
+    },
+    {
+      "id": "u.tables.task_verbs.kill",
+      "kind": "verb",
+      "text": "kill"
+    },
+    {
+      "id": "u.tables.task_verbs.chase",
+      "kind": "verb",
+      "text": "chase"
+    },
+    {
+      "id": "u.tables.task_verbs.stop",
+      "kind": "verb",
+      "text": "stop"
+    },
+    {
+      "id": "u.tables.task_verbs.break",
+      "kind": "verb",
+      "text": "break"
+    },
+    {
+      "id": "u.tables.task_verbs.grab",
+      "kind": "verb",
+      "text": "grab"
+    },
+    {
+      "id": "u.tables.task_verbs.smash",
+      "kind": "verb",
+      "text": "smash"
+    },
+    {
+      "id": "u.tables.task_verbs.hold",
+      "kind": "verb",
+      "text": "hold"
+    },
+    {
+      "id": "u.tables.task_verbs.watch",
+      "kind": "verb",
+      "text": "watch"
+    },
+    {
+      "id": "u.tables.task_verbs.speak",
+      "kind": "verb",
+      "text": "speak"
+    },
+    {
+      "id": "u.tables.task_verbs.mentor",
+      "kind": "verb",
+      "text": "mentor"
+    },
+    {
+      "id": "u.tables.task_verbs.ask",
+      "kind": "verb",
+      "text": "ask"
+    },
+    {
+      "id": "u.tables.task_verbs.call",
+      "kind": "verb",
+      "text": "call"
+    },
+    {
+      "id": "u.tables.task_verbs.see",
+      "kind": "verb",
+      "text": "see"
+    },
+    {
+      "id": "u.tables.task_verbs.attend",
+      "kind": "verb",
+      "text": "attend"
+    },
+    {
+      "id": "u.tables.task_verbs.assist",
+      "kind": "verb",
+      "text": "assist"
+    },
+    {
+      "id": "u.tables.task_verbs.train",
+      "kind": "verb",
+      "text": "train"
+    },
+    {
+      "id": "u.tables.task_verbs.teach",
+      "kind": "verb",
+      "text": "teach"
+    },
+    {
+      "id": "u.tables.task_verbs.join",
+      "kind": "verb",
+      "text": "join"
+    },
+    {
+      "id": "u.tables.task_verbs.tail",
+      "kind": "verb",
+      "text": "tail"
+    },
+    {
+      "id": "u.tables.task_verbs.spy",
+      "kind": "verb",
+      "text": "spy"
+    },
+    {
+      "id": "u.tables.task_verbs.scout",
+      "kind": "verb",
+      "text": "scout"
+    },
+    {
+      "id": "u.tables.task_verbs.repair",
+      "kind": "verb",
+      "text": "repair"
+    },
+    {
+      "id": "u.tables.task_verbs.tow",
+      "kind": "verb",
+      "text": "tow"
+    },
+    {
+      "id": "u.tables.task_verbs.transport",
+      "kind": "verb",
+      "text": "transport"
+    },
+    {
+      "id": "u.tables.task_verbs.escort",
+      "kind": "verb",
+      "text": "escort"
+    },
+    {
+      "id": "u.tables.task_verbs.plant",
+      "kind": "verb",
+      "text": "plant"
+    },
+    {
+      "id": "u.tables.task_verbs.wait",
+      "kind": "verb",
+      "text": "wait"
+    },
+    {
+      "id": "u.tables.task_verbs.dance",
+      "kind": "verb",
+      "text": "dance"
+    },
+    {
+      "id": "u.tables.task_verbs.lose",
+      "kind": "verb",
+      "text": "lose"
+    },
+    {
+      "id": "u.tables.task_verbs.evade",
+      "kind": "verb",
+      "text": "evade"
+    },
+    {
+      "id": "u.tables.task_verbs.shoot",
+      "kind": "verb",
+      "text": "shoot"
+    },
+    {
+      "id": "u.tables.task_verbs.defend",
+      "kind": "verb",
+      "text": "defend"
+    },
+    {
+      "id": "u.tables.task_verbs.swim",
+      "kind": "verb",
+      "text": "swim"
+    },
+    {
+      "id": "u.tables.task_verbs.tell",
+      "kind": "verb",
+      "text": "tell"
+    },
+    {
+      "id": "u.tables.task_verbs.warn",
+      "kind": "verb",
+      "text": "warn"
+    },
+    {
+      "id": "u.tables.task_verbs.confront",
+      "kind": "verb",
+      "text": "confront"
+    },
+    {
+      "id": "u.tables.task_verbs.rescue",
+      "kind": "verb",
+      "text": "rescue"
+    },
+    {
+      "id": "u.tables.task_verbs.celebrate",
+      "kind": "verb",
+      "text": "celebrate"
+    }
+  ],
+  "type": "lex"
+}

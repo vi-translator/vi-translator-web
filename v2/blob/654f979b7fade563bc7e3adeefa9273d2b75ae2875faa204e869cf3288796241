@@ -1,0 +1,5 @@
+{"id":"u.tables.failed_buttons.quit","ns":"tables.failed_buttons"}
+{"id":"u.tables.failed_buttons.restart_mission","ns":"tables.failed_buttons"}
+{"id":"u.tables.failed_buttons.retry","ns":"tables.failed_buttons"}
+{"id":"u.tables.failed_buttons.retry_checkpoint","ns":"tables.failed_buttons"}
+{"id":"u.tables.failed_buttons.skip_checkpoint","ns":"tables.failed_buttons"}

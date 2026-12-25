@@ -1,0 +1,67 @@
+{
+  "detect": {
+    "helper": {
+      "fn": "controller",
+      "params": {
+        "dialogs": [
+          {
+            "en": "CONTROLLER DISCONNECTED",
+            "is": {
+              "all": [
+                {
+                  "any": [
+                    "controller",
+                    {
+                      "len": 10,
+                      "similar": "controller"
+                    }
+                  ]
+                },
+                "disconn"
+              ]
+            },
+            "line": "u.dialogs.controller_disconnected.line",
+            "title": "u.dialogs.controller_disconnected.title"
+          },
+          {
+            "en": "CHANGE CONTROL SCHEME?",
+            "is": {
+              "any": [
+                "changecontrol",
+                {
+                  "all": [
+                    "change",
+                    "scheme"
+                  ]
+                }
+              ]
+            },
+            "line": "u.dialogs.change_control_scheme.line",
+            "title": "u.dialogs.change_control_scheme.title"
+          }
+        ],
+        "fill": {
+          "controller": "DualSense®"
+        },
+        "page": "gta6_controller"
+      }
+    }
+  },
+  "id": "gta6_controller",
+  "kind": "takeover",
+  "priority": 60,
+  "read": {
+    "slots": [
+      {
+        "fn": "controller",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "same": {
+    "by": "helper"
+  },
+  "switch": "game_notices",
+  "tier": "declarative"
+}

@@ -1,0 +1,95 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.short_lists.map",
+      "kind": "r1",
+      "text": "Map"
+    },
+    {
+      "id": "u.tables.short_lists.game",
+      "kind": "r1",
+      "text": "Game"
+    },
+    {
+      "id": "u.tables.short_lists.store",
+      "kind": "r1",
+      "text": "Store"
+    },
+    {
+      "id": "u.tables.short_lists.help",
+      "kind": "r1",
+      "text": "Help"
+    },
+    {
+      "id": "u.tables.short_lists.photo_studio",
+      "kind": "r1",
+      "text": "Photo Studio"
+    },
+    {
+      "id": "u.tables.short_lists.settings",
+      "kind": "r1",
+      "text": "Settings"
+    },
+    {
+      "id": "u.tables.short_lists.all",
+      "kind": "r2",
+      "text": "All"
+    },
+    {
+      "id": "u.tables.short_lists.dialogue",
+      "kind": "r2",
+      "text": "Dialogue"
+    },
+    {
+      "id": "u.tables.short_lists.help_text",
+      "kind": "r2",
+      "text": "Help Text"
+    },
+    {
+      "id": "u.tables.short_lists.objective_text",
+      "kind": "r2",
+      "text": "Objective Text"
+    },
+    {
+      "id": "u.tables.short_lists.on_foot",
+      "kind": "r3",
+      "text": "On Foot"
+    },
+    {
+      "id": "u.tables.short_lists.aiming",
+      "kind": "r3",
+      "text": "Aiming"
+    },
+    {
+      "id": "u.tables.short_lists.melee",
+      "kind": "r3",
+      "text": "Melee"
+    },
+    {
+      "id": "u.tables.short_lists.land_water_vehicles",
+      "kind": "r3",
+      "text": "Land / Water Vehicles"
+    },
+    {
+      "id": "u.tables.short_lists.aircraft",
+      "kind": "r3",
+      "text": "Aircraft"
+    },
+    {
+      "id": "u.tables.short_lists.bicycle",
+      "kind": "r3",
+      "text": "Bicycle"
+    },
+    {
+      "id": "u.tables.short_lists.swimming",
+      "kind": "r3",
+      "text": "Swimming"
+    },
+    {
+      "id": "u.tables.short_lists.parachute",
+      "kind": "r3",
+      "text": "Parachute"
+    }
+  ],
+  "type": "sequence"
+}

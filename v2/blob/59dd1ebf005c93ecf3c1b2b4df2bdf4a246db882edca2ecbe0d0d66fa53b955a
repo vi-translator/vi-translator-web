@@ -1,0 +1,876 @@
+{
+  "about": {
+    "en": "Subtitles, instructions, help box, phone and the game's pages, from the app's built-in profile."
+  },
+  "anchors": [
+    {
+      "kind": "colour",
+      "name": "pink",
+      "rgb": "#f482bb"
+    },
+    {
+      "img": "pkg:images/templates/vilogo.png",
+      "kind": "template",
+      "name": "vilogo"
+    }
+  ],
+  "areas": "areas.json",
+  "authors": [
+    "vi-translator"
+  ],
+  "capture": {
+    "content_rect": "off",
+    "dynamic_range": "sdr",
+    "range": "full",
+    "reference": {
+      "aspect": "16:9",
+      "h": 1080,
+      "w": 1920
+    }
+  },
+  "content_rating": {
+    "adult_only": false,
+    "rating": "M",
+    "system": "esrb"
+  },
+  "defaults": {
+    "fonts": {
+      "text": "Tajawal",
+      "title": "Lalezar"
+    },
+    "highlight": "#ff7da7",
+    "readers": {
+      "area:help": "paddle",
+      "area:instructions": "paddle",
+      "area:subtitles": "auto",
+      "page:pause_map": "paddle",
+      "page:pause_map_box": "paddle",
+      "page:place_lookup": "paddle",
+      "widget:bubble": "paddle",
+      "widget:phone": "paddle"
+    }
+  },
+  "files": [
+    {
+      "path": "areas.json",
+      "sha256": "93046e7c526c2d451040879e4c1f0b716bdded50e8e09103f04f8fd7acfc0820",
+      "size": 1903
+    },
+    {
+      "path": "emoji.json",
+      "sha256": "d1673981f60195b1bab33034f2eb67bf715a7efef44df3dde9307d9599a8d564",
+      "size": 3321
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f319_1.png",
+      "sha256": "0e12f069aa0716a844b3236b9820d66bcdf53bb14050b2f6d0efe84a39ba31f5",
+      "size": 1339
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f319_2.png",
+      "sha256": "03dfc5d8f501dd66922347e5f39dce5bf5621632c2837014c2fed3fed40fd77a",
+      "size": 1431
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f319_3.png",
+      "sha256": "1386f5342733b897b3f26fdb2d9cb4b6a95c6fa00172a4847f74bad7d79bc9b1",
+      "size": 1426
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37a_1.png",
+      "sha256": "47cf1e9191600d5e39f626c46de6ab5b9b3b3d80bbe873f6669e06faa0b33410",
+      "size": 1074
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37a_2.png",
+      "sha256": "e764d04a6b54547c73e9fd3863cd27d335a997d4cd6b7ef9c32c53f058f3455b",
+      "size": 1168
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37a_3.png",
+      "sha256": "790ee13d20d066158da75a89ef6d4724064715d423f23d51c6e703d62aa3f81f",
+      "size": 1216
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37a_4.png",
+      "sha256": "2ead14f83033041bff93c5cd375b578311057fa1e671848d47973692d8467882",
+      "size": 1257
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37b_1.png",
+      "sha256": "db0896eff1acd6467780b6c577ebd3c5409bf7847398ae3b457fd4de43fa1c73",
+      "size": 1128
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f37b_2.png",
+      "sha256": "44d45c2efd63fc6c8af9d2233566940e088241d56bd1e55c2effbfa73145bb73",
+      "size": 1031
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_1.png",
+      "sha256": "f85c9d66b1b4532efb6b71c8a8346458963baa1c2499a5cba63efdc2f7221386",
+      "size": 1251
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_2.png",
+      "sha256": "38d8b373d8b2775a0c765dbfcae0b70c810cac1693007771ec7284d15f5726a6",
+      "size": 1165
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_3.png",
+      "sha256": "06c55dc987792c1e9cbd805e05dcc6e34acfd89a577e56c5731db700f8b73ef4",
+      "size": 1109
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_4.png",
+      "sha256": "db44c641664f753991c0f0015febf793dff56da11141ab4448300857d834f273",
+      "size": 1273
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_5.png",
+      "sha256": "c6f39ba406b062c53fbbc423f5f30af3efb5acb2fbb8ec28feae01763317954e",
+      "size": 1342
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_6.png",
+      "sha256": "f9a8ac1e6a4701635732d8e8e386be9fd821d8dad2c6123ea8c6d55ec874b2e2",
+      "size": 1273
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44d_7.png",
+      "sha256": "62eef28ce9495e63c7a51be17c0936477431c5dddfe572bed8e7af99d7e05570",
+      "size": 1209
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f44e_1.png",
+      "sha256": "0cdd4c7b6c96bdc3a4388badc94d86e2350d8d26b66c04581c26369aec032e1a",
+      "size": 1399
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f4aa_1.png",
+      "sha256": "465ab4f5b674f1be94c91de697c35cce30329fef22e7a002180c1e8e0b5ffc6c",
+      "size": 1446
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f525_1.png",
+      "sha256": "fb047ab348c5ceeb3bab6c411aed0e3194dfc5808f49c33ec6fbc5f93b4ee8c0",
+      "size": 1148
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f525_2.png",
+      "sha256": "a02987a7cc9657578ce44807d6d0f00c071be2acf5194b3004e373eb56ff3db7",
+      "size": 1240
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f609_1.png",
+      "sha256": "37e236b1ea84efd73f8475b33ff6dd370b6f11602effdeb51a5479b6eb080d8a",
+      "size": 1791
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f609_2.png",
+      "sha256": "5fc72e5007cc84a6bc3e848f08e602009c96e51f93589ff898c20b960ed60110",
+      "size": 1781
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f60d_1.png",
+      "sha256": "1ac3ffb384ca184406b504f1eb915f60ba874a7235f99c8ae3f5d7c9b096038d",
+      "size": 1829
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f60d_2.png",
+      "sha256": "cdef838cfa10901493d1507c794429422dea28a07051d1d61fa66e2a85769de9",
+      "size": 1773
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f60e_1.png",
+      "sha256": "2ad31cfe7c20611836c7b485d2da52805fa45199d4a627a3a126a89e4c359f23",
+      "size": 1320
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f60f_1.png",
+      "sha256": "abb923c78a3a2b32b55038fbb57283f2d6e18dbee1a1259b69a9f02c52846c45",
+      "size": 1843
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f611_1.png",
+      "sha256": "6f18b08280b04640209d0c3a0c6399cd0f33601d6e55ba5e0a4b24c8c9d540de",
+      "size": 1631
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f618_1.png",
+      "sha256": "ec7e7bc6b52f8aa979c4d5a156ea8882058957c3746a927a181862f8f9e3f1ec",
+      "size": 1852
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f618_2.png",
+      "sha256": "58dae687b455725aee3e9b4601d3eb08087c9ee27bdbe1fa5910e64325eb6431",
+      "size": 1749
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f618_3.png",
+      "sha256": "16b888c47ee44f8d1dc92ad9adc7fba845d75d514cd31a3aa19113ac241166af",
+      "size": 1768
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f618_4.png",
+      "sha256": "9578303f9458d953b35ca1864c8ca21aca0b30345431ca2e1d974f52adbe1ebc",
+      "size": 2049
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f62d_1.png",
+      "sha256": "708610ac24667c1fe05953d07b495f61fefb5fb45c90285b87974bb3a496075f",
+      "size": 1478
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f62f_1.png",
+      "sha256": "674ca1f649f3ea4cfc0e3099dbcb6f816bf415b126cdea41b3a957ee9c289448",
+      "size": 1646
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f62f_2.png",
+      "sha256": "3affced77641b075a1dd4b61d35bf02af2c3b22de39a95c79a71b5e5091afd99",
+      "size": 1450
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f918_1.png",
+      "sha256": "e3731f476421d213c849d397274e7d9ab23b9a252a3a327c6a4e3f9454ff42e6",
+      "size": 1106
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f918_2.png",
+      "sha256": "6fc7805c13d75fbc818c335da99efc89ce519d749d056c6b37f98e29400b5da6",
+      "size": 1032
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f923_1.png",
+      "sha256": "40425255039528af3c0cd784c00abf234c01b0228f18169afda3986d020e5efb",
+      "size": 1256
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f923_2.png",
+      "sha256": "f57f6981da045b85b8ce9e2a0b25890b6e7c3af1b3d1ac33a7a63c2bf733b751",
+      "size": 1286
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f92c_1.png",
+      "sha256": "167c3e2e5eca7c30632b27d095284d7a9c1dd5033cf788e95b08f81030b601f8",
+      "size": 1291
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f92c_2.png",
+      "sha256": "567a3c8612a183e1c120bec56a2050bc1df9b51e400f41dfb461f74d845ff0dc",
+      "size": 1157
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f92c_3.png",
+      "sha256": "96c2ec8b367b0851eb5d32710d62ae711ccb32f1385a3b7fb2e7b21bea281d7d",
+      "size": 1140
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/1f92c_4.png",
+      "sha256": "405216e1e83ed39e38724b39fe199cd665a251481eed70f8df97d6aa4e44d90e",
+      "size": 1587
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/2764_1.png",
+      "sha256": "00d4997a42c7896d1846bcaae3cd94fad392893ad00939112bbddcb3c983aa55",
+      "size": 1375
+    },
+    {
+      "kind": "emoji_ref",
+      "path": "images/emoji/2764_2.png",
+      "sha256": "28e63432e0dc1ab9a2c75296d250231d211382e627ce471abdef09b45e92f6e8",
+      "size": 1458
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/back.png",
+      "sha256": "9771ddbcd7828c6334edbee4480a7ba7f0ac04d4895e82f14729ec9238a1c2ea",
+      "size": 935
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/dpad_down.png",
+      "sha256": "18996972ba0f98d0b854721c1143c9e0c3e904402bd0ec5a4eb3ec430cb205b0",
+      "size": 1472
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/dpad_left.png",
+      "sha256": "82e58a5ea7bdc7740e73fd7df53965e60944a89abc8406e6410cc19ae55aaf78",
+      "size": 1384
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/dpad_right.png",
+      "sha256": "dfb675a8696fb5ae6a419020f4a123e6ffcf69c7cf999819dcd9a807d38f6b88",
+      "size": 1445
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/dpad_up.png",
+      "sha256": "31c5a6188b25494c560e0f0b71b4505d063fb6af067a3e564f5660d59e0ac9a7",
+      "size": 1440
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/face_down.png",
+      "sha256": "b56386cb330ccf8af0789d114fbf4bebcfd12452fe59b0b2337a05c9b77bc6b8",
+      "size": 1500
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/face_left.png",
+      "sha256": "0d53eed69aa1e72d5258068371aba062c626f46c7756a77d61c0673c33829749",
+      "size": 1258
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/face_right.png",
+      "sha256": "07e89ecdb6bc7d43fdd68ea70c39c2c4a74536ae4d0bd76b098dfd93e30e1884",
+      "size": 1563
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/face_up.png",
+      "sha256": "b0d9540b874f62eced57fd7636c31697a01d044fb18e932d15b8726ab641c992",
+      "size": 1503
+    },
+    {
+      "path": "images/glyphs/ps5/glyphs.json",
+      "sha256": "e783a292c05c43077527fb851f0e06a6e8924f9dfb1047c73f81573e20d94142",
+      "size": 984
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/shoulder_l.png",
+      "sha256": "fb84faf961ce1f55df97f4be642baf30d4c0b3f7ebd565dc10fbd4c5b1ae53c1",
+      "size": 931
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/shoulder_r.png",
+      "sha256": "e43fff2323e998420a5ce5621306b49cc8931fb9ba50eb34bd1cee5cbf1c5be2",
+      "size": 1054
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/stick_l.png",
+      "sha256": "a20ceb70392d22a34a26051f820622847238afd0979d820db72514f62a2729ac",
+      "size": 1151
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/stick_l_press.png",
+      "sha256": "2e3eef5ebfce89fc39247b70c9e1ead5719e49e6434e009406ab6d4a2ee5d68a",
+      "size": 1462
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/stick_r.png",
+      "sha256": "4cf82e591761b219899186ac3c9423fac372dfba2b6050ec00a935335435524c",
+      "size": 1324
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/stick_r_press.png",
+      "sha256": "57cd177746636ed099e57328824df8587fb1dbde125d16a8cf874e5b35f109cc",
+      "size": 1596
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/trigger_l.png",
+      "sha256": "08bcd7f679a545285b67d66b602a9815b6e5e6dd621bd7b0f5f4bb97131be895",
+      "size": 1318
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/trigger_r.png",
+      "sha256": "f9e54b9b775dd3dea7a7edf1593cfa16220c40ed464efbc4813f8ffa83774a44",
+      "size": 1249
+    },
+    {
+      "kind": "glyph_override",
+      "path": "images/glyphs/ps5/view_touchpad.png",
+      "sha256": "246cf2b547181355333220fb876e3429216753dd4fcf61eedd8620ab02b6414e",
+      "size": 722
+    },
+    {
+      "kind": "template",
+      "path": "images/templates/busted.png",
+      "sha256": "fb60e423981c762b6b39d222ed7e80bfee595759c2bdb15d93cd24824f63e0e8",
+      "size": 4163
+    },
+    {
+      "kind": "template",
+      "path": "images/templates/circle.png",
+      "sha256": "a539ec8292269c3b6f22579072cac7e3b19c857e0a512e6e856c394cb2816ce3",
+      "size": 861
+    },
+    {
+      "kind": "template",
+      "path": "images/templates/failed.png",
+      "sha256": "23cfb340d8ef197397ae9232b233828bff112eb1dcae6b2e69baf52a3fae5100",
+      "size": 6747
+    },
+    {
+      "kind": "template",
+      "path": "images/templates/vilogo.png",
+      "sha256": "802619970dfb0f76574a1ce33e5b3726036ed055218bfad6eff7133a00baf2bf",
+      "size": 6368
+    },
+    {
+      "kind": "template",
+      "path": "images/templates/wasted.png",
+      "sha256": "4b8f2607f24a244bdd4b3791aa05c3b6bb61d018c0d35fbbe98c885951f186ab",
+      "size": 4883
+    },
+    {
+      "path": "instances.json",
+      "sha256": "b40c3a5cefc1b05ce423b766ef005c9c5d6aab53266345a94c915574a78da4ad",
+      "size": 6670
+    },
+    {
+      "path": "pages/gta6_busted.json",
+      "sha256": "1d5a51dc5b45254793fc9cf9eac9e744bc9603a4477471a88ba59d924d2d83a6",
+      "size": 6007
+    },
+    {
+      "path": "pages/gta6_buttons.json",
+      "sha256": "7a2d091e36ddfd80de60167d245ee0e10154419972264eb68a20ef6900352a1e",
+      "size": 408
+    },
+    {
+      "path": "pages/gta6_controller.json",
+      "sha256": "04f1736dcd6bdc0f3742c0a8ad0b0f92c34006c44ed6757088f59b1bb5feceaf",
+      "size": 1492
+    },
+    {
+      "path": "pages/gta6_failed.json",
+      "sha256": "e3741d79c526be1853b7a287e8f4924da5e4ec26a0ffa94fb9c59ecf925ad461",
+      "size": 793
+    },
+    {
+      "path": "pages/gta6_lookup.json",
+      "sha256": "2d73a6435715fdc0865c73999b05419bf0a221cd3f6442b887caed3ec867c730",
+      "size": 436
+    },
+    {
+      "path": "pages/gta6_pause_dialog.json",
+      "sha256": "be8f38b0a850c58ca77067b9a98ba1033070b4b423c15a4030c74113cece0555",
+      "size": 2133
+    },
+    {
+      "path": "pages/gta6_pause_home.json",
+      "sha256": "f333a18beea83f536864c79d6142762896cfaf856a45cdb7878c095bd44463b7",
+      "size": 2129
+    },
+    {
+      "path": "pages/gta6_pause_hub.json",
+      "sha256": "4dd4b526a747ce2d5af8c193650aa02f0034697389d4375a7bd89f99cb19025a",
+      "size": 2126
+    },
+    {
+      "path": "pages/gta6_pause_mapindex.json",
+      "sha256": "6e5070428ac6588280dc34d6299b2b8925e008df6bc804277b041549924e5a64",
+      "size": 2142
+    },
+    {
+      "path": "pages/gta6_pause_plain.json",
+      "sha256": "c0373f80f8e44244f4e2fd6e15685c0fa94dbdefb7f59295f25d8cc88ba05afe",
+      "size": 2131
+    },
+    {
+      "path": "pages/gta6_pause_tabs.json",
+      "sha256": "53c83c8ec084e64a3d1483be3338a5cca872faafa7190b4b09128f2067114cb9",
+      "size": 2129
+    },
+    {
+      "path": "pages/gta6_photo.json",
+      "sha256": "0931af6a17c9e278a716eddd875f6ebd8e8267510f9726a5c34f5dde3295e2d5",
+      "size": 634
+    },
+    {
+      "path": "pages/gta6_wasted.json",
+      "sha256": "137652bac757da2054aaaf97a6c670fef005cf392aad69dc255618b735da99b5",
+      "size": 6007
+    },
+    {
+      "path": "pages/gta6_wheel.json",
+      "sha256": "0bf96901c0cf0b022267595f7de9e2e4b0146e694d3e6e341a5271b75af8fb93",
+      "size": 1522
+    },
+    {
+      "path": "pages/pages.json",
+      "sha256": "990991dd2c6ad5e354a8baf452c8d9781955d9ae21272c59175ffb05de85a0b7",
+      "size": 79151
+    },
+    {
+      "path": "speakers_en.json",
+      "sha256": "517884edc46f728976a9572853ec33ae2f504d29faec97010ec639d4b9a9d321",
+      "size": 12439
+    },
+    {
+      "path": "strings/catalog.json",
+      "sha256": "b7289f4148fd6f268db8ae34ac9892993cf543f98b034eef463e686b57ccb3ed",
+      "size": 61
+    },
+    {
+      "path": "strings/tables.cues/k000.jsonl",
+      "sha256": "b324d189a60ac46f60480f91e5bebbbe5908ee155de72a52492e15ecc5253643",
+      "size": 3499
+    },
+    {
+      "path": "strings/tables.failed_buttons/k000.jsonl",
+      "sha256": "654f979b7fade563bc7e3adeefa9273d2b75ae2875faa204e869cf3288796241",
+      "size": 370
+    },
+    {
+      "path": "strings/tables.lang_tags/k000.jsonl",
+      "sha256": "4d1289d1f99dbeadd9087b2ae954a45ef3b496f79e1f59888113f428debb3a28",
+      "size": 1943
+    },
+    {
+      "path": "strings/tables.roles/k000.jsonl",
+      "sha256": "7c3df674f88ad2f02a8661bcd13e4544fa75e0e97bdf89be6198328c3d92c3d7",
+      "size": 4105
+    },
+    {
+      "path": "strings/tables.speakers/k000.jsonl",
+      "sha256": "3a49628fd6b15f1aa8e180ec317e14641b2052b9612aa0895c847df57ae78dba",
+      "size": 41478
+    },
+    {
+      "path": "strings/tables.units/k000.jsonl",
+      "sha256": "70a652267474195fe088ca702fe227e7657aebe7bb57348fe3250acdc3b18ae3",
+      "size": 189
+    },
+    {
+      "path": "strings/ui.buttons/k000.jsonl",
+      "sha256": "7338a678d8646a87de0bf65e18945fdf0feef8e07c6faa92d1bf7141e56c45b7",
+      "size": 2177
+    },
+    {
+      "path": "strings/ui.dialogs/k000.jsonl",
+      "sha256": "39c30c01daf4dab0c8628d72dd5cb5ed0da114c2cc3965c2c87c78d1eab16b2d",
+      "size": 708
+    },
+    {
+      "path": "strings/ui.help/k000.jsonl",
+      "sha256": "45e7110cd3cbf2549a97455020a23116aeab7d529117e8540e6a7f62fbad93a8",
+      "size": 118603
+    },
+    {
+      "path": "strings/ui.help_topics/k000.jsonl",
+      "sha256": "8b9df632c1819fbe80bca83f6e937fed32ae79800313d34a9ac11f5758678b8c",
+      "size": 15046
+    },
+    {
+      "path": "strings/ui.menu/k000.jsonl",
+      "sha256": "45edcbe80ff84afbbe5a6a41ae5892fb361f61d7d956f62877fe39687cd811e8",
+      "size": 50943
+    },
+    {
+      "path": "strings/ui.roles/k000.jsonl",
+      "sha256": "d6fe2d375e1f526b96cbe8d4798eed42a5eb94a70e018e77e7ce660891ac1e40",
+      "size": 486
+    },
+    {
+      "path": "strings/ui.screens/k000.jsonl",
+      "sha256": "ee7e1e14f24281c4a18bf92a1fe459eea7ef58780638d8038a57d41b2e59cb0d",
+      "size": 174
+    },
+    {
+      "path": "strings/ui.script/k000.jsonl",
+      "sha256": "a1c4d3c2ef3a8cbc0818452f7dba37b025a80afca6cf0748a6d746e1b65b3e5d",
+      "size": 172
+    },
+    {
+      "path": "strings/ui.tabs/k000.jsonl",
+      "sha256": "c8d440a4907a342bc13262ba10f842d33764bb607a1566c00d25f11715e353d9",
+      "size": 1376
+    },
+    {
+      "path": "strings/ui.wheel/k000.jsonl",
+      "sha256": "cd49169aab0aaf2b6066b6a1fec2a0fef293f8266e4240c2ae683715f7da983d",
+      "size": 2788
+    },
+    {
+      "path": "strings/variants.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "size": 3
+    },
+    {
+      "path": "styles.json",
+      "sha256": "5c3ba5e1941aa521b4a7478709947bf74f4ceeceec3da01f73ef85cd8bcadd3d",
+      "size": 1693
+    },
+    {
+      "kind": "table",
+      "path": "tables/box_labels.json",
+      "sha256": "77dcc4b72fa0e87535c60614f51fdbb64642aecaa691a51121e8e68d239e6c62",
+      "size": 1511
+    },
+    {
+      "kind": "table",
+      "path": "tables/button_names.json",
+      "sha256": "e133da11efd42126ef73362a091c278fcc2a0922161d90da5322a7e25c008530",
+      "size": 4716
+    },
+    {
+      "kind": "table",
+      "path": "tables/cues.json",
+      "sha256": "82b1f6214f56bf5b100938effd6898b466bbe3994e53a989360ad3069ef645b5",
+      "size": 5269
+    },
+    {
+      "kind": "table",
+      "path": "tables/failed_buttons.json",
+      "sha256": "e28cc1d17bb49f877e6b187270409300042e8f9770227af6cf23eaa1baf9e20c",
+      "size": 499
+    },
+    {
+      "kind": "table",
+      "path": "tables/help_tabs.json",
+      "sha256": "be8c5530792a215cbc37f3144d140222530686bf842f9ef1daddb13a7a79585c",
+      "size": 773
+    },
+    {
+      "kind": "table",
+      "path": "tables/home_items.json",
+      "sha256": "6d0d4039890bed9b6c421de3209da867bca73e886ec9d93c584b84aee40f8cf7",
+      "size": 632
+    },
+    {
+      "kind": "table",
+      "path": "tables/icon_like_words.json",
+      "sha256": "efc82fc8767733a9a02027fd0f521f182113ceb389bf74ee4d9b233ee1627766",
+      "size": 1147
+    },
+    {
+      "kind": "table",
+      "path": "tables/index_titles.json",
+      "sha256": "c36bb73b6011190f4e939587a47fab0311d8d5d08589f1620633675bb4bac2c1",
+      "size": 994
+    },
+    {
+      "kind": "table",
+      "path": "tables/lang_tags.json",
+      "sha256": "01f7aa12e3bc5165f3eb352bf8820cb91626e1dec1c96dd4e87e61297644f616",
+      "size": 2613
+    },
+    {
+      "kind": "table",
+      "path": "tables/look_actions.json",
+      "sha256": "cc2a63be62975cbcc96f6c63c62d3367135e1ccfe4764e77b8033cce45ad000a",
+      "size": 279
+    },
+    {
+      "kind": "table",
+      "path": "tables/look_legend.json",
+      "sha256": "c3f4ccda938f643a5dbbb001c703157741332a09f5eb09f85823b83aef82d41e",
+      "size": 284
+    },
+    {
+      "kind": "table",
+      "path": "tables/roles.json",
+      "sha256": "6316a2c921f5aae74ad23f06f9820b967c9c00f6adf498cecfdda22549ba448b",
+      "size": 5958
+    },
+    {
+      "kind": "table",
+      "path": "tables/script_order.json",
+      "sha256": "8aef48498ea69d7f375f95a2e79cfeea3d96a4f48e5aa874284b00d1989a8055",
+      "size": 326299
+    },
+    {
+      "kind": "table",
+      "path": "tables/short_lists.json",
+      "sha256": "6ba948892bfdcff79f03447f0c3242574a4524d1d19c47e462f812f941f0bc89",
+      "size": 1890
+    },
+    {
+      "kind": "table",
+      "path": "tables/speakers.json",
+      "sha256": "f20791119c4b4b9a4d83e1f1541842ead56956d93bced4f1b6373c237fa643a2",
+      "size": 56037
+    },
+    {
+      "kind": "table",
+      "path": "tables/tab_names.json",
+      "sha256": "a48bb9ce2038948963f9ed8c5256d0257537cdd402ee1d737f5df7af08559844",
+      "size": 2702
+    },
+    {
+      "kind": "table",
+      "path": "tables/tab_rows.json",
+      "sha256": "93cd6ffb47089b8e2c8b6eca8cabeaffd1b8385d65606edc11f0174ad516e494",
+      "size": 2365
+    },
+    {
+      "kind": "table",
+      "path": "tables/task_verbs.json",
+      "sha256": "3eeb0a70c52853f4fb83b633f5d9be8e7214e6879a82f7e63ae583f45e51fbd5",
+      "size": 8103
+    },
+    {
+      "kind": "table",
+      "path": "tables/units.json",
+      "sha256": "d3b23092769a1717c3440623cefe516a5230c9ef660ad2a3ce78ab6f609a20c2",
+      "size": 399
+    },
+    {
+      "path": "terms.json",
+      "sha256": "aa0a111023c881e03b046faad2d422fc9c6b7d0713c7c378b518fb9203ff1a64",
+      "size": 539
+    }
+  ],
+  "game": "gta6",
+  "id": "vt.gta6",
+  "instances": "instances.json",
+  "langpacks": {
+    "tables": [
+      "cues",
+      "failed_buttons",
+      "lang_tags",
+      "roles",
+      "speakers",
+      "units"
+    ]
+  },
+  "license": {
+    "assets": "LicenseRef-vt-gta6-assets",
+    "package": "MIT"
+  },
+  "migrations": [
+    {
+      "fill_area_behaviour": true,
+      "from": "legacy",
+      "mt_consent_from_legacy": true,
+      "ocr_contractions": "builtin:en_contractions@1",
+      "profile": "gta6",
+      "rename_reader_key": {
+        "bubble": "widget:bubble",
+        "chat": "widget:phone"
+      },
+      "rename_setting": {
+        "phone_bubble": "switch:phone_bubble",
+        "phone_text": "switch:phone_text"
+      }
+    }
+  ],
+  "min_core": "2.3.0",
+  "name": {
+    "en": "Grand Theft Auto VI"
+  },
+  "pages": "pages/pages.json",
+  "requests_grants": [
+    {
+      "grant": "budget.extended:phone",
+      "reason": "screen_chat upright crop + whole-screen OCR; hub map read ~18 OCR"
+    },
+    {
+      "grant": "budget.extended:tv",
+      "reason": "as phone"
+    },
+    {
+      "grant": "budget.extended:low",
+      "reason": "as phone; if declined, reduced params and an N ledger entry (§4.6.9)"
+    },
+    {
+      "grant": "budget.extended:desktop",
+      "reason": "subtitle firing worst case: 1 rows read + 4 bands × 3 passes = 13 OCR"
+    },
+    {
+      "grant": "strikes.degrade",
+      "reason": "subtitles must degrade, not switch off"
+    }
+  ],
+  "requires": [
+    "capture_contract@1",
+    "areas@1",
+    "core.readers@2",
+    "tier_d@2",
+    "recipes@1",
+    "core.recipes@1",
+    "icons.platform@1",
+    "render@2"
+  ],
+  "schema": "1.2",
+  "source": {
+    "keying": "vt-key-v1",
+    "lang": "en",
+    "script": "latn"
+  },
+  "strings": {
+    "ui_namespaces": [
+      "ui.buttons",
+      "ui.dialogs",
+      "ui.help",
+      "ui.help_topics",
+      "ui.menu",
+      "ui.roles",
+      "ui.screens",
+      "ui.script",
+      "ui.tabs",
+      "ui.wheel"
+    ]
+  },
+  "terms": "terms.json",
+  "variants": [
+    {
+      "glyph_overrides": "pkg:images/glyphs/ps5/glyphs.json",
+      "icons": "platform:ps5@1",
+      "id": "ps5",
+      "when": {
+        "platform": [
+          "ps5"
+        ]
+      }
+    }
+  ],
+  "version": "1.0.0"
+}

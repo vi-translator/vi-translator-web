@@ -1,0 +1,708 @@
+{"en":"100% Completion","id":"u.menu.100_completion_e7c960","ns":"ui.menu"}
+{"en":"12 Hour","id":"u.menu.12_hour_53a785","ns":"ui.menu"}
+{"en":"24 Hour","id":"u.menu.24_hour_b55bf2","ns":"ui.menu"}
+{"en":"3D Map Rotation","id":"u.menu.3d_map_rotation_248af4","ns":"ui.menu"}
+{"en":"ACCELERATE","id":"u.menu.accelerate_3daa17","ns":"ui.menu"}
+{"en":"ACCESSIBILITY","id":"u.menu.accessibility_62ee3e","ns":"ui.menu"}
+{"en":"Accessible Combat","id":"u.menu.accessible_combat_7615a1","ns":"ui.menu"}
+{"en":"Accessories","id":"u.menu.accessories_b08648","ns":"ui.menu"}
+{"en":"ACTIVITIES","id":"u.menu.activities_980555","ns":"ui.menu"}
+{"en":"Activity Timers & Stats","id":"u.menu.activity_timers_stats_2b70d4","ns":"ui.menu"}
+{"en":"Adaptive Speed Limiter","id":"u.menu.adaptive_speed_limiter_43f4ef","ns":"ui.menu"}
+{"en":"Adaptive Triggers Resistance","id":"u.menu.adaptive_triggers_resist_1878d3","ns":"ui.menu"}
+{"en":"Adaptive Triggers Vibration","id":"u.menu.adaptive_triggers_vibrat_c4de5a","ns":"ui.menu"}
+{"en":"Advanced Trackers","id":"u.menu.advanced_trackers_a9095e","ns":"ui.menu"}
+{"en":"Aggressive","id":"u.menu.aggressive_4ad0cc","ns":"ui.menu"}
+{"en":"Aim Acceleration","id":"u.menu.aim_acceleration_7b128c","ns":"ui.menu"}
+{"en":"Aim Assist Strength","id":"u.menu.aim_assist_strength_f4f679","ns":"ui.menu"}
+{"en":"AIM / INTERACT","id":"u.menu.aim_interact_189ef6","ns":"ui.menu"}
+{"en":"AIM & LOOK SENSITIVITY","id":"u.menu.aim_look_sensitivity_ad724b","ns":"ui.menu"}
+{"en":"Aim Response Curve","id":"u.menu.aim_response_curve_4188f8","ns":"ui.menu"}
+{"en":"AIM / STRAFE","id":"u.menu.aim_strafe_34c533","ns":"ui.menu"}
+{"en":"Aiming","id":"u.menu.aiming_7686b8","ns":"ui.menu"}
+{"en":"Aiming Reticle Visibility","id":"u.menu.aiming_reticle_visibilit_62f68c","ns":"ui.menu"}
+{"en":"AIRCRAFT","id":"u.menu.aircraft_a32019","ns":"ui.menu"}
+{"en":"Aircraft","id":"u.menu.aircraft_f57d67","ns":"ui.menu"}
+{"en":"Aircraft Movement","id":"u.menu.aircraft_movement_575f13","ns":"ui.menu"}
+{"en":"ALCOHOLIC DRINK","id":"u.menu.alcoholic_drink_464589","ns":"ui.menu"}
+{"en":"All","id":"u.menu.all_a52ace","ns":"ui.menu"}
+{"en":"Altimeter","id":"u.menu.altimeter_aa157d","ns":"ui.menu"}
+{"en":"Always Off","id":"u.menu.always_off_0619ef","ns":"ui.menu"}
+{"en":"Always On","id":"u.menu.always_on_e476af","ns":"ui.menu"}
+{"en":"Ammo","id":"u.menu.ammo_c16338","ns":"ui.menu"}
+{"en":"AMMU-NATIONS","id":"u.menu.ammu_nations_5cc884","ns":"ui.menu"}
+{"en":"ANIMALS","id":"u.menu.animals_496e1a","ns":"ui.menu"}
+{"en":"Any unsaved progress will be lost.","id":"u.menu.any_unsaved_progress_wil_998894","ns":"ui.menu"}
+{"en":"Appearance","id":"u.menu.appearance_3907fa","ns":"ui.menu"}
+{"en":"Area Discovery","id":"u.menu.area_discovery_24e594","ns":"ui.menu"}
+{"en":"Area Names","id":"u.menu.area_names_fd5c5e","ns":"ui.menu"}
+{"en":"ATHLETIC","id":"u.menu.athletic_f61686","ns":"ui.menu"}
+{"en":"ATM","id":"u.menu.atm_ffc027","ns":"ui.menu"}
+{"en":"Audio Descriptions","id":"u.menu.audio_descriptions_7a247e","ns":"ui.menu"}
+{"en":"Auto Drive","id":"u.menu.auto_drive_095aac","ns":"ui.menu"}
+{"en":"Auto Equip Helmet","id":"u.menu.auto_equip_helmet_1d674e","ns":"ui.menu"}
+{"en":"Automatic","id":"u.menu.automatic_d461a4","ns":"ui.menu"}
+{"en":"AVERAGE","id":"u.menu.average_b12e44","ns":"ui.menu"}
+{"en":"Awareness Effects Intensity","id":"u.menu.awareness_effects_intens_6b64ef","ns":"ui.menu"}
+{"en":"Awtomatio","id":"u.menu.awtomatio_e6eeb1","ns":"ui.menu"}
+{"en":"Background","id":"u.menu.background_ea2b8a","ns":"ui.menu"}
+{"en":"BALANCED","id":"u.menu.balanced_013002","ns":"ui.menu"}
+{"en":"Bank Jobs & Payday Loans","id":"u.menu.bank_jobs_payday_loans_38216a","ns":"ui.menu"}
+{"en":"Bars","id":"u.menu.bars_f2c352","ns":"ui.menu"}
+{"en":"Base Jumps","id":"u.menu.base_jumps_63ae3d","ns":"ui.menu"}
+{"en":"Basketball","id":"u.menu.basketball_3530d1","ns":"ui.menu"}
+{"en":"Basketball Hoops","id":"u.menu.basketball_hoops_2eb02a","ns":"ui.menu"}
+{"en":"BELL","id":"u.menu.bell_90c80f","ns":"ui.menu"}
+{"en":"Bicycle","id":"u.menu.bicycle_2e5a19","ns":"ui.menu"}
+{"en":"BLOCK / DODGE","id":"u.menu.block_dodge_58fb25","ns":"ui.menu"}
+{"en":"Blocking & Countering","id":"u.menu.blocking_countering_62be21","ns":"ui.menu"}
+{"en":"Blood & Gore Intensity","id":"u.menu.blood_gore_intensity_01a011","ns":"ui.menu"}
+{"en":"Body Armor","id":"u.menu.body_armor_ff12b8","ns":"ui.menu"}
+{"en":"BODY FAT","id":"u.menu.body_fat_55405c","ns":"ui.menu"}
+{"en":"BODY SHAPE","id":"u.menu.body_shape_aa23d5","ns":"ui.menu"}
+{"en":"Both","id":"u.menu.both_b6c1d8","ns":"ui.menu"}
+{"en":"Bottom Right Prompts","id":"u.menu.bottom_right_prompts_725ce1","ns":"ui.menu"}
+{"en":"BRAKE LEFT","id":"u.menu.brake_left_da5a36","ns":"ui.menu"}
+{"en":"BRAKE / REVERSE","id":"u.menu.brake_reverse_ff7981","ns":"ui.menu"}
+{"en":"BRAKE RIGHT","id":"u.menu.brake_right_ed4d8f","ns":"ui.menu"}
+{"en":"Bright","id":"u.menu.bright_e4378e","ns":"ui.menu"}
+{"en":"Brightness Calibration","id":"u.menu.brightness_calibration_4e218f","ns":"ui.menu"}
+{"en":"Brightness Reduction","id":"u.menu.brightness_reduction_f85be5","ns":"ui.menu"}
+{"en":"BuckMe Checking Account","id":"u.menu.buckme_checking_account_341495","ns":"ui.menu"}
+{"en":"Buffing Focus Temporarily","id":"u.menu.buffing_focus_temporaril_b5a1b0","ns":"ui.menu"}
+{"en":"Buffing Health Temporarily","id":"u.menu.buffing_health_temporari_79ace9","ns":"ui.menu"}
+{"en":"Buffing Stamina Temporarily","id":"u.menu.buffing_stamina_temporar_9c3ff1","ns":"ui.menu"}
+{"en":"Building Your Relationship","id":"u.menu.building_your_relationsh_a6f75e","ns":"ui.menu"}
+{"en":"BUKE LEFT","id":"u.menu.buke_left_55aff5","ns":"ui.menu"}
+{"en":"BUKE / REVERSE","id":"u.menu.buke_reverse_d9782d","ns":"ui.menu"}
+{"en":"BUKE RIGHT","id":"u.menu.buke_right_cb14d2","ns":"ui.menu"}
+{"en":"BUNNYHOP","id":"u.menu.bunnyhop_03f3a9","ns":"ui.menu"}
+{"en":"Bus Stops","id":"u.menu.bus_stops_e59919","ns":"ui.menu"}
+{"en":"Buying Weapons","id":"u.menu.buying_weapons_6dbb88","ns":"ui.menu"}
+{"en":"BY AIRCRAFT","id":"u.menu.by_aircraft_0b317d","ns":"ui.menu"}
+{"en":"BY LAND VEHICLE","id":"u.menu.by_land_vehicle_f9cb3c","ns":"ui.menu"}
+{"en":"BY PARACHUTE","id":"u.menu.by_parachute_f7bbfe","ns":"ui.menu"}
+{"en":"BY RUNNING","id":"u.menu.by_running_40d33c","ns":"ui.menu"}
+{"en":"BY SWIMMING","id":"u.menu.by_swimming_01b9ee","ns":"ui.menu"}
+{"en":"BY WALKING","id":"u.menu.by_walking_eeeec2","ns":"ui.menu"}
+{"en":"BY WATERCRAFT","id":"u.menu.by_watercraft_775fc0","ns":"ui.menu"}
+{"en":"Cafes & Takeout","id":"u.menu.cafes_takeout_f2ef70","ns":"ui.menu"}
+{"en":"CALORIE BALANCE","id":"u.menu.calorie_balance_5744cd","ns":"ui.menu"}
+{"en":"CALORIE DEFICIT","id":"u.menu.calorie_deficit_999bc7","ns":"ui.menu"}
+{"en":"CALORIE SURPLUS","id":"u.menu.calorie_surplus_fecc98","ns":"ui.menu"}
+{"en":"CALORIES","id":"u.menu.calories_1d09b4","ns":"ui.menu"}
+{"en":"Camera Bob","id":"u.menu.camera_bob_597b07","ns":"ui.menu"}
+{"en":"Camera & Movement","id":"u.menu.camera_movement_640799","ns":"ui.menu"}
+{"en":"CAMERA PREFERENCES","id":"u.menu.camera_preferences_72e411","ns":"ui.menu"}
+{"en":"Camera Shake","id":"u.menu.camera_shake_c9bb68","ns":"ui.menu"}
+{"en":"Car Washes","id":"u.menu.car_washes_4f5bc8","ns":"ui.menu"}
+{"en":"CARDIO","id":"u.menu.cardio_909f58","ns":"ui.menu"}
+{"en":"Cardio Exercises","id":"u.menu.cardio_exercises_c4271f","ns":"ui.menu"}
+{"en":"CASH DEPOSITS","id":"u.menu.cash_deposits_eca90c","ns":"ui.menu"}
+{"en":"Cash Deposits","id":"u.menu.cash_deposits_fd135d","ns":"ui.menu"}
+{"en":"Casual & Street","id":"u.menu.casual_street_fc0710","ns":"ui.menu"}
+{"en":"CCTV","id":"u.menu.cctv_f78dd8","ns":"ui.menu"}
+{"en":"CELLPHONE","id":"u.menu.cellphone_3e0d98","ns":"ui.menu"}
+{"en":"Celsius","id":"u.menu.celsius_618a6b","ns":"ui.menu"}
+{"en":"Central Messages","id":"u.menu.central_messages_e31d29","ns":"ui.menu"}
+{"en":"Chain Jumps","id":"u.menu.chain_jumps_12461f","ns":"ui.menu"}
+{"en":"CHALLENGES","id":"u.menu.challenges_6532ac","ns":"ui.menu"}
+{"en":"Chinese (Simplified)","id":"u.menu.chinese_simplified_237635","ns":"ui.menu"}
+{"en":"Chinese (Traditional)","id":"u.menu.chinese_traditional_086e0a","ns":"ui.menu"}
+{"en":"CINEMATIC","id":"u.menu.cinematic_235977","ns":"ui.menu"}
+{"en":"CINEMATIC KILL SHOT FREQUENCY","id":"u.menu.cinematic_kill_shot_freq_b11463","ns":"ui.menu"}
+{"en":"Cinematic Vehicle Crash Frequency","id":"u.menu.cinematic_vehicle_crash_0d857e","ns":"ui.menu"}
+{"en":"Classic","id":"u.menu.classic_ae25d6","ns":"ui.menu"}
+{"en":"Clock Format","id":"u.menu.clock_format_e4992c","ns":"ui.menu"}
+{"en":"Closed Captions","id":"u.menu.closed_captions_696a41","ns":"ui.menu"}
+{"en":"Clothing Stores","id":"u.menu.clothing_stores_01f8fb","ns":"ui.menu"}
+{"en":"Clubs","id":"u.menu.clubs_98348a","ns":"ui.menu"}
+{"en":"COLD","id":"u.menu.cold_9f8428","ns":"ui.menu"}
+{"en":"Collectible Cards","id":"u.menu.collectible_cards_65c6c1","ns":"ui.menu"}
+{"en":"COLLECTIBLES SOLD","id":"u.menu.collectibles_sold_2063b1","ns":"ui.menu"}
+{"en":"COLLECTIONS","id":"u.menu.collections_34e2c7","ns":"ui.menu"}
+{"en":"COLLECTORS","id":"u.menu.collectors_94c891","ns":"ui.menu"}
+{"en":"Color Adjustments","id":"u.menu.color_adjustments_b4cd64","ns":"ui.menu"}
+{"en":"COMBAT","id":"u.menu.combat_c31041","ns":"ui.menu"}
+{"en":"Combat Focus","id":"u.menu.combat_focus_2bf71b","ns":"ui.menu"}
+{"en":"Combat Movement Speed","id":"u.menu.combat_movement_speed_22fde8","ns":"ui.menu"}
+{"en":"Come back at night","id":"u.menu.come_back_at_night_7bceb8","ns":"ui.menu"}
+{"en":"COMFORT","id":"u.menu.comfort_2de646","ns":"ui.menu"}
+{"en":"Compass","id":"u.menu.compass_f082ac","ns":"ui.menu"}
+{"en":"Complex","id":"u.menu.complex_cd7506","ns":"ui.menu"}
+{"en":"CONTACTS","id":"u.menu.contacts_92c636","ns":"ui.menu"}
+{"en":"Continue Jason and Lucia's story to learn more.","id":"u.menu.continue_jason_and_lucia_b55735","ns":"ui.menu"}
+{"en":"Controller Cop Scanner","id":"u.menu.controller_cop_scanner_0ce20e","ns":"ui.menu"}
+{"en":"Controller Speaker","id":"u.menu.controller_speaker_2d39e7","ns":"ui.menu"}
+{"en":"Convenience Stores","id":"u.menu.convenience_stores_d06c61","ns":"ui.menu"}
+{"en":"COOL","id":"u.menu.cool_7cbae8","ns":"ui.menu"}
+{"en":"Cops Responding","id":"u.menu.cops_responding_1f282c","ns":"ui.menu"}
+{"en":"Copyright","id":"u.menu.copyright_8dfc77","ns":"ui.menu"}
+{"en":"COVER","id":"u.menu.cover_286471","ns":"ui.menu"}
+{"en":"Cover Selection","id":"u.menu.cover_selection_0662fe","ns":"ui.menu"}
+{"en":"Credits","id":"u.menu.credits_2a6b24","ns":"ui.menu"}
+{"en":"Crime","id":"u.menu.crime_22611c","ns":"ui.menu"}
+{"en":"CRIMES REPORTED","id":"u.menu.crimes_reported_dc3081","ns":"ui.menu"}
+{"en":"CRIMINAL PROFILE","id":"u.menu.criminal_profile_99de76","ns":"ui.menu"}
+{"en":"CROUCH","id":"u.menu.crouch_b5f301","ns":"ui.menu"}
+{"en":"Customer Support","id":"u.menu.customer_support_ed07c0","ns":"ui.menu"}
+{"en":"Damage Region Highlights","id":"u.menu.damage_region_highlights_a7a4e2","ns":"ui.menu"}
+{"en":"Dark","id":"u.menu.dark_60acc5","ns":"ui.menu"}
+{"en":"Deadzone (Left Stick)","id":"u.menu.deadzone_left_stick_e57703","ns":"ui.menu"}
+{"en":"Deadzone (Right Stick)","id":"u.menu.deadzone_right_stick_de1a4c","ns":"ui.menu"}
+{"en":"Deaths & Losses","id":"u.menu.deaths_losses_1d33cd","ns":"ui.menu"}
+{"en":"Default","id":"u.menu.default_21b111","ns":"ui.menu"}
+{"critical":true,"en":"DELETE SAVED GAME?","id":"u.menu.delete_saved_game_e8b534","ns":"ui.menu"}
+{"en":"Destroyed Vehicles","id":"u.menu.destroyed_vehicles_962a1d","ns":"ui.menu"}
+{"en":"DETACH PARACHUTE","id":"u.menu.detach_parachute_d25c5c","ns":"ui.menu"}
+{"en":"DETONATE EXPLOSIVES","id":"u.menu.detonate_explosives_2c665b","ns":"ui.menu"}
+{"en":"Deutan","id":"u.menu.deutan_576660","ns":"ui.menu"}
+{"en":"Dialogue","id":"u.menu.dialogue_a14bac","ns":"ui.menu"}
+{"en":"Directional Button Actions","id":"u.menu.directional_button_actio_222813","ns":"ui.menu"}
+{"en":"DIRT BIKES","id":"u.menu.dirt_bikes_36b408","ns":"ui.menu"}
+{"en":"DISCOVERABLES","id":"u.menu.discoverables_a4c324","ns":"ui.menu"}
+{"en":"Dismemberment","id":"u.menu.dismemberment_11ea03","ns":"ui.menu"}
+{"en":"DISMOUNT","id":"u.menu.dismount_388c77","ns":"ui.menu"}
+{"en":"DISTANCE","id":"u.menu.distance_bbebcd","ns":"ui.menu"}
+{"en":"DISTANCE TRAVELED","id":"u.menu.distance_traveled_7382e9","ns":"ui.menu"}
+{"en":"DIVE","id":"u.menu.dive_14c9a4","ns":"ui.menu"}
+{"en":"Diving","id":"u.menu.diving_34e49d","ns":"ui.menu"}
+{"en":"Door Markers","id":"u.menu.door_markers_c8408c","ns":"ui.menu"}
+{"en":"Dot","id":"u.menu.dot_599079","ns":"ui.menu"}
+{"en":"DRINK","id":"u.menu.drink_e1431e","ns":"ui.menu"}
+{"en":"Drive-By Assist","id":"u.menu.drive_by_assist_749c22","ns":"ui.menu"}
+{"en":"DRONES","id":"u.menu.drones_57012c","ns":"ui.menu"}
+{"en":"DROP-OFFS","id":"u.menu.drop_offs_a570d0","ns":"ui.menu"}
+{"en":"DROP-OFFS - GOODS","id":"u.menu.drop_offs_goods_ef6c3b","ns":"ui.menu"}
+{"en":"DROP-OFFS - VEHICLES","id":"u.menu.drop_offs_vehicles_86e606","ns":"ui.menu"}
+{"en":"DUALSENSE® WIRELESS CONTROLLER FEATURES","id":"u.menu.dualsense_wireless_contr_6e64ee","ns":"ui.menu"}
+{"en":"DUCK","id":"u.menu.duck_7fb376","ns":"ui.menu"}
+{"en":"Dunk's Robbery Tips","id":"u.menu.dunk_s_robbery_tips_f6ed3d","ns":"ui.menu"}
+{"en":"Dynamic","id":"u.menu.dynamic_b6ee7b","ns":"ui.menu"}
+{"en":"EARNING MONEY","id":"u.menu.earning_money_ea594d","ns":"ui.menu"}
+{"en":"Earnings","id":"u.menu.earnings_819207","ns":"ui.menu"}
+{"en":"Electric Chargers","id":"u.menu.electric_chargers_b501e3","ns":"ui.menu"}
+{"en":"Electronics","id":"u.menu.electronics_7ae9c2","ns":"ui.menu"}
+{"en":"Engine Damage","id":"u.menu.engine_damage_b351fa","ns":"ui.menu"}
+{"en":"English","id":"u.menu.english_ba118b","ns":"ui.menu"}
+{"en":"Environment","id":"u.menu.environment_9e4719","ns":"ui.menu"}
+{"en":"Equipment & Packs","id":"u.menu.equipment_packs_cb0cbf","ns":"ui.menu"}
+{"en":"Equipped Reticle Visibility","id":"u.menu.equipped_reticle_visibil_ee6ef1","ns":"ui.menu"}
+{"en":"EVADING THE COPS","id":"u.menu.evading_the_cops_abb67d","ns":"ui.menu"}
+{"en":"Everyday","id":"u.menu.everyday_d01872","ns":"ui.menu"}
+{"en":"EXERCISE","id":"u.menu.exercise_f994eb","ns":"ui.menu"}
+{"en":"EXHAUSTED","id":"u.menu.exhausted_e769dd","ns":"ui.menu"}
+{"critical":true,"en":"EXIT VEHICLE","id":"u.menu.exit_vehicle_b9b5a5","ns":"ui.menu"}
+{"en":"Fahrenheit","id":"u.menu.fahrenheit_02041e","ns":"ui.menu"}
+{"en":"Fast Food","id":"u.menu.fast_food_b9c9b8","ns":"ui.menu"}
+{"en":"Fast Walk","id":"u.menu.fast_walk_e36fc1","ns":"ui.menu"}
+{"en":"FAVORITES","id":"u.menu.favorites_5aa5c2","ns":"ui.menu"}
+{"en":"Favorites","id":"u.menu.favorites_7a1f2a","ns":"ui.menu"}
+{"en":"FEATURES","id":"u.menu.features_d88dd8","ns":"ui.menu"}
+{"en":"FED","id":"u.menu.fed_52f67d","ns":"ui.menu"}
+{"en":"Fence Stolen Goods","id":"u.menu.fence_stolen_goods_0bf288","ns":"ui.menu"}
+{"en":"FENCING","id":"u.menu.fencing_13c9ed","ns":"ui.menu"}
+{"en":"Finding & Setting Destinations","id":"u.menu.finding_setting_destinat_49f0b7","ns":"ui.menu"}
+{"en":"First Person","id":"u.menu.first_person_157824","ns":"ui.menu"}
+{"en":"FISHING","id":"u.menu.fishing_672926","ns":"ui.menu"}
+{"en":"Fishing Spots","id":"u.menu.fishing_spots_9fe03b","ns":"ui.menu"}
+{"en":"Fishing Tips","id":"u.menu.fishing_tips_a112b3","ns":"ui.menu"}
+{"en":"FITNESS","id":"u.menu.fitness_2a3f3e","ns":"ui.menu"}
+{"en":"Fitness & Physique","id":"u.menu.fitness_physique_73c84b","ns":"ui.menu"}
+{"en":"FIX YOUR CAR","id":"u.menu.fix_your_car_fe77d5","ns":"ui.menu"}
+{"en":"Flashbang","id":"u.menu.flashbang_b92b2a","ns":"ui.menu"}
+{"en":"Flight Stunts","id":"u.menu.flight_stunts_5161f4","ns":"ui.menu"}
+{"en":"FOCUS","id":"u.menu.focus_2bd045","ns":"ui.menu"}
+{"en":"Focus","id":"u.menu.focus_9d3cab","ns":"ui.menu"}
+{"en":"Focus Trail Colorblind Mode","id":"u.menu.focus_trail_colorblind_m_a4933e","ns":"ui.menu"}
+{"en":"Follow Delay (Driver)","id":"u.menu.follow_delay_driver_8ffc2c","ns":"ui.menu"}
+{"en":"Follow Delay (Passenger)","id":"u.menu.follow_delay_passenger_2b1c86","ns":"ui.menu"}
+{"en":"Follow Roll","id":"u.menu.follow_roll_ccbc94","ns":"ui.menu"}
+{"en":"Follow Roll Speed","id":"u.menu.follow_roll_speed_2eb59e","ns":"ui.menu"}
+{"en":"FOOD","id":"u.menu.food_c29684","ns":"ui.menu"}
+{"en":"FOOD & DRINK","id":"u.menu.food_drink_2240a0","ns":"ui.menu"}
+{"en":"Footwear","id":"u.menu.footwear_e5eef6","ns":"ui.menu"}
+{"en":"Formal","id":"u.menu.formal_e3e7d9","ns":"ui.menu"}
+{"en":"FOUND IN WORLD","id":"u.menu.found_in_world_01e9d3","ns":"ui.menu"}
+{"en":"Free Aim","id":"u.menu.free_aim_284961","ns":"ui.menu"}
+{"en":"Freshening up & Showering","id":"u.menu.freshening_up_showering_cfb584","ns":"ui.menu"}
+{"en":"FRONT BRAKE","id":"u.menu.front_brake_ae2548","ns":"ui.menu"}
+{"en":"Fuel","id":"u.menu.fuel_a80f94","ns":"ui.menu"}
+{"en":"FULL","id":"u.menu.full_cb6839","ns":"ui.menu"}
+{"en":"GAME","id":"u.menu.game_1fd5f5","ns":"ui.menu"}
+{"en":"Game","id":"u.menu.game_5c412a","ns":"ui.menu"}
+{"en":"GAME /","id":"u.menu.game_852f41","ns":"ui.menu"}
+{"en":"Gang temporarily disbanded","id":"u.menu.gang_temporarily_disband_5778cd","ns":"ui.menu"}
+{"en":"GANGS","id":"u.menu.gangs_898b08","ns":"ui.menu"}
+{"en":"GARAGES","id":"u.menu.garages_838333","ns":"ui.menu"}
+{"en":"Garages","id":"u.menu.garages_99c728","ns":"ui.menu"}
+{"en":"Gas Stations","id":"u.menu.gas_stations_bc1c2e","ns":"ui.menu"}
+{"en":"GETTING AROUND","id":"u.menu.getting_around_4c08f5","ns":"ui.menu"}
+{"en":"Golf","id":"u.menu.golf_007aaf","ns":"ui.menu"}
+{"critical":true,"en":"Goods to sell","id":"u.menu.goods_to_sell_e4f650","ns":"ui.menu"}
+{"en":"GPS Route","id":"u.menu.gps_route_99044b","ns":"ui.menu"}
+{"en":"GPS Turn Indicators","id":"u.menu.gps_turn_indicators_9a64bd","ns":"ui.menu"}
+{"en":"GPS Voice","id":"u.menu.gps_voice_8dfce4","ns":"ui.menu"}
+{"en":"GRAPPLE","id":"u.menu.grapple_bc5d67","ns":"ui.menu"}
+{"en":"GTA+ Boosts","id":"u.menu.gta_boosts_a797c7","ns":"ui.menu"}
+{"en":"Gyms","id":"u.menu.gyms_4f74df","ns":"ui.menu"}
+{"en":"Hair & Beauty","id":"u.menu.hair_beauty_c4a858","ns":"ui.menu"}
+{"en":"HANDBRAKE","id":"u.menu.handbrake_902c4c","ns":"ui.menu"}
+{"en":"HARDENED","id":"u.menu.hardened_6b0bf3","ns":"ui.menu"}
+{"en":"HEADLIGHTS","id":"u.menu.headlights_002224","ns":"ui.menu"}
+{"en":"Headphones","id":"u.menu.headphones_86df32","ns":"ui.menu"}
+{"en":"HEALTH","id":"u.menu.health_e5b73a","ns":"ui.menu"}
+{"en":"Health Warning","id":"u.menu.health_warning_19c87a","ns":"ui.menu"}
+{"en":"HEALTH WARNING","id":"u.menu.health_warning_eda45f","ns":"ui.menu"}
+{"en":"Heat","id":"u.menu.heat_ee2556","ns":"ui.menu"}
+{"en":"Heat Icons","id":"u.menu.heat_icons_f03023","ns":"ui.menu"}
+{"en":"Heat Indicators","id":"u.menu.heat_indicators_03099b","ns":"ui.menu"}
+{"en":"Heat & Suspect Unknown","id":"u.menu.heat_suspect_unknown_26874c","ns":"ui.menu"}
+{"en":"HEAVY","id":"u.menu.heavy_e8a86a","ns":"ui.menu"}
+{"en":"HEIGHT","id":"u.menu.height_3054cc","ns":"ui.menu"}
+{"en":"Height (All Vehicles)","id":"u.menu.height_all_vehicles_631d8c","ns":"ui.menu"}
+{"en":"Height (On Foot)","id":"u.menu.height_on_foot_4da1d6","ns":"ui.menu"}
+{"en":"Helmets","id":"u.menu.helmets_244284","ns":"ui.menu"}
+{"en":"Help","id":"u.menu.help_b79cac","ns":"ui.menu"}
+{"en":"Help Text","id":"u.menu.help_text_cabec3","ns":"ui.menu"}
+{"en":"HIGH","id":"u.menu.high_b43e72","ns":"ui.menu"}
+{"en":"HIGH CONTRAST SHADERS","id":"u.menu.high_contrast_shaders_3aa598","ns":"ui.menu"}
+{"en":"Highways","id":"u.menu.highways_094b82","ns":"ui.menu"}
+{"en":"Hit Effects Intensity","id":"u.menu.hit_effects_intensity_ee23b7","ns":"ui.menu"}
+{"en":"Hold","id":"u.menu.hold_8e685d","ns":"ui.menu"}
+{"en":"Hold Assist","id":"u.menu.hold_assist_8a5fc2","ns":"ui.menu"}
+{"en":"Hold Delay","id":"u.menu.hold_delay_e3a4af","ns":"ui.menu"}
+{"en":"Hold & Release","id":"u.menu.hold_release_3b14d1","ns":"ui.menu"}
+{"en":"HOLSTER","id":"u.menu.holster_38eaad","ns":"ui.menu"}
+{"en":"Holster in Vehicle","id":"u.menu.holster_in_vehicle_6ceda5","ns":"ui.menu"}
+{"en":"Horizontal","id":"u.menu.horizontal_0abba4","ns":"ui.menu"}
+{"en":"Horizontal Aim Sensitivity","id":"u.menu.horizontal_aim_sensitivi_19af6b","ns":"ui.menu"}
+{"en":"Horizontal Follow Speed (Driver)","id":"u.menu.horizontal_follow_speed_528902","ns":"ui.menu"}
+{"en":"Horizontal Follow Speed (Passenger)","id":"u.menu.horizontal_follow_speed_b6f24f","ns":"ui.menu"}
+{"en":"Horizontal Follow Speed","id":"u.menu.horizontal_follow_speed_cafdb5","ns":"ui.menu"}
+{"en":"Horizontal Look Sensitivity","id":"u.menu.horizontal_look_sensitiv_b4dba8","ns":"ui.menu"}
+{"en":"HORN / NITROUS","id":"u.menu.horn_nitrous_57ef6e","ns":"ui.menu"}
+{"en":"HOT","id":"u.menu.hot_9c9c91","ns":"ui.menu"}
+{"en":"HUD NOTIFICATIONS","id":"u.menu.hud_notifications_c8c7a3","ns":"ui.menu"}
+{"en":"HUNGRY","id":"u.menu.hungry_dd6cd6","ns":"ui.menu"}
+{"en":"HUNTING","id":"u.menu.hunting_5229d3","ns":"ui.menu"}
+{"en":"HUNTING & FISHING","id":"u.menu.hunting_fishing_b2055e","ns":"ui.menu"}
+{"en":"Idle Camera","id":"u.menu.idle_camera_df109e","ns":"ui.menu"}
+{"en":"IJI","id":"u.menu.iji_841a7a","ns":"ui.menu"}
+{"en":"IJI TEXT SIZE","id":"u.menu.iji_text_size_0c0bc4","ns":"ui.menu"}
+{"en":"Illegal Operations","id":"u.menu.illegal_operations_655361","ns":"ui.menu"}
+{"en":"Imperial","id":"u.menu.imperial_55a867","ns":"ui.menu"}
+{"en":"IMPORTANT HEALTH WARNING: READ BEFORE PLAYING","id":"u.menu.important_health_warning_a6758a","ns":"ui.menu"}
+{"en":"Impounded Vehicles","id":"u.menu.impounded_vehicles_eb88df","ns":"ui.menu"}
+{"en":"In Pursuit","id":"u.menu.in_pursuit_65772f","ns":"ui.menu"}
+{"en":"In-World Marker Size","id":"u.menu.in_world_marker_size_d017b2","ns":"ui.menu"}
+{"en":"In-World Markers","id":"u.menu.in_world_markers_a4f2c7","ns":"ui.menu"}
+{"en":"IN-WORLD PROMPTS","id":"u.menu.in_world_prompts_83f1b6","ns":"ui.menu"}
+{"en":"INDICATE LEFT","id":"u.menu.indicate_left_46af1a","ns":"ui.menu"}
+{"en":"INDICATE RIGHT","id":"u.menu.indicate_right_2047b0","ns":"ui.menu"}
+{"en":"Influencing Criminal Profiles","id":"u.menu.influencing_criminal_pro_8c19ef","ns":"ui.menu"}
+{"en":"Interact","id":"u.menu.interact_04adda","ns":"ui.menu"}
+{"en":"INTERACT","id":"u.menu.interact_a34dbe","ns":"ui.menu"}
+{"en":"Interaction Markers","id":"u.menu.interaction_markers_50355d","ns":"ui.menu"}
+{"en":"INVERTED CONTROLS","id":"u.menu.inverted_controls_03d34c","ns":"ui.menu"}
+{"en":"Irredeemable","id":"u.menu.irredeemable_eccd73","ns":"ui.menu"}
+{"en":"ITEMS & CLOTHING","id":"u.menu.items_clothing_c7a80f","ns":"ui.menu"}
+{"en":"JASON DUVAL","id":"u.menu.jason_duval_3b4eea","ns":"ui.menu"}
+{"en":"Jason only","id":"u.menu.jason_only_7e1547","ns":"ui.menu"}
+{"en":"Jason's Vehicle","id":"u.menu.jason_s_vehicle_89be52","ns":"ui.menu"}
+{"en":"JEWELRY","id":"u.menu.jewelry_ef5f25","ns":"ui.menu"}
+{"en":"JEWELRY FENCED","id":"u.menu.jewelry_fenced_e77572","ns":"ui.menu"}
+{"en":"Jog","id":"u.menu.jog_30cd25","ns":"ui.menu"}
+{"en":"JUMP / CLIMB","id":"u.menu.jump_climb_ef6e3b","ns":"ui.menu"}
+{"en":"JUST A SCRATCH","id":"u.menu.just_a_scratch_24a813","ns":"ui.menu"}
+{"en":"JUST SCRATCH","id":"u.menu.just_scratch_c2817c","ns":"ui.menu"}
+{"en":"Keep Moving","id":"u.menu.keep_moving_3764bd","ns":"ui.menu"}
+{"en":"KEY VALUABLES","id":"u.menu.key_valuables_dbc86e","ns":"ui.menu"}
+{"en":"Kill Quality","id":"u.menu.kill_quality_e5ce75","ns":"ui.menu"}
+{"en":"Kilograms","id":"u.menu.kilograms_1bb53a","ns":"ui.menu"}
+{"en":"Korean","id":"u.menu.korean_04656c","ns":"ui.menu"}
+{"en":"LAND VEHICLE","id":"u.menu.land_vehicle_2ec8fc","ns":"ui.menu"}
+{"en":"Land / Water Vehicles","id":"u.menu.land_water_vehicles_770756","ns":"ui.menu"}
+{"en":"LAND & WATER VEHICLES","id":"u.menu.land_water_vehicles_878787","ns":"ui.menu"}
+{"en":"Language","id":"u.menu.language_a4fe65","ns":"ui.menu"}
+{"en":"Large","id":"u.menu.large_ab8054","ns":"ui.menu"}
+{"en":"LEAN","id":"u.menu.lean_73ee5a","ns":"ui.menu"}
+{"en":"Left-Handed","id":"u.menu.left_handed_a60548","ns":"ui.menu"}
+{"en":"LEGAL","id":"u.menu.legal_ab0730","ns":"ui.menu"}
+{"en":"Light Bar Effect","id":"u.menu.light_bar_effect_465f7a","ns":"ui.menu"}
+{"en":"Linear","id":"u.menu.linear_e6950b","ns":"ui.menu"}
+{"en":"Liquor Stores","id":"u.menu.liquor_stores_e65803","ns":"ui.menu"}
+{"critical":true,"en":"Load Game","id":"u.menu.load_game_dc415d","ns":"ui.menu"}
+{"critical":true,"en":"LOAD SAVED GAME?","id":"u.menu.load_saved_game_1cbc9e","ns":"ui.menu"}
+{"en":"LOADOUT","id":"u.menu.loadout_8ca369","ns":"ui.menu"}
+{"en":"Loadout Items & Clothing","id":"u.menu.loadout_items_clothing_73bc1c","ns":"ui.menu"}
+{"en":"Loadout - Items & Clothing","id":"u.menu.loadout_items_clothing_afa317","ns":"ui.menu"}
+{"en":"Loadout Weapons","id":"u.menu.loadout_weapons_b51989","ns":"ui.menu"}
+{"en":"Loadout - Weapons","id":"u.menu.loadout_weapons_c961db","ns":"ui.menu"}
+{"en":"Lock-On","id":"u.menu.lock_on_53301e","ns":"ui.menu"}
+{"en":"LOCK-ON / STRAFE","id":"u.menu.lock_on_strafe_d82bfd","ns":"ui.menu"}
+{"en":"Lock-On Target Switch","id":"u.menu.lock_on_target_switch_87d69c","ns":"ui.menu"}
+{"en":"Lock-On Time","id":"u.menu.lock_on_time_63466d","ns":"ui.menu"}
+{"en":"LOCKBOXES ROBBED","id":"u.menu.lockboxes_robbed_5f999b","ns":"ui.menu"}
+{"en":"LOOK","id":"u.menu.look_226e07","ns":"ui.menu"}
+{"en":"Look","id":"u.menu.look_a0de57","ns":"ui.menu"}
+{"en":"Look Acceleration","id":"u.menu.look_acceleration_637a3b","ns":"ui.menu"}
+{"en":"LOOK BEHIND","id":"u.menu.look_behind_9e65fa","ns":"ui.menu"}
+{"en":"LOW","id":"u.menu.low_5fbdda","ns":"ui.menu"}
+{"en":"LUCIA CAMINOS","id":"u.menu.lucia_caminos_9ad324","ns":"ui.menu"}
+{"en":"Lucia only","id":"u.menu.lucia_only_2a2530","ns":"ui.menu"}
+{"en":"Lures","id":"u.menu.lures_49599a","ns":"ui.menu"}
+{"en":"LVL","id":"u.menu.lvl_f284ea","ns":"ui.menu"}
+{"en":"MAIN INVENTORY","id":"u.menu.main_inventory_f89dc8","ns":"ui.menu"}
+{"en":"Manual","id":"u.menu.manual_b0b9fe","ns":"ui.menu"}
+{"en":"Map Blip Size","id":"u.menu.map_blip_size_fcb50f","ns":"ui.menu"}
+{"en":"Map Updates","id":"u.menu.map_updates_6c4c1e","ns":"ui.menu"}
+{"en":"MARKED BILLS","id":"u.menu.marked_bills_b4b0ad","ns":"ui.menu"}
+{"en":"MARKED BILLS FENCED","id":"u.menu.marked_bills_fenced_7b8bfe","ns":"ui.menu"}
+{"en":"MARKERS","id":"u.menu.markers_ab9ce8","ns":"ui.menu"}
+{"en":"MASTER VOLUME","id":"u.menu.master_volume_643b73","ns":"ui.menu"}
+{"en":"Media","id":"u.menu.media_d35717","ns":"ui.menu"}
+{"en":"Meditation","id":"u.menu.meditation_5f2d6f","ns":"ui.menu"}
+{"en":"MEDIUM","id":"u.menu.medium_7c48dd","ns":"ui.menu"}
+{"en":"Medium","id":"u.menu.medium_8e588c","ns":"ui.menu"}
+{"en":"Melee","id":"u.menu.melee_2e24eb","ns":"ui.menu"}
+{"en":"Melee Combat","id":"u.menu.melee_combat_e5e8c7","ns":"ui.menu"}
+{"en":"Metric","id":"u.menu.metric_2d275a","ns":"ui.menu"}
+{"en":"MINI GAME","id":"u.menu.mini_game_1a9a56","ns":"ui.menu"}
+{"en":"Mini Game UI","id":"u.menu.mini_game_ui_5e5e65","ns":"ui.menu"}
+{"en":"MINI GAME UI","id":"u.menu.mini_game_ui_6f2c4e","ns":"ui.menu"}
+{"en":"Mini Golf","id":"u.menu.mini_golf_767f05","ns":"ui.menu"}
+{"en":"MINI SCOREBOARD","id":"u.menu.mini_scoreboard_df6225","ns":"ui.menu"}
+{"en":"Minimap","id":"u.menu.minimap_4bad6c","ns":"ui.menu"}
+{"en":"Minimap Blip Size","id":"u.menu.minimap_blip_size_9f6b37","ns":"ui.menu"}
+{"en":"Minimap Size","id":"u.menu.minimap_size_6952c3","ns":"ui.menu"}
+{"en":"Misdirection & Distracting Enemies","id":"u.menu.misdirection_distracting_aeeee1","ns":"ui.menu"}
+{"en":"Mission Only","id":"u.menu.mission_only_1ebac7","ns":"ui.menu"}
+{"en":"Mission Update","id":"u.menu.mission_update_cba268","ns":"ui.menu"}
+{"en":"Mod Shops","id":"u.menu.mod_shops_7f44b7","ns":"ui.menu"}
+{"en":"MONEY MADE","id":"u.menu.money_made_2b0313","ns":"ui.menu"}
+{"en":"MONEY MANAGEMENT","id":"u.menu.money_management_ecae88","ns":"ui.menu"}
+{"en":"MONEY SPENT","id":"u.menu.money_spent_0214ec","ns":"ui.menu"}
+{"en":"Mono Audio","id":"u.menu.mono_audio_95b4c6","ns":"ui.menu"}
+{"en":"MOST VISITED LOCATIONS","id":"u.menu.most_visited_locations_5e3a50","ns":"ui.menu"}
+{"en":"Motion Blur Strength","id":"u.menu.motion_blur_strength_f0332a","ns":"ui.menu"}
+{"en":"Movement","id":"u.menu.movement_49ba63","ns":"ui.menu"}
+{"en":"MOVEMENT","id":"u.menu.movement_f53ad1","ns":"ui.menu"}
+{"en":"Movement Only","id":"u.menu.movement_only_3e92d6","ns":"ui.menu"}
+{"en":"Movement Speed","id":"u.menu.movement_speed_7912f2","ns":"ui.menu"}
+{"en":"Muggings","id":"u.menu.muggings_bcf6bc","ns":"ui.menu"}
+{"en":"MUSCLE","id":"u.menu.muscle_2dc6a0","ns":"ui.menu"}
+{"en":"MUSCULAR","id":"u.menu.muscular_586dd3","ns":"ui.menu"}
+{"en":"Music","id":"u.menu.music_6eb00b","ns":"ui.menu"}
+{"en":"Mute Licensed Music","id":"u.menu.mute_licensed_music_1c3023","ns":"ui.menu"}
+{"en":"NARCOTICS","id":"u.menu.narcotics_5bb38c","ns":"ui.menu"}
+{"en":"NARCOTICS FENCED","id":"u.menu.narcotics_fenced_c8b2d9","ns":"ui.menu"}
+{"en":"NARRATION","id":"u.menu.narration_de0718","ns":"ui.menu"}
+{"en":"NAVIGATION","id":"u.menu.navigation_365fee","ns":"ui.menu"}
+{"en":"Neglecting Your Relationship","id":"u.menu.neglecting_your_relation_ac2c70","ns":"ui.menu"}
+{"en":"New Game","id":"u.menu.new_game_28f904","ns":"ui.menu"}
+{"en":"Nightlife","id":"u.menu.nightlife_81f6cf","ns":"ui.menu"}
+{"en":"Nitrous","id":"u.menu.nitrous_317e6c","ns":"ui.menu"}
+{"en":"Non-Speech","id":"u.menu.non_speech_6b1421","ns":"ui.menu"}
+{"en":"None","id":"u.menu.none_dc937b","ns":"ui.menu"}
+{"en":"NOT SO HOT","id":"u.menu.not_so_hot_fd9070","ns":"ui.menu"}
+{"en":"NUTRITION","id":"u.menu.nutrition_9a059f","ns":"ui.menu"}
+{"en":"Objective","id":"u.menu.objective_3b20ad","ns":"ui.menu"}
+{"en":"OBJECTIVE / MINIMAP","id":"u.menu.objective_minimap_4d81db","ns":"ui.menu"}
+{"en":"Objective Text","id":"u.menu.objective_text_dcf71a","ns":"ui.menu"}
+{"en":"Objectives","id":"u.menu.objectives_eba929","ns":"ui.menu"}
+{"en":"Off","id":"u.menu.off_ca7981","ns":"ui.menu"}
+{"en":"OFF-ROAD","id":"u.menu.off_road_c794d0","ns":"ui.menu"}
+{"en":"Off (Toggle On)","id":"u.menu.off_toggle_on_b460c1","ns":"ui.menu"}
+{"en":"On","id":"u.menu.on_130011","ns":"ui.menu"}
+{"en":"ON FIRE","id":"u.menu.on_fire_643a54","ns":"ui.menu"}
+{"en":"On Foot","id":"u.menu.on_foot_0ccb12","ns":"ui.menu"}
+{"en":"ON FOOT","id":"u.menu.on_foot_ca9ecc","ns":"ui.menu"}
+{"en":"On (Toggle Off)","id":"u.menu.on_toggle_off_d7478d","ns":"ui.menu"}
+{"en":"OPEN PARACHUTE","id":"u.menu.open_parachute_66cd91","ns":"ui.menu"}
+{"en":"OPTIONAL","id":"u.menu.optional_ae26d4","ns":"ui.menu"}
+{"en":"Outfit","id":"u.menu.outfit_2fa46a","ns":"ui.menu"}
+{"en":"Outfits","id":"u.menu.outfits_5a43bb","ns":"ui.menu"}
+{"en":"OVERALL VEHICLE","id":"u.menu.overall_vehicle_487ccc","ns":"ui.menu"}
+{"en":"OVERWEIGHT","id":"u.menu.overweight_3e7048","ns":"ui.menu"}
+{"critical":true,"en":"OVERWRITE SAVED GAME?","id":"u.menu.overwrite_saved_game_80ec34","ns":"ui.menu"}
+{"en":"Owned Weapons","id":"u.menu.owned_weapons_ad7111","ns":"ui.menu"}
+{"en":"Parachute","id":"u.menu.parachute_6f60e6","ns":"ui.menu"}
+{"en":"Parking Full","id":"u.menu.parking_full_9e8830","ns":"ui.menu"}
+{"en":"Partial","id":"u.menu.partial_a4d50f","ns":"ui.menu"}
+{"en":"Partner","id":"u.menu.partner_29035e","ns":"ui.menu"}
+{"en":"PARTNER MENU","id":"u.menu.partner_menu_396062","ns":"ui.menu"}
+{"en":"PARTNER PROGRESS","id":"u.menu.partner_progress_0351d3","ns":"ui.menu"}
+{"en":"PAUSE","id":"u.menu.pause_ca6456","ns":"ui.menu"}
+{"en":"Pawn","id":"u.menu.pawn_1128d0","ns":"ui.menu"}
+{"en":"Pawn Shops","id":"u.menu.pawn_shops_8a3fa5","ns":"ui.menu"}
+{"en":"Pay 'n' Sprays","id":"u.menu.pay_n_sprays_51fe59","ns":"ui.menu"}
+{"en":"PEDAL / MOVE FORWARD","id":"u.menu.pedal_move_forward_406c0f","ns":"ui.menu"}
+{"en":"PEDAL / SPRINT","id":"u.menu.pedal_sprint_9706f8","ns":"ui.menu"}
+{"en":"People & Opportunities","id":"u.menu.people_opportunities_0d3cdc","ns":"ui.menu"}
+{"en":"PERSISTENT CENTER DOT","id":"u.menu.persistent_center_dot_825251","ns":"ui.menu"}
+{"en":"Persistent","id":"u.menu.persistent_f067b7","ns":"ui.menu"}
+{"en":"PERSONAL","id":"u.menu.personal_df4876","ns":"ui.menu"}
+{"en":"Personal Vehicles","id":"u.menu.personal_vehicles_43f7c4","ns":"ui.menu"}
+{"en":"Phone Display","id":"u.menu.phone_display_77ab06","ns":"ui.menu"}
+{"en":"Phone Notifications","id":"u.menu.phone_notifications_7c4713","ns":"ui.menu"}
+{"en":"PITCH / ROLL","id":"u.menu.pitch_roll_bd8ece","ns":"ui.menu"}
+{"en":"Player Status Effects Intensity","id":"u.menu.player_status_effects_in_9a692c","ns":"ui.menu"}
+{"en":"PLAYER & VEHICLE STATUS","id":"u.menu.player_vehicle_status_f22e28","ns":"ui.menu"}
+{"en":"PLAYER VITALS","id":"u.menu.player_vitals_069a9a","ns":"ui.menu"}
+{"en":"POCKET CASH","id":"u.menu.pocket_cash_a9c0e5","ns":"ui.menu"}
+{"en":"Pocket Cash","id":"u.menu.pocket_cash_dea925","ns":"ui.menu"}
+{"en":"POINTS OF INTEREST","id":"u.menu.points_of_interest_9b4ea4","ns":"ui.menu"}
+{"en":"Pool","id":"u.menu.pool_f13024","ns":"ui.menu"}
+{"en":"Portuguese (Brazil)","id":"u.menu.portuguese_brazil_da8757","ns":"ui.menu"}
+{"en":"Pounds","id":"u.menu.pounds_b48176","ns":"ui.menu"}
+{"en":"Precision Aiming","id":"u.menu.precision_aiming_c5c9d2","ns":"ui.menu"}
+{"en":"Precision","id":"u.menu.precision_b5d65f","ns":"ui.menu"}
+{"en":"Premium","id":"u.menu.premium_de88c1","ns":"ui.menu"}
+{"en":"Press","id":"u.menu.press_9ed127","ns":"ui.menu"}
+{"en":"PREVIEW","id":"u.menu.preview_59e1f4","ns":"ui.menu"}
+{"en":"Privacy Policy","id":"u.menu.privacy_policy_506ff3","ns":"ui.menu"}
+{"en":"Professional","id":"u.menu.professional_19c73a","ns":"ui.menu"}
+{"en":"PROGRESS NOTIFICATIONS","id":"u.menu.progress_notifications_0a09c6","ns":"ui.menu"}
+{"en":"PROGRESS / STATS","id":"u.menu.progress_stats_0cb06d","ns":"ui.menu"}
+{"en":"Projectile Arc","id":"u.menu.projectile_arc_8541f0","ns":"ui.menu"}
+{"en":"Prompt Pinning","id":"u.menu.prompt_pinning_e1c707","ns":"ui.menu"}
+{"en":"Prompt Visibility","id":"u.menu.prompt_visibility_68ca58","ns":"ui.menu"}
+{"en":"PROMPTS","id":"u.menu.prompts_b0f562","ns":"ui.menu"}
+{"en":"Protan","id":"u.menu.protan_a1d342","ns":"ui.menu"}
+{"en":"Psycho","id":"u.menu.psycho_4d796c","ns":"ui.menu"}
+{"en":"Pull","id":"u.menu.pull_b66d04","ns":"ui.menu"}
+{"en":"PUNCH / KICK","id":"u.menu.punch_kick_360247","ns":"ui.menu"}
+{"en":"Quick Draw","id":"u.menu.quick_draw_ad3a4b","ns":"ui.menu"}
+{"en":"QUICK NAVIGATION","id":"u.menu.quick_navigation_586e3a","ns":"ui.menu"}
+{"en":"QUICK SWAP WEAPON","id":"u.menu.quick_swap_weapon_ba6772","ns":"ui.menu"}
+{"en":"QUICK THROW","id":"u.menu.quick_throw_cc4b6d","ns":"ui.menu"}
+{"en":"Quick Weapon Swap","id":"u.menu.quick_weapon_swap_668788","ns":"ui.menu"}
+{"critical":true,"en":"Quit Mission","id":"u.menu.quit_mission_6ac9c0","ns":"ui.menu"}
+{"en":"Race Ratings","id":"u.menu.race_ratings_d30e27","ns":"ui.menu"}
+{"en":"Raceways","id":"u.menu.raceways_81df82","ns":"ui.menu"}
+{"en":"RACING","id":"u.menu.racing_93c54b","ns":"ui.menu"}
+{"en":"RADIO CONTROLS","id":"u.menu.radio_controls_e1eb8b","ns":"ui.menu"}
+{"en":"RADIO MENU","id":"u.menu.radio_menu_295953","ns":"ui.menu"}
+{"en":"RADIO STATION","id":"u.menu.radio_station_6604cd","ns":"ui.menu"}
+{"en":"RATING","id":"u.menu.rating_8a79bb","ns":"ui.menu"}
+{"en":"REAR BRAKE / REVERSE","id":"u.menu.rear_brake_reverse_52fa00","ns":"ui.menu"}
+{"en":"REAR BUKE / REVERSE","id":"u.menu.rear_buke_reverse_40ca8d","ns":"ui.menu"}
+{"en":"RECOGNITION","id":"u.menu.recognition_14bb7a","ns":"ui.menu"}
+{"en":"Recovering Focus","id":"u.menu.recovering_focus_0591e6","ns":"ui.menu"}
+{"en":"Recovering Health","id":"u.menu.recovering_health_5b0039","ns":"ui.menu"}
+{"en":"Recovering Stamina","id":"u.menu.recovering_stamina_6c6875","ns":"ui.menu"}
+{"en":"Reduced Vehicle Damage","id":"u.menu.reduced_vehicle_damage_a44d74","ns":"ui.menu"}
+{"en":"Registering a Vehicle","id":"u.menu.registering_a_vehicle_48dc58","ns":"ui.menu"}
+{"en":"RELATIONSHIP","id":"u.menu.relationship_bbba83","ns":"ui.menu"}
+{"en":"Relationship Levels","id":"u.menu.relationship_levels_34da28","ns":"ui.menu"}
+{"en":"Reminder Tips","id":"u.menu.reminder_tips_b43f24","ns":"ui.menu"}
+{"en":"Rental Vehicles","id":"u.menu.rental_vehicles_843e41","ns":"ui.menu"}
+{"en":"REST","id":"u.menu.rest_fecd56","ns":"ui.menu"}
+{"critical":true,"en":"Restart Mission","id":"u.menu.restart_mission_55e8ba","ns":"ui.menu"}
+{"en":"RESTED","id":"u.menu.rested_fb4d3d","ns":"ui.menu"}
+{"en":"Restricted","id":"u.menu.restricted_a00571","ns":"ui.menu"}
+{"en":"RETICLE","id":"u.menu.reticle_0a520c","ns":"ui.menu"}
+{"en":"Reticle Hit Markers","id":"u.menu.reticle_hit_markers_745ccf","ns":"ui.menu"}
+{"en":"Reticle Messages","id":"u.menu.reticle_messages_52f37f","ns":"ui.menu"}
+{"en":"Reticle Shape","id":"u.menu.reticle_shape_2708c4","ns":"ui.menu"}
+{"en":"Reticle Size","id":"u.menu.reticle_size_0501df","ns":"ui.menu"}
+{"critical":true,"en":"Retry Checkpoint","id":"u.menu.retry_checkpoint_73c33b","ns":"ui.menu"}
+{"en":"RIPPED","id":"u.menu.ripped_bc15f7","ns":"ui.menu"}
+{"en":"ROBBERIES","id":"u.menu.robberies_272496","ns":"ui.menu"}
+{"en":"Rockstar Games Account","id":"u.menu.rockstar_games_account_0ecd86","ns":"ui.menu"}
+{"en":"ROCKSTAR GAMES","id":"u.menu.rockstar_games_bda609","ns":"ui.menu"}
+{"en":"Roll Deadzone Range","id":"u.menu.roll_deadzone_range_97e27b","ns":"ui.menu"}
+{"en":"Rotate","id":"u.menu.rotate_c3613b","ns":"ui.menu"}
+{"en":"RUN","id":"u.menu.run_ddeade","ns":"ui.menu"}
+{"en":"RydeMe & Taxis","id":"u.menu.rydeme_taxis_acf12f","ns":"ui.menu"}
+{"en":"Safe Zone","id":"u.menu.safe_zone_8cff8c","ns":"ui.menu"}
+{"en":"SAFES ROBBED","id":"u.menu.safes_robbed_f50ba2","ns":"ui.menu"}
+{"critical":true,"en":"SAVE GAME?","id":"u.menu.save_game_c3aa99","ns":"ui.menu"}
+{"critical":true,"en":"Save Game","id":"u.menu.save_game_d64f62","ns":"ui.menu"}
+{"en":"SCALING & READABILITY","id":"u.menu.scaling_readability_d0dabb","ns":"ui.menu"}
+{"en":"Scanning & Inspecting Vehicles","id":"u.menu.scanning_inspecting_vehi_cc0d90","ns":"ui.menu"}
+{"en":"SCREEN NARRATION","id":"u.menu.screen_narration_76c5cb","ns":"ui.menu"}
+{"en":"SECURITY","id":"u.menu.security_c3a409","ns":"ui.menu"}
+{"critical":true,"en":"SELL VALUE","id":"u.menu.sell_value_1c93fb","ns":"ui.menu"}
+{"en":"Selling Hunted Animals","id":"u.menu.selling_hunted_animals_7fdab6","ns":"ui.menu"}
+{"en":"Settings","id":"u.menu.settings_74a883","ns":"ui.menu"}
+{"en":"SETUP","id":"u.menu.setup_7175b0","ns":"ui.menu"}
+{"en":"SFX","id":"u.menu.sfx_62cfdd","ns":"ui.menu"}
+{"en":"SHOOT","id":"u.menu.shoot_0bd5de","ns":"ui.menu"}
+{"en":"Shooting Assist","id":"u.menu.shooting_assist_8b93fe","ns":"ui.menu"}
+{"en":"SHOOTING RANGES","id":"u.menu.shooting_ranges_d9acab","ns":"ui.menu"}
+{"en":"Shooting Ranges","id":"u.menu.shooting_ranges_def0f7","ns":"ui.menu"}
+{"en":"Simple","id":"u.menu.simple_3fee95","ns":"ui.menu"}
+{"en":"Simplified Mini Games","id":"u.menu.simplified_mini_games_6693bd","ns":"ui.menu"}
+{"en":"Size","id":"u.menu.size_1af851","ns":"ui.menu"}
+{"en":"SKINNY","id":"u.menu.skinny_ff5685","ns":"ui.menu"}
+{"critical":true,"en":"Skip Checkpoint","id":"u.menu.skip_checkpoint_5fb2a3","ns":"ui.menu"}
+{"en":"SLEEP","id":"u.menu.sleep_370e22","ns":"ui.menu"}
+{"en":"Sleep & Recovery","id":"u.menu.sleep_recovery_0548b8","ns":"ui.menu"}
+{"en":"Sliding on Hoods","id":"u.menu.sliding_on_hoods_a85034","ns":"ui.menu"}
+{"en":"SLIM","id":"u.menu.slim_c40b3a","ns":"ui.menu"}
+{"en":"Small","id":"u.menu.small_526329","ns":"ui.menu"}
+{"en":"Smash 'n' Grabs","id":"u.menu.smash_n_grabs_cec96d","ns":"ui.menu"}
+{"en":"Solid","id":"u.menu.solid_b8b311","ns":"ui.menu"}
+{"en":"Souvenir & Swimwear","id":"u.menu.souvenir_swimwear_969102","ns":"ui.menu"}
+{"en":"Spanish LATAM (Mexico)","id":"u.menu.spanish_latam_mexico_bb0a9b","ns":"ui.menu"}
+{"en":"Spanish (Spain)","id":"u.menu.spanish_spain_919ea2","ns":"ui.menu"}
+{"en":"Speaker Names","id":"u.menu.speaker_names_4c2409","ns":"ui.menu"}
+{"en":"SPECIALIST","id":"u.menu.specialist_25f3ee","ns":"ui.menu"}
+{"en":"SPECIALTY","id":"u.menu.specialty_b0da09","ns":"ui.menu"}
+{"en":"Spending","id":"u.menu.spending_c2c7ae","ns":"ui.menu"}
+{"en":"Spending Money","id":"u.menu.spending_money_593ce6","ns":"ui.menu"}
+{"en":"Sportswear","id":"u.menu.sportswear_960c40","ns":"ui.menu"}
+{"en":"SPRINT","id":"u.menu.sprint_e24e2b","ns":"ui.menu"}
+{"en":"STAMINA","id":"u.menu.stamina_9b2391","ns":"ui.menu"}
+{"en":"Stand & Sprint","id":"u.menu.stand_sprint_2ac6d3","ns":"ui.menu"}
+{"en":"Standard","id":"u.menu.standard_ef6691","ns":"ui.menu"}
+{"en":"Standard Trackers","id":"u.menu.standard_trackers_f00b18","ns":"ui.menu"}
+{"en":"START NEW GAME?","id":"u.menu.start_new_game_9854e5","ns":"ui.menu"}
+{"en":"STARVING","id":"u.menu.starving_f6db10","ns":"ui.menu"}
+{"en":"Stash Bags","id":"u.menu.stash_bags_ef8045","ns":"ui.menu"}
+{"en":"STASH TOTAL","id":"u.menu.stash_total_685e0c","ns":"ui.menu"}
+{"en":"STATS","id":"u.menu.stats_d05e49","ns":"ui.menu"}
+{"en":"Stay Out of Sight","id":"u.menu.stay_out_of_sight_9b4877","ns":"ui.menu"}
+{"en":"Steal Vehicles for Moses","id":"u.menu.steal_vehicles_for_moses_7f5b22","ns":"ui.menu"}
+{"en":"Stealing Vehicles","id":"u.menu.stealing_vehicles_c3a4f7","ns":"ui.menu"}
+{"en":"Stealth","id":"u.menu.stealth_526a40","ns":"ui.menu"}
+{"en":"STEALTH & MOVEMENT","id":"u.menu.stealth_movement_28fa04","ns":"ui.menu"}
+{"en":"Stick Ups","id":"u.menu.stick_ups_306613","ns":"ui.menu"}
+{"en":"Stolen Goods","id":"u.menu.stolen_goods_4bcf46","ns":"ui.menu"}
+{"en":"STORAGE & MANAGEMENT","id":"u.menu.storage_management_d29435","ns":"ui.menu"}
+{"en":"Store","id":"u.menu.store_ee7da9","ns":"ui.menu"}
+{"en":"Storing Weapons","id":"u.menu.storing_weapons_c1253f","ns":"ui.menu"}
+{"en":"STORY","id":"u.menu.story_b470fb","ns":"ui.menu"}
+{"en":"STORY COMPLETION","id":"u.menu.story_completion_826a7a","ns":"ui.menu"}
+{"en":"STORY RECAP","id":"u.menu.story_recap_765216","ns":"ui.menu"}
+{"en":"Street Food","id":"u.menu.street_food_5436e7","ns":"ui.menu"}
+{"en":"Street Names","id":"u.menu.street_names_e1b98f","ns":"ui.menu"}
+{"en":"STRENGTH","id":"u.menu.strength_402870","ns":"ui.menu"}
+{"en":"Strength Exercises","id":"u.menu.strength_exercises_266810","ns":"ui.menu"}
+{"en":"Studying Animals","id":"u.menu.studying_animals_5e9624","ns":"ui.menu"}
+{"en":"STUFFED","id":"u.menu.stuffed_fe83d7","ns":"ui.menu"}
+{"en":"Stunt Jumps","id":"u.menu.stunt_jumps_f30340","ns":"ui.menu"}
+{"en":"STUNT SPOTS","id":"u.menu.stunt_spots_9ca66b","ns":"ui.menu"}
+{"en":"Stunts","id":"u.menu.stunts_55c576","ns":"ui.menu"}
+{"en":"STYLE","id":"u.menu.style_fb2f7d","ns":"ui.menu"}
+{"en":"Subscription Terms","id":"u.menu.subscription_terms_30546e","ns":"ui.menu"}
+{"en":"Subtitles","id":"u.menu.subtitles_0ee695","ns":"ui.menu"}
+{"en":"SUBTITLES & CAPTIONS","id":"u.menu.subtitles_captions_1de5d0","ns":"ui.menu"}
+{"en":"SURFACE","id":"u.menu.surface_026aa6","ns":"ui.menu"}
+{"en":"Suspect Unknown","id":"u.menu.suspect_unknown_8d5f35","ns":"ui.menu"}
+{"en":"Swapping Shoulders","id":"u.menu.swapping_shoulders_c1413b","ns":"ui.menu"}
+{"en":"SWIM FASTER","id":"u.menu.swim_faster_05a6db","ns":"ui.menu"}
+{"en":"Swimming","id":"u.menu.swimming_542308","ns":"ui.menu"}
+{"en":"SWITCH SHOULDER","id":"u.menu.switch_shoulder_d10571","ns":"ui.menu"}
+{"en":"Switching Characters","id":"u.menu.switching_characters_8fe441","ns":"ui.menu"}
+{"en":"Tactical Gunfire","id":"u.menu.tactical_gunfire_e47e65","ns":"ui.menu"}
+{"en":"TAKE VALUE","id":"u.menu.take_value_9b67a8","ns":"ui.menu"}
+{"en":"Tap Assist","id":"u.menu.tap_assist_0b118a","ns":"ui.menu"}
+{"en":"Targeting","id":"u.menu.targeting_dfa4ae","ns":"ui.menu"}
+{"en":"TARGETS","id":"u.menu.targets_87ca2a","ns":"ui.menu"}
+{"en":"TASK REWARDS","id":"u.menu.task_rewards_f356e6","ns":"ui.menu"}
+{"en":"Tattoos","id":"u.menu.tattoos_104975","ns":"ui.menu"}
+{"en":"Temperature","id":"u.menu.temperature_b958ce","ns":"ui.menu"}
+{"en":"Terms of Service","id":"u.menu.terms_of_service_4afa55","ns":"ui.menu"}
+{"en":"TEXT SIZE","id":"u.menu.text_size_9752c1","ns":"ui.menu"}
+{"en":"Threat Indicators","id":"u.menu.threat_indicators_b1a43b","ns":"ui.menu"}
+{"en":"Thrift","id":"u.menu.thrift_101d22","ns":"ui.menu"}
+{"en":"THROTTLE DOWN","id":"u.menu.throttle_down_6e68fe","ns":"ui.menu"}
+{"en":"THROTTLE UP","id":"u.menu.throttle_up_ba553f","ns":"ui.menu"}
+{"en":"TICKER FEED","id":"u.menu.ticker_feed_670cf7","ns":"ui.menu"}
+{"en":"Time & Money","id":"u.menu.time_money_3d3ada","ns":"ui.menu"}
+{"en":"TIME PLAYED","id":"u.menu.time_played_6be5ef","ns":"ui.menu"}
+{"en":"TIME PLAYED AS JASON","id":"u.menu.time_played_as_jason_9ea340","ns":"ui.menu"}
+{"en":"TIME PLAYED AS LUCIA","id":"u.menu.time_played_as_lucia_7e206f","ns":"ui.menu"}
+{"en":"TIMES WANTED","id":"u.menu.times_wanted_5b57f4","ns":"ui.menu"}
+{"en":"Tinnitus Reduction","id":"u.menu.tinnitus_reduction_b6bc16","ns":"ui.menu"}
+{"en":"TIRED","id":"u.menu.tired_fc74a9","ns":"ui.menu"}
+{"en":"TONED","id":"u.menu.toned_030e24","ns":"ui.menu"}
+{"en":"Tones","id":"u.menu.tones_f6b22b","ns":"ui.menu"}
+{"en":"Top Fun Drones","id":"u.menu.top_fun_drones_c0d7bb","ns":"ui.menu"}
+{"en":"TOTAL EARNED","id":"u.menu.total_earned_01d0f7","ns":"ui.menu"}
+{"en":"TOTAL ROBBERY TAKE","id":"u.menu.total_robbery_take_1003a3","ns":"ui.menu"}
+{"en":"Touch Pad Button","id":"u.menu.touch_pad_button_9fe361","ns":"ui.menu"}
+{"en":"Towable ATMs","id":"u.menu.towable_atms_7ca823","ns":"ui.menu"}
+{"en":"Tracking Animals","id":"u.menu.tracking_animals_64176c","ns":"ui.menu"}
+{"en":"Tracking Criminal Profiles","id":"u.menu.tracking_criminal_profil_2e1124","ns":"ui.menu"}
+{"en":"Train Stations","id":"u.menu.train_stations_5c2f2f","ns":"ui.menu"}
+{"en":"Training Focus","id":"u.menu.training_focus_38c571","ns":"ui.menu"}
+{"en":"Transparent","id":"u.menu.transparent_aac7e8","ns":"ui.menu"}
+{"en":"TRANSPORT","id":"u.menu.transport_5bb175","ns":"ui.menu"}
+{"en":"Treasure","id":"u.menu.treasure_fbbbf4","ns":"ui.menu"}
+{"en":"Tritan","id":"u.menu.tritan_5c0f78","ns":"ui.menu"}
+{"en":"Trunk","id":"u.menu.trunk_10c81e","ns":"ui.menu"}
+{"en":"TURN","id":"u.menu.turn_a0dcd8","ns":"ui.menu"}
+{"en":"TURN / LEAN","id":"u.menu.turn_lean_ea29ad","ns":"ui.menu"}
+{"en":"UI TEXT SIZE","id":"u.menu.ui_text_size_6034a2","ns":"ui.menu"}
+{"en":"UI Text Size","id":"u.menu.ui_text_size_8272c7","ns":"ui.menu"}
+{"en":"UNDERCARRIAGE","id":"u.menu.undercarriage_4cc176","ns":"ui.menu"}
+{"en":"Underwater Discoveries","id":"u.menu.underwater_discoveries_85ca76","ns":"ui.menu"}
+{"en":"UNDERWATER","id":"u.menu.underwater_e92bde","ns":"ui.menu"}
+{"en":"Unique Weapon Variants","id":"u.menu.unique_weapon_variants_562f37","ns":"ui.menu"}
+{"en":"UNITS OF MEASUREMENT","id":"u.menu.units_of_measurement_3be569","ns":"ui.menu"}
+{"en":"Unowned Vehicles","id":"u.menu.unowned_vehicles_fa69d2","ns":"ui.menu"}
+{"en":"Unowned Weapons","id":"u.menu.unowned_weapons_6bba5a","ns":"ui.menu"}
+{"en":"Unrestricted","id":"u.menu.unrestricted_ea72a2","ns":"ui.menu"}
+{"en":"Using Cover","id":"u.menu.using_cover_d31762","ns":"ui.menu"}
+{"en":"Using Explosives","id":"u.menu.using_explosives_6f2b9f","ns":"ui.menu"}
+{"en":"Using the HUD","id":"u.menu.using_the_hud_d5ec7a","ns":"ui.menu"}
+{"en":"Using Your Phone","id":"u.menu.using_your_phone_165472","ns":"ui.menu"}
+{"en":"Vehicle","id":"u.menu.vehicle_a62394","ns":"ui.menu"}
+{"en":"VEHICLE ICONS","id":"u.menu.vehicle_icons_f6d119","ns":"ui.menu"}
+{"en":"VEHICLE MENU","id":"u.menu.vehicle_menu_1c41ed","ns":"ui.menu"}
+{"en":"Vehicle Name & Status","id":"u.menu.vehicle_name_status_82434c","ns":"ui.menu"}
+{"en":"Vehicle Prompt","id":"u.menu.vehicle_prompt_e8f5a4","ns":"ui.menu"}
+{"en":"Vehicle Racing","id":"u.menu.vehicle_racing_26d08c","ns":"ui.menu"}
+{"en":"Vehicle Radio","id":"u.menu.vehicle_radio_479c85","ns":"ui.menu"}
+{"en":"VEHICLE SPECS","id":"u.menu.vehicle_specs_8b7ee3","ns":"ui.menu"}
+{"en":"VEHICLE THEFT","id":"u.menu.vehicle_theft_6d2776","ns":"ui.menu"}
+{"en":"Vehicle Theft & Combat","id":"u.menu.vehicle_theft_combat_c97c59","ns":"ui.menu"}
+{"en":"VEHICLES FENCED","id":"u.menu.vehicles_fenced_cd910e","ns":"ui.menu"}
+{"en":"Vertical","id":"u.menu.vertical_727cd3","ns":"ui.menu"}
+{"en":"Vertical Aim Sensitivity","id":"u.menu.vertical_aim_sensitivity_553a63","ns":"ui.menu"}
+{"en":"Vertical Follow Speed","id":"u.menu.vertical_follow_speed_63f67f","ns":"ui.menu"}
+{"en":"Vertical Follow Speed (Driver)","id":"u.menu.vertical_follow_speed_dr_4bd4bf","ns":"ui.menu"}
+{"en":"Vertical Follow Speed (Passenger)","id":"u.menu.vertical_follow_speed_pa_7e1e54","ns":"ui.menu"}
+{"en":"Vertical Look Sensitivity","id":"u.menu.vertical_look_sensitivit_363d9a","ns":"ui.menu"}
+{"en":"VERY HIGH","id":"u.menu.very_high_8307aa","ns":"ui.menu"}
+{"en":"VERY LOW","id":"u.menu.very_low_4e286f","ns":"ui.menu"}
+{"en":"Vibration & Haptics Strength","id":"u.menu.vibration_haptics_streng_f02192","ns":"ui.menu"}
+{"en":"Video Games","id":"u.menu.video_games_1f9759","ns":"ui.menu"}
+{"en":"VIEW ON MAP","id":"u.menu.view_on_map_a43c32","ns":"ui.menu"}
+{"en":"Viewing Tasks & Locations","id":"u.menu.viewing_tasks_locations_17168a","ns":"ui.menu"}
+{"en":"Violent","id":"u.menu.violent_92d80f","ns":"ui.menu"}
+{"en":"Visible Weapon","id":"u.menu.visible_weapon_0b0ca8","ns":"ui.menu"}
+{"en":"VISUAL EFFECTS","id":"u.menu.visual_effects_873dd3","ns":"ui.menu"}
+{"en":"Visual Lost","id":"u.menu.visual_lost_e2d4b4","ns":"ui.menu"}
+{"en":"Voice","id":"u.menu.voice_87bf2b","ns":"ui.menu"}
+{"en":"VOLUME","id":"u.menu.volume_f9b489","ns":"ui.menu"}
+{"en":"WAINK APP","id":"u.menu.waink_app_c93b96","ns":"ui.menu"}
+{"en":"WAiNK Locations","id":"u.menu.waink_locations_1eb5c7","ns":"ui.menu"}
+{"en":"WAIVER","id":"u.menu.waiver_dc28a8","ns":"ui.menu"}
+{"en":"Walk","id":"u.menu.walk_08ee52","ns":"ui.menu"}
+{"en":"WANTED","id":"u.menu.wanted_778642","ns":"ui.menu"}
+{"en":"Wanted","id":"u.menu.wanted_c29683","ns":"ui.menu"}
+{"en":"WANTED LEVELS","id":"u.menu.wanted_levels_bb1997","ns":"ui.menu"}
+{"en":"Wanted Stars","id":"u.menu.wanted_stars_cb5c30","ns":"ui.menu"}
+{"en":"Wardrobe","id":"u.menu.wardrobe_c9ce92","ns":"ui.menu"}
+{"en":"WARM","id":"u.menu.warm_5ed5f3","ns":"ui.menu"}
+{"en":"Wasted & Busted","id":"u.menu.wasted_busted_8c9ba1","ns":"ui.menu"}
+{"en":"WATERCRAFT","id":"u.menu.watercraft_32678a","ns":"ui.menu"}
+{"en":"WEAPON","id":"u.menu.weapon_ae75b2","ns":"ui.menu"}
+{"en":"WEAPON PREVIEW","id":"u.menu.weapon_preview_982a1e","ns":"ui.menu"}
+{"en":"Weapon Stats","id":"u.menu.weapon_stats_7eb7fb","ns":"ui.menu"}
+{"en":"Weapon Sway","id":"u.menu.weapon_sway_e17c6f","ns":"ui.menu"}
+{"en":"WEIGHT","id":"u.menu.weight_754bc0","ns":"ui.menu"}
+{"en":"WELL RESTED","id":"u.menu.well_rested_539a89","ns":"ui.menu"}
+{"en":"WELLBEING","id":"u.menu.wellbeing_652d91","ns":"ui.menu"}
+{"en":"Wellbeing","id":"u.menu.wellbeing_d5b74f","ns":"ui.menu"}
+{"en":"WORKING TOGETHER","id":"u.menu.working_together_c4272c","ns":"ui.menu"}
+{"en":"YAW LEFT","id":"u.menu.yaw_left_547b53","ns":"ui.menu"}
+{"en":"YAW RIGHT","id":"u.menu.yaw_right_adeb0e","ns":"ui.menu"}
+{"en":"ZOOM SCOPE IN","id":"u.menu.zoom_scope_in_9de2c2","ns":"ui.menu"}
+{"en":"ZOOM SCOPE OUT","id":"u.menu.zoom_scope_out_ce88cf","ns":"ui.menu"}
+{"en":"ZOOM / THROW PATH","id":"u.menu.zoom_throw_path_5c1dd2","ns":"ui.menu"}

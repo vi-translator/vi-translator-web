@@ -1,0 +1,114 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.tab_names.jason_lucia",
+      "text": "JASON & LUCIA",
+      "to": "str:u.tabs.jason_lucia_ad0e76"
+    },
+    {
+      "id": "u.tables.tab_names.map",
+      "text": "MAP",
+      "to": "str:u.tabs.map_4cf644"
+    },
+    {
+      "id": "u.tables.tab_names.brief",
+      "text": "BRIEF",
+      "to": "str:u.tabs.brief_b1762f"
+    },
+    {
+      "id": "u.tables.tab_names.progress",
+      "text": "PROGRESS",
+      "to": "str:u.tabs.progress_e0d0ad"
+    },
+    {
+      "id": "u.tables.tab_names.basics",
+      "text": "BASICS",
+      "to": "str:u.tabs.basics_ee756b"
+    },
+    {
+      "id": "u.tables.tab_names.inventory",
+      "text": "INVENTORY",
+      "to": "str:u.tabs.inventory_44e764"
+    },
+    {
+      "id": "u.tables.tab_names.vehicles",
+      "text": "VEHICLES",
+      "to": "str:u.tabs.vehicles_b85bda"
+    },
+    {
+      "id": "u.tables.tab_names.wanted_heat",
+      "text": "WANTED & HEAT",
+      "to": "str:u.tabs.wanted_heat_0d993d"
+    },
+    {
+      "id": "u.tables.tab_names.combat_movement",
+      "text": "COMBAT & MOVEMENT",
+      "to": "str:u.tabs.combat_movement_64c0b8"
+    },
+    {
+      "id": "u.tables.tab_names.money",
+      "text": "MONEY",
+      "to": "str:u.tabs.money_ed2fd4"
+    },
+    {
+      "id": "u.tables.tab_names.exploration",
+      "text": "EXPLORATION",
+      "to": "str:u.tabs.exploration_215499"
+    },
+    {
+      "id": "u.tables.tab_names.control_scheme",
+      "text": "CONTROL SCHEME",
+      "to": "str:u.tabs.control_scheme_3befdb"
+    },
+    {
+      "id": "u.tables.tab_names.controller",
+      "text": "CONTROLLER",
+      "to": "str:u.tabs.controller_b0eea8"
+    },
+    {
+      "id": "u.tables.tab_names.gameplay",
+      "text": "GAMEPLAY",
+      "to": "str:u.tabs.gameplay_0b04d9"
+    },
+    {
+      "id": "u.tables.tab_names.display",
+      "text": "DISPLAY",
+      "to": "str:u.tabs.display_27cd42"
+    },
+    {
+      "id": "u.tables.tab_names.ui",
+      "text": "UI",
+      "to": "str:u.tabs.ui_7c3269"
+    },
+    {
+      "id": "u.tables.tab_names.camera",
+      "text": "CAMERA",
+      "to": "str:u.tabs.camera_582ff0"
+    },
+    {
+      "id": "u.tables.tab_names.audio",
+      "text": "AUDIO",
+      "to": "str:u.tabs.audio_859e89"
+    },
+    {
+      "id": "u.tables.tab_names.account",
+      "to": "str:u.tabs.account_2d75b7"
+    },
+    {
+      "id": "u.tables.tab_names.general",
+      "text": "GENERAL",
+      "to": "str:u.tabs.general_b15f58"
+    },
+    {
+      "id": "u.tables.tab_names.jason",
+      "text": "JASON",
+      "to": "str:u.tabs.jason_786d90"
+    },
+    {
+      "id": "u.tables.tab_names.lucia",
+      "text": "LUCIA",
+      "to": "str:u.tabs.lucia_eec61f"
+    }
+  ],
+  "type": "lex"
+}

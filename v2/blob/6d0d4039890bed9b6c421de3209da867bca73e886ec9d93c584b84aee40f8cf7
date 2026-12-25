@@ -1,0 +1,35 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.home_items.map",
+      "kind": "r1",
+      "text": "Map"
+    },
+    {
+      "id": "u.tables.home_items.game",
+      "kind": "r1",
+      "text": "Game"
+    },
+    {
+      "id": "u.tables.home_items.store",
+      "kind": "r1",
+      "text": "Store"
+    },
+    {
+      "id": "u.tables.home_items.help",
+      "kind": "r1",
+      "text": "Help"
+    },
+    {
+      "id": "u.tables.home_items.photo_studio",
+      "kind": "r1",
+      "text": "Photo Studio"
+    },
+    {
+      "id": "u.tables.home_items.settings",
+      "kind": "r1",
+      "text": "Settings"
+    }
+  ],
+  "type": "sequence"
+}

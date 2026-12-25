@@ -1,0 +1,84 @@
+{
+  "areas": [
+    {
+      "background": "none",
+      "centered_only": true,
+      "font_family": "Noto Sans Arabic Medium",
+      "font_scale": 1.04,
+      "fx": {
+        "ride": true,
+        "stack_up": true
+      },
+      "h": 0.118,
+      "id": "subtitles",
+      "name": "Subtitles",
+      "out_h": 0.2,
+      "out_y": 0.585,
+      "placement": "custom",
+      "reader": {
+        "params": "pkg:instances.json#/subtitles",
+        "recipe": "recipe:core.recipes/subtitle_stack@1"
+      },
+      "style": "gta6_bordered",
+      "text_pos": "bottom-center",
+      "w": 0.8,
+      "x": 0.1,
+      "y": 0.8
+    },
+    {
+      "background": "game",
+      "box_anchor": [
+        0.016667,
+        0.266667,
+        0.232
+      ],
+      "font_family": "Tajawal",
+      "font_scale": 1.16,
+      "h": 0.3,
+      "id": "help",
+      "name": "Help box",
+      "needs_box": true,
+      "placement": "under_text",
+      "reader": {
+        "params": "pkg:instances.json#/help",
+        "recipe": "recipe:core.recipes/help_panel@1"
+      },
+      "style": "gta6_text",
+      "switch": "help",
+      "text_pos": "top-left",
+      "unlisted": true,
+      "w": 0.3,
+      "x": 0.01,
+      "y": 0.18
+    },
+    {
+      "background": "none",
+      "centered_only": true,
+      "filters": [
+        "drop_frame_letters"
+      ],
+      "font_family": "Tajawal",
+      "font_scale": 0.92,
+      "fx": {
+        "accent": "highlight",
+        "reviewed_only": true,
+        "ride": true
+      },
+      "h": 0.06,
+      "id": "instructions",
+      "name": "Instructions (bottom)",
+      "out_h": 0.05,
+      "out_y": 0.765,
+      "placement": "custom",
+      "reader": {
+        "params": "pkg:instances.json#/instructions",
+        "recipe": "recipe:core.recipes/area_text@1"
+      },
+      "style": "instructions_style",
+      "switch": "instructions",
+      "w": 0.6,
+      "x": 0.2,
+      "y": 0.935
+    }
+  ]
+}

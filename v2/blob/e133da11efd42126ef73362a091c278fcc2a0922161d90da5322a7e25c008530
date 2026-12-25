@@ -1,0 +1,194 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.button_names.back",
+      "text": "BACK",
+      "to": "str:u.buttons.back_639807"
+    },
+    {
+      "id": "u.tables.button_names.exit",
+      "text": "EXIT",
+      "to": "str:u.buttons.exit_3a0931"
+    },
+    {
+      "id": "u.tables.button_names.select",
+      "text": "SELECT",
+      "to": "str:u.buttons.select_6e4261"
+    },
+    {
+      "id": "u.tables.button_names.scroll",
+      "text": "SCROLL",
+      "to": "str:u.buttons.scroll_8fdbad"
+    },
+    {
+      "id": "u.tables.button_names.photo_studio",
+      "text": "PHOTO STUDIO",
+      "to": "str:u.buttons.photo_studio_0dc3a3"
+    },
+    {
+      "id": "u.tables.button_names.restore_all",
+      "text": "RESTORE ALL",
+      "to": "str:u.buttons.restore_all_9c2bf5"
+    },
+    {
+      "id": "u.tables.button_names.restore_default",
+      "text": "RESTORE DEFAULT",
+      "to": "str:u.buttons.restore_default_64cc74"
+    },
+    {
+      "id": "u.tables.button_names.pause_preview",
+      "text": "PAUSE PREVIEW",
+      "to": "str:u.buttons.pause_preview_fe04ec"
+    },
+    {
+      "id": "u.tables.button_names.recenter",
+      "text": "RECENTER",
+      "to": "str:u.buttons.recenter_85a728"
+    },
+    {
+      "id": "u.tables.button_names.2d_view",
+      "text": "2D VIEW",
+      "to": "str:u.buttons.2d_view_71ddae"
+    },
+    {
+      "id": "u.tables.button_names.3d_view",
+      "text": "3D VIEW",
+      "to": "str:u.buttons.3d_view_1db6a6"
+    },
+    {
+      "id": "u.tables.button_names.add_marker",
+      "text": "ADD MARKER",
+      "to": "str:u.buttons.add_marker_5bf723"
+    },
+    {
+      "id": "u.tables.button_names.remove_marker",
+      "text": "REMOVE MARKER",
+      "to": "str:u.buttons.remove_marker_823bac"
+    },
+    {
+      "id": "u.tables.button_names.set_destination",
+      "text": "SET DESTINATION",
+      "to": "str:u.buttons.set_destination_42fa9a"
+    },
+    {
+      "id": "u.tables.button_names.close_menu",
+      "text": "CLOSE MENU",
+      "to": "str:u.buttons.close_menu_5372a9"
+    },
+    {
+      "id": "u.tables.button_names.legend",
+      "text": "LEGEND",
+      "to": "str:u.buttons.legend_3d8403"
+    },
+    {
+      "id": "u.tables.button_names.yes",
+      "text": "YES",
+      "to": "str:u.buttons.yes_f91711"
+    },
+    {
+      "id": "u.tables.button_names.no",
+      "text": "NO",
+      "to": "str:u.buttons.no_23794d"
+    },
+    {
+      "id": "u.tables.button_names.load",
+      "text": "LOAD",
+      "to": "str:u.buttons.load_d43868"
+    },
+    {
+      "id": "u.tables.button_names.delete",
+      "text": "DELETE",
+      "to": "str:u.buttons.delete_65daeb"
+    },
+    {
+      "id": "u.tables.button_names.save",
+      "text": "SAVE",
+      "to": "str:u.buttons.save_c210bf"
+    },
+    {
+      "id": "u.tables.button_names.overwrite",
+      "text": "OVERWRITE",
+      "to": "str:u.buttons.overwrite_3426c0"
+    },
+    {
+      "id": "u.tables.button_names.send",
+      "text": "SEND"
+    },
+    {
+      "id": "u.tables.button_names.options",
+      "text": "OPTIONS"
+    },
+    {
+      "id": "u.tables.button_names.view_comments",
+      "text": "VIEW COMMENTS"
+    },
+    {
+      "id": "u.tables.button_names.view_video",
+      "text": "VIEW VIDEO"
+    },
+    {
+      "id": "u.tables.button_names.tab",
+      "text": "TAB"
+    },
+    {
+      "id": "u.tables.button_names.zoom",
+      "text": "ZOOM"
+    },
+    {
+      "id": "u.tables.button_names.move",
+      "text": "MOVE",
+      "to": "str:u.buttons.move_fa865b"
+    },
+    {
+      "id": "u.tables.button_names.angle",
+      "text": "ANGLE"
+    },
+    {
+      "id": "u.tables.button_names.hide_ui",
+      "text": "HIDE UI"
+    },
+    {
+      "id": "u.tables.button_names.show_ui",
+      "text": "SHOW UI"
+    },
+    {
+      "id": "u.tables.button_names.reset_camera",
+      "text": "RESET CAMERA"
+    },
+    {
+      "id": "u.tables.button_names.save_photo",
+      "text": "SAVE PHOTO"
+    },
+    {
+      "id": "u.tables.button_names.take_ammo_pack",
+      "text": "TAKE AMMO PACK",
+      "to": "str:u.buttons.take_ammo_pack_ce8f13"
+    },
+    {
+      "id": "u.tables.button_names.take_explosives_pack",
+      "text": "TAKE EXPLOSIVES PACK",
+      "to": "str:u.buttons.take_explosives_pack_d2f905"
+    },
+    {
+      "id": "u.tables.button_names.wear_style",
+      "text": "WEAR STYLE",
+      "to": "str:u.buttons.wear_style_5bd556"
+    },
+    {
+      "id": "u.tables.button_names.take_off",
+      "text": "TAKE OFF",
+      "to": "str:u.buttons.take_off_462123"
+    },
+    {
+      "id": "u.tables.button_names.put_on",
+      "text": "PUT ON",
+      "to": "str:u.buttons.put_on_e1eca4"
+    },
+    {
+      "id": "u.tables.button_names.use",
+      "text": "USE",
+      "to": "str:u.buttons.use_b3c2ed"
+    }
+  ],
+  "type": "lex"
+}

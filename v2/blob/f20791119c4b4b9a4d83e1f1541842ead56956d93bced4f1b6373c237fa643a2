@@ -1,0 +1,2837 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.speakers.abe",
+      "text": "Abe"
+    },
+    {
+      "id": "u.tables.speakers.abel",
+      "text": "Abel"
+    },
+    {
+      "id": "u.tables.speakers.accomplice",
+      "text": "Accomplice"
+    },
+    {
+      "id": "u.tables.speakers.actor",
+      "text": "Actor"
+    },
+    {
+      "id": "u.tables.speakers.addict",
+      "text": "Addict"
+    },
+    {
+      "id": "u.tables.speakers.admin",
+      "text": "Admin"
+    },
+    {
+      "id": "u.tables.speakers.aggressor",
+      "text": "Aggressor"
+    },
+    {
+      "id": "u.tables.speakers.alan",
+      "text": "Alan"
+    },
+    {
+      "id": "u.tables.speakers.ali",
+      "text": "Ali"
+    },
+    {
+      "id": "u.tables.speakers.all",
+      "text": "All"
+    },
+    {
+      "id": "u.tables.speakers.alvan",
+      "text": "Alvan"
+    },
+    {
+      "id": "u.tables.speakers.andre_ye",
+      "text": "Andre Ye"
+    },
+    {
+      "id": "u.tables.speakers.andrea",
+      "text": "Andrea"
+    },
+    {
+      "id": "u.tables.speakers.andreina",
+      "text": "Andreina"
+    },
+    {
+      "id": "u.tables.speakers.andrew",
+      "text": "Andrew"
+    },
+    {
+      "id": "u.tables.speakers.andr_s",
+      "text": "Andrés"
+    },
+    {
+      "id": "u.tables.speakers.andy",
+      "text": "Andy"
+    },
+    {
+      "id": "u.tables.speakers.annabelle",
+      "text": "Annabelle"
+    },
+    {
+      "id": "u.tables.speakers.announcer",
+      "text": "Announcer"
+    },
+    {
+      "id": "u.tables.speakers.arlo",
+      "text": "Arlo"
+    },
+    {
+      "id": "u.tables.speakers.arnold",
+      "text": "Arnold"
+    },
+    {
+      "id": "u.tables.speakers.assistant",
+      "text": "Assistant"
+    },
+    {
+      "id": "u.tables.speakers.associate_production_coo",
+      "text": "Associate Production Coordinator"
+    },
+    {
+      "id": "u.tables.speakers.atreus",
+      "text": "Atreus"
+    },
+    {
+      "id": "u.tables.speakers.attacker",
+      "text": "Attacker"
+    },
+    {
+      "id": "u.tables.speakers.attendant",
+      "text": "Attendant"
+    },
+    {
+      "id": "u.tables.speakers.atv_rider",
+      "text": "ATV Rider"
+    },
+    {
+      "id": "u.tables.speakers.audience",
+      "text": "Audience"
+    },
+    {
+      "id": "u.tables.speakers.authenticator",
+      "text": "Authenticator"
+    },
+    {
+      "id": "u.tables.speakers.automated_voice",
+      "text": "Automated Voice"
+    },
+    {
+      "id": "u.tables.speakers.aviator",
+      "text": "Aviator"
+    },
+    {
+      "id": "u.tables.speakers.bachelorette",
+      "text": "Bachelorette"
+    },
+    {
+      "id": "u.tables.speakers.bae_luxe",
+      "text": "Bae-Luxe"
+    },
+    {
+      "id": "u.tables.speakers.bagman",
+      "text": "Bagman"
+    },
+    {
+      "id": "u.tables.speakers.bailey",
+      "text": "Bailey"
+    },
+    {
+      "id": "u.tables.speakers.bank_manager",
+      "text": "Bank Manager"
+    },
+    {
+      "id": "u.tables.speakers.bank_teller",
+      "text": "Bank Teller"
+    },
+    {
+      "id": "u.tables.speakers.barry",
+      "text": "Barry"
+    },
+    {
+      "id": "u.tables.speakers.bartender",
+      "text": "Bartender"
+    },
+    {
+      "id": "u.tables.speakers.bassist",
+      "text": "Bassist"
+    },
+    {
+      "id": "u.tables.speakers.beach_goer",
+      "text": "Beach Goer"
+    },
+    {
+      "id": "u.tables.speakers.beachgoer",
+      "text": "Beachgoer"
+    },
+    {
+      "id": "u.tables.speakers.beau",
+      "text": "Beau"
+    },
+    {
+      "id": "u.tables.speakers.beau_carson",
+      "text": "Beau Carson"
+    },
+    {
+      "id": "u.tables.speakers.beefslap",
+      "text": "Beefslap"
+    },
+    {
+      "id": "u.tables.speakers.beelzebub",
+      "text": "Beelzebub"
+    },
+    {
+      "id": "u.tables.speakers.beggar",
+      "text": "Beggar"
+    },
+    {
+      "id": "u.tables.speakers.benicio",
+      "text": "Benicio"
+    },
+    {
+      "id": "u.tables.speakers.bert",
+      "text": "Bert"
+    },
+    {
+      "id": "u.tables.speakers.bianca_celestino",
+      "text": "Bianca Celestino"
+    },
+    {
+      "id": "u.tables.speakers.big_mike",
+      "text": "Big Mike"
+    },
+    {
+      "id": "u.tables.speakers.biker",
+      "text": "Biker"
+    },
+    {
+      "id": "u.tables.speakers.billionaire",
+      "text": "Billionaire"
+    },
+    {
+      "id": "u.tables.speakers.billy",
+      "text": "Billy"
+    },
+    {
+      "id": "u.tables.speakers.bird",
+      "text": "Bird"
+    },
+    {
+      "id": "u.tables.speakers.blair",
+      "text": "Blair"
+    },
+    {
+      "id": "u.tables.speakers.bledar",
+      "text": "Bledar"
+    },
+    {
+      "id": "u.tables.speakers.boat_owner",
+      "text": "Boat Owner"
+    },
+    {
+      "id": "u.tables.speakers.boater",
+      "text": "Boater"
+    },
+    {
+      "id": "u.tables.speakers.bob",
+      "text": "Bob"
+    },
+    {
+      "id": "u.tables.speakers.bodega_the_dj",
+      "text": "Bodega the DJ"
+    },
+    {
+      "id": "u.tables.speakers.bodybuilder",
+      "text": "Bodybuilder"
+    },
+    {
+      "id": "u.tables.speakers.bones",
+      "text": "Bones"
+    },
+    {
+      "id": "u.tables.speakers.boobie",
+      "text": "Boobie"
+    },
+    {
+      "id": "u.tables.speakers.book_club_member",
+      "text": "Book Club Member"
+    },
+    {
+      "id": "u.tables.speakers.booker",
+      "text": "Booker"
+    },
+    {
+      "id": "u.tables.speakers.boss",
+      "text": "Boss"
+    },
+    {
+      "id": "u.tables.speakers.bouncer",
+      "text": "Bouncer"
+    },
+    {
+      "id": "u.tables.speakers.boyfriend",
+      "text": "Boyfriend"
+    },
+    {
+      "id": "u.tables.speakers.brad",
+      "text": "Brad"
+    },
+    {
+      "id": "u.tables.speakers.brainwashing_voice",
+      "text": "Brainwashing Voice"
+    },
+    {
+      "id": "u.tables.speakers.bret",
+      "text": "Bret"
+    },
+    {
+      "id": "u.tables.speakers.bret_vogel",
+      "text": "Bret Vogel"
+    },
+    {
+      "id": "u.tables.speakers.brian",
+      "text": "Brian"
+    },
+    {
+      "id": "u.tables.speakers.briana",
+      "text": "Briana"
+    },
+    {
+      "id": "u.tables.speakers.bride",
+      "text": "Bride"
+    },
+    {
+      "id": "u.tables.speakers.brien",
+      "text": "Brien"
+    },
+    {
+      "id": "u.tables.speakers.brittney",
+      "text": "Brittney"
+    },
+    {
+      "id": "u.tables.speakers.buck_wilder",
+      "text": "Buck Wilder"
+    },
+    {
+      "id": "u.tables.speakers.bud",
+      "text": "Bud"
+    },
+    {
+      "id": "u.tables.speakers.bunjee_jumper",
+      "text": "Bunjee Jumper"
+    },
+    {
+      "id": "u.tables.speakers.burim",
+      "text": "Burim"
+    },
+    {
+      "id": "u.tables.speakers.businessman",
+      "text": "Businessman"
+    },
+    {
+      "id": "u.tables.speakers.buyer",
+      "text": "Buyer"
+    },
+    {
+      "id": "u.tables.speakers.bystander",
+      "text": "Bystander"
+    },
+    {
+      "id": "u.tables.speakers.caden",
+      "text": "Caden"
+    },
+    {
+      "id": "u.tables.speakers.caden_o",
+      "text": "Caden O"
+    },
+    {
+      "id": "u.tables.speakers.cai",
+      "text": "Cai"
+    },
+    {
+      "id": "u.tables.speakers.cal",
+      "text": "Cal"
+    },
+    {
+      "id": "u.tables.speakers.caleb",
+      "text": "Caleb"
+    },
+    {
+      "id": "u.tables.speakers.caller",
+      "text": "Caller"
+    },
+    {
+      "id": "u.tables.speakers.camera_operator",
+      "text": "Camera Operator"
+    },
+    {
+      "id": "u.tables.speakers.cameraman",
+      "text": "Cameraman"
+    },
+    {
+      "id": "u.tables.speakers.cameron",
+      "text": "Cameron"
+    },
+    {
+      "id": "u.tables.speakers.camila",
+      "text": "Camila"
+    },
+    {
+      "id": "u.tables.speakers.car_squatter",
+      "text": "Car Squatter"
+    },
+    {
+      "id": "u.tables.speakers.car_surfer",
+      "text": "Car Surfer"
+    },
+    {
+      "id": "u.tables.speakers.cartel_captain",
+      "text": "Cartel Captain"
+    },
+    {
+      "id": "u.tables.speakers.cartel_member",
+      "text": "Cartel Member"
+    },
+    {
+      "id": "u.tables.speakers.cartel_security",
+      "text": "Cartel Security"
+    },
+    {
+      "id": "u.tables.speakers.carter",
+      "text": "Carter"
+    },
+    {
+      "id": "u.tables.speakers.cash_city",
+      "text": "Cash City"
+    },
+    {
+      "id": "u.tables.speakers.cash_city_member",
+      "text": "Cash City Member"
+    },
+    {
+      "id": "u.tables.speakers.cassie",
+      "text": "Cassie"
+    },
+    {
+      "id": "u.tables.speakers.castro",
+      "text": "Castro"
+    },
+    {
+      "id": "u.tables.speakers.cat",
+      "text": "Cat"
+    },
+    {
+      "id": "u.tables.speakers.cecilia",
+      "text": "Cecilia"
+    },
+    {
+      "id": "u.tables.speakers.celebrity",
+      "text": "Celebrity"
+    },
+    {
+      "id": "u.tables.speakers.celine",
+      "text": "Celine"
+    },
+    {
+      "id": "u.tables.speakers.cellmate",
+      "text": "Cellmate"
+    },
+    {
+      "id": "u.tables.speakers.cerise",
+      "text": "Cerise"
+    },
+    {
+      "id": "u.tables.speakers.charles",
+      "text": "Charles"
+    },
+    {
+      "id": "u.tables.speakers.chase",
+      "text": "Chase"
+    },
+    {
+      "id": "u.tables.speakers.chef",
+      "text": "Chef"
+    },
+    {
+      "id": "u.tables.speakers.chester",
+      "text": "Chester"
+    },
+    {
+      "id": "u.tables.speakers.chester_fuller",
+      "text": "Chester Fuller"
+    },
+    {
+      "id": "u.tables.speakers.chimp",
+      "text": "Chimp"
+    },
+    {
+      "id": "u.tables.speakers.chronos",
+      "text": "Chronos"
+    },
+    {
+      "id": "u.tables.speakers.chuck",
+      "text": "Chuck"
+    },
+    {
+      "id": "u.tables.speakers.cisco",
+      "text": "Cisco"
+    },
+    {
+      "id": "u.tables.speakers.civilian",
+      "text": "Civilian"
+    },
+    {
+      "id": "u.tables.speakers.cleaner",
+      "text": "Cleaner"
+    },
+    {
+      "id": "u.tables.speakers.clerk",
+      "text": "Clerk"
+    },
+    {
+      "id": "u.tables.speakers.client",
+      "text": "Client"
+    },
+    {
+      "id": "u.tables.speakers.client_s_associate",
+      "text": "Client's Associate"
+    },
+    {
+      "id": "u.tables.speakers.clint",
+      "text": "Clint"
+    },
+    {
+      "id": "u.tables.speakers.clubber",
+      "text": "Clubber"
+    },
+    {
+      "id": "u.tables.speakers.co_wilson",
+      "text": "CO Wilson"
+    },
+    {
+      "id": "u.tables.speakers.coast_guard",
+      "text": "Coast Guard"
+    },
+    {
+      "id": "u.tables.speakers.coastguard",
+      "text": "Coastguard"
+    },
+    {
+      "id": "u.tables.speakers.colby",
+      "text": "Colby"
+    },
+    {
+      "id": "u.tables.speakers.collie",
+      "text": "Collie"
+    },
+    {
+      "id": "u.tables.speakers.commentary",
+      "text": "Commentary"
+    },
+    {
+      "id": "u.tables.speakers.como",
+      "text": "Como"
+    },
+    {
+      "id": "u.tables.speakers.companion",
+      "text": "Companion"
+    },
+    {
+      "id": "u.tables.speakers.computer",
+      "text": "Computer"
+    },
+    {
+      "id": "u.tables.speakers.construction_worker",
+      "text": "Construction Worker"
+    },
+    {
+      "id": "u.tables.speakers.consultant",
+      "text": "Consultant"
+    },
+    {
+      "id": "u.tables.speakers.cook",
+      "text": "Cook"
+    },
+    {
+      "id": "u.tables.speakers.cop",
+      "text": "Cop"
+    },
+    {
+      "id": "u.tables.speakers.cops",
+      "text": "Cops"
+    },
+    {
+      "id": "u.tables.speakers.crazed_man",
+      "text": "Crazed Man"
+    },
+    {
+      "id": "u.tables.speakers.crazed_woman",
+      "text": "Crazed Woman"
+    },
+    {
+      "id": "u.tables.speakers.creeps",
+      "text": "Creeps"
+    },
+    {
+      "id": "u.tables.speakers.criminal",
+      "text": "Criminal"
+    },
+    {
+      "id": "u.tables.speakers.crowd",
+      "text": "Crowd"
+    },
+    {
+      "id": "u.tables.speakers.crowd_member",
+      "text": "Crowd Member"
+    },
+    {
+      "id": "u.tables.speakers.cullen",
+      "text": "Cullen"
+    },
+    {
+      "id": "u.tables.speakers.customer",
+      "text": "Customer"
+    },
+    {
+      "id": "u.tables.speakers.cyclist",
+      "text": "Cyclist"
+    },
+    {
+      "id": "u.tables.speakers.c_sar",
+      "text": "César"
+    },
+    {
+      "id": "u.tables.speakers.dairy_farmer",
+      "text": "Dairy Farmer"
+    },
+    {
+      "id": "u.tables.speakers.dancer",
+      "text": "Dancer"
+    },
+    {
+      "id": "u.tables.speakers.danny",
+      "text": "Danny"
+    },
+    {
+      "id": "u.tables.speakers.dante",
+      "text": "Dante"
+    },
+    {
+      "id": "u.tables.speakers.dardan",
+      "text": "Dardan"
+    },
+    {
+      "id": "u.tables.speakers.darianna",
+      "text": "Darianna"
+    },
+    {
+      "id": "u.tables.speakers.daughter",
+      "text": "Daughter"
+    },
+    {
+      "id": "u.tables.speakers.dave",
+      "text": "Dave"
+    },
+    {
+      "id": "u.tables.speakers.dealer",
+      "text": "Dealer"
+    },
+    {
+      "id": "u.tables.speakers.dealer_s_goon",
+      "text": "Dealer's Goon"
+    },
+    {
+      "id": "u.tables.speakers.demon",
+      "text": "Demon"
+    },
+    {
+      "id": "u.tables.speakers.deputy",
+      "text": "Deputy"
+    },
+    {
+      "id": "u.tables.speakers.detainee",
+      "text": "Detainee"
+    },
+    {
+      "id": "u.tables.speakers.devil_s_dozen_contact",
+      "text": "Devil's Dozen Contact"
+    },
+    {
+      "id": "u.tables.speakers.dice",
+      "text": "Dice"
+    },
+    {
+      "id": "u.tables.speakers.diego",
+      "text": "Diego"
+    },
+    {
+      "id": "u.tables.speakers.director",
+      "text": "Director"
+    },
+    {
+      "id": "u.tables.speakers.dirty_cop",
+      "text": "Dirty Cop"
+    },
+    {
+      "id": "u.tables.speakers.dispatch",
+      "text": "Dispatch"
+    },
+    {
+      "id": "u.tables.speakers.dispatcher",
+      "text": "Dispatcher"
+    },
+    {
+      "id": "u.tables.speakers.dj",
+      "text": "DJ"
+    },
+    {
+      "id": "u.tables.speakers.dj_clipse",
+      "text": "DJ Clipse"
+    },
+    {
+      "id": "u.tables.speakers.dj_pretzel",
+      "text": "DJ Pretzel"
+    },
+    {
+      "id": "u.tables.speakers.dobbs",
+      "text": "Dobbs"
+    },
+    {
+      "id": "u.tables.speakers.doctor",
+      "text": "Doctor"
+    },
+    {
+      "id": "u.tables.speakers.dodo",
+      "text": "Dodo"
+    },
+    {
+      "id": "u.tables.speakers.dodo_rising_dudes",
+      "text": "Dodo Rising Dudes"
+    },
+    {
+      "id": "u.tables.speakers.dog",
+      "text": "Dog"
+    },
+    {
+      "id": "u.tables.speakers.domestobot",
+      "text": "Domestobot"
+    },
+    {
+      "id": "u.tables.speakers.domingo",
+      "text": "Domingo"
+    },
+    {
+      "id": "u.tables.speakers.donatello",
+      "text": "Donatello"
+    },
+    {
+      "id": "u.tables.speakers.donnie",
+      "text": "Donnie"
+    },
+    {
+      "id": "u.tables.speakers.dook",
+      "text": "Dook"
+    },
+    {
+      "id": "u.tables.speakers.dook_s_guy",
+      "text": "Dook's Guy"
+    },
+    {
+      "id": "u.tables.speakers.doorman",
+      "text": "Doorman"
+    },
+    {
+      "id": "u.tables.speakers.dorean",
+      "text": "Dorean"
+    },
+    {
+      "id": "u.tables.speakers.doris",
+      "text": "Doris"
+    },
+    {
+      "id": "u.tables.speakers.doug",
+      "text": "Doug"
+    },
+    {
+      "id": "u.tables.speakers.drag_queen",
+      "text": "Drag Queen"
+    },
+    {
+      "id": "u.tables.speakers.dre_quan",
+      "text": "Dre'Quan"
+    },
+    {
+      "id": "u.tables.speakers.driver",
+      "text": "Driver"
+    },
+    {
+      "id": "u.tables.speakers.drivers",
+      "text": "Drivers"
+    },
+    {
+      "id": "u.tables.speakers.drummer",
+      "text": "Drummer"
+    },
+    {
+      "id": "u.tables.speakers.drunk",
+      "text": "Drunk"
+    },
+    {
+      "id": "u.tables.speakers.drunken_man",
+      "text": "Drunken Man"
+    },
+    {
+      "id": "u.tables.speakers.dunk",
+      "text": "Dunk"
+    },
+    {
+      "id": "u.tables.speakers.dwnply",
+      "text": "DWNPLY"
+    },
+    {
+      "id": "u.tables.speakers.ecologist",
+      "text": "Ecologist"
+    },
+    {
+      "id": "u.tables.speakers.eddie",
+      "text": "Eddie"
+    },
+    {
+      "id": "u.tables.speakers.ej",
+      "text": "EJ"
+    },
+    {
+      "id": "u.tables.speakers.elonzo",
+      "text": "Elonzo"
+    },
+    {
+      "id": "u.tables.speakers.emcee",
+      "text": "Emcee"
+    },
+    {
+      "id": "u.tables.speakers.emelda",
+      "text": "Emelda"
+    },
+    {
+      "id": "u.tables.speakers.emilio",
+      "text": "Emilio"
+    },
+    {
+      "id": "u.tables.speakers.employee",
+      "text": "Employee"
+    },
+    {
+      "id": "u.tables.speakers.enemy",
+      "text": "Enemy"
+    },
+    {
+      "id": "u.tables.speakers.enemy_leader",
+      "text": "Enemy Leader"
+    },
+    {
+      "id": "u.tables.speakers.enforcer",
+      "text": "Enforcer"
+    },
+    {
+      "id": "u.tables.speakers.enrique_romero",
+      "text": "Enrique Romero"
+    },
+    {
+      "id": "u.tables.speakers.entourage",
+      "text": "Entourage"
+    },
+    {
+      "id": "u.tables.speakers.erjon",
+      "text": "Erjon"
+    },
+    {
+      "id": "u.tables.speakers.ernesto",
+      "text": "Ernesto"
+    },
+    {
+      "id": "u.tables.speakers.estate_agent",
+      "text": "Estate Agent"
+    },
+    {
+      "id": "u.tables.speakers.eucia",
+      "text": "Eucia"
+    },
+    {
+      "id": "u.tables.speakers.evelyn",
+      "text": "Evelyn"
+    },
+    {
+      "id": "u.tables.speakers.everyone",
+      "text": "Everyone"
+    },
+    {
+      "id": "u.tables.speakers.fan",
+      "text": "Fan"
+    },
+    {
+      "id": "u.tables.speakers.fap_guerilla",
+      "text": "FAP Guerilla"
+    },
+    {
+      "id": "u.tables.speakers.farmer",
+      "text": "Farmer"
+    },
+    {
+      "id": "u.tables.speakers.felipe",
+      "text": "Felipe"
+    },
+    {
+      "id": "u.tables.speakers.felix",
+      "text": "Felix"
+    },
+    {
+      "id": "u.tables.speakers.fernando",
+      "text": "Fernando"
+    },
+    {
+      "id": "u.tables.speakers.fib_agent",
+      "text": "FIB Agent"
+    },
+    {
+      "id": "u.tables.speakers.filmer",
+      "text": "Filmer"
+    },
+    {
+      "id": "u.tables.speakers.final_chapter",
+      "text": "Final Chapter"
+    },
+    {
+      "id": "u.tables.speakers.final_chapter_leader",
+      "text": "Final Chapter Leader"
+    },
+    {
+      "id": "u.tables.speakers.final_chapter_member",
+      "text": "Final Chapter Member"
+    },
+    {
+      "id": "u.tables.speakers.firefighter",
+      "text": "Firefighter"
+    },
+    {
+      "id": "u.tables.speakers.fisherman",
+      "text": "Fisherman"
+    },
+    {
+      "id": "u.tables.speakers.fitzroy",
+      "text": "Fitzroy"
+    },
+    {
+      "id": "u.tables.speakers.florencio",
+      "text": "Florencio"
+    },
+    {
+      "id": "u.tables.speakers.floyd_martin",
+      "text": "Floyd Martin"
+    },
+    {
+      "id": "u.tables.speakers.francisco",
+      "text": "Francisco"
+    },
+    {
+      "id": "u.tables.speakers.frank",
+      "text": "Frank"
+    },
+    {
+      "id": "u.tables.speakers.frankie",
+      "text": "Frankie"
+    },
+    {
+      "id": "u.tables.speakers.fred",
+      "text": "Fred"
+    },
+    {
+      "id": "u.tables.speakers.freddie",
+      "text": "Freddie"
+    },
+    {
+      "id": "u.tables.speakers.friend",
+      "text": "Friend"
+    },
+    {
+      "id": "u.tables.speakers.gabriel",
+      "text": "Gabriel"
+    },
+    {
+      "id": "u.tables.speakers.gal",
+      "text": "Gal"
+    },
+    {
+      "id": "u.tables.speakers.galecki",
+      "text": "Galecki"
+    },
+    {
+      "id": "u.tables.speakers.gang_member",
+      "text": "Gang Member"
+    },
+    {
+      "id": "u.tables.speakers.gator",
+      "text": "Gator"
+    },
+    {
+      "id": "u.tables.speakers.gene",
+      "text": "Gene"
+    },
+    {
+      "id": "u.tables.speakers.ghost",
+      "text": "Ghost"
+    },
+    {
+      "id": "u.tables.speakers.gil",
+      "text": "Gil"
+    },
+    {
+      "id": "u.tables.speakers.giorgio",
+      "text": "Giorgio"
+    },
+    {
+      "id": "u.tables.speakers.girl",
+      "text": "Girl"
+    },
+    {
+      "id": "u.tables.speakers.girlfriend",
+      "text": "Girlfriend"
+    },
+    {
+      "id": "u.tables.speakers.grandchild",
+      "text": "Grandchild"
+    },
+    {
+      "id": "u.tables.speakers.ground_crew",
+      "text": "Ground Crew"
+    },
+    {
+      "id": "u.tables.speakers.grunt",
+      "text": "Grunt"
+    },
+    {
+      "id": "u.tables.speakers.guard",
+      "text": "Guard"
+    },
+    {
+      "id": "u.tables.speakers.guardia_brother",
+      "text": "Guardia Brother"
+    },
+    {
+      "id": "u.tables.speakers.guardia_brothers",
+      "text": "Guardia Brothers"
+    },
+    {
+      "id": "u.tables.speakers.guest",
+      "text": "Guest"
+    },
+    {
+      "id": "u.tables.speakers.guest_services",
+      "text": "Guest Services"
+    },
+    {
+      "id": "u.tables.speakers.gun_nut",
+      "text": "Gun Nut"
+    },
+    {
+      "id": "u.tables.speakers.gunman",
+      "text": "Gunman"
+    },
+    {
+      "id": "u.tables.speakers.gustavo",
+      "text": "Gustavo"
+    },
+    {
+      "id": "u.tables.speakers.guy",
+      "text": "Guy"
+    },
+    {
+      "id": "u.tables.speakers.gymgoer",
+      "text": "Gymgoer"
+    },
+    {
+      "id": "u.tables.speakers.hairdresser",
+      "text": "Hairdresser"
+    },
+    {
+      "id": "u.tables.speakers.halifax",
+      "text": "Halifax"
+    },
+    {
+      "id": "u.tables.speakers.hammer_lady",
+      "text": "Hammer Lady"
+    },
+    {
+      "id": "u.tables.speakers.handler",
+      "text": "Handler"
+    },
+    {
+      "id": "u.tables.speakers.hank",
+      "text": "Hank"
+    },
+    {
+      "id": "u.tables.speakers.harper",
+      "text": "Harper"
+    },
+    {
+      "id": "u.tables.speakers.harvey",
+      "text": "Harvey"
+    },
+    {
+      "id": "u.tables.speakers.hector",
+      "text": "Hector"
+    },
+    {
+      "id": "u.tables.speakers.heiress",
+      "text": "Heiress"
+    },
+    {
+      "id": "u.tables.speakers.heli_dispatch",
+      "text": "Heli Dispatch"
+    },
+    {
+      "id": "u.tables.speakers.helicopter_dispatch",
+      "text": "Helicopter Dispatch"
+    },
+    {
+      "id": "u.tables.speakers.hiker",
+      "text": "Hiker"
+    },
+    {
+      "id": "u.tables.speakers.hitman",
+      "text": "Hitman"
+    },
+    {
+      "id": "u.tables.speakers.hitman_herbert",
+      "text": "Hitman Herbert"
+    },
+    {
+      "id": "u.tables.speakers.hoa_rep",
+      "text": "HOA Rep"
+    },
+    {
+      "id": "u.tables.speakers.hollow_earther",
+      "text": "Hollow Earther"
+    },
+    {
+      "id": "u.tables.speakers.homeless_attorney",
+      "text": "Homeless Attorney"
+    },
+    {
+      "id": "u.tables.speakers.hoodlum",
+      "text": "Hoodlum"
+    },
+    {
+      "id": "u.tables.speakers.horatio",
+      "text": "Horatio"
+    },
+    {
+      "id": "u.tables.speakers.host",
+      "text": "Host"
+    },
+    {
+      "id": "u.tables.speakers.hostage",
+      "text": "Hostage"
+    },
+    {
+      "id": "u.tables.speakers.hostage_taker",
+      "text": "Hostage-taker"
+    },
+    {
+      "id": "u.tables.speakers.hostess",
+      "text": "Hostess"
+    },
+    {
+      "id": "u.tables.speakers.hotel_guest",
+      "text": "Hotel Guest"
+    },
+    {
+      "id": "u.tables.speakers.hugh",
+      "text": "Hugh"
+    },
+    {
+      "id": "u.tables.speakers.hunter",
+      "text": "Hunter"
+    },
+    {
+      "id": "u.tables.speakers.husband",
+      "text": "Husband"
+    },
+    {
+      "id": "u.tables.speakers.iaa",
+      "text": "IAA"
+    },
+    {
+      "id": "u.tables.speakers.ian",
+      "text": "Ian"
+    },
+    {
+      "id": "u.tables.speakers.igucia",
+      "text": "Igucia"
+    },
+    {
+      "id": "u.tables.speakers.influencer",
+      "text": "Influencer"
+    },
+    {
+      "id": "u.tables.speakers.inmate",
+      "text": "Inmate"
+    },
+    {
+      "id": "u.tables.speakers.instructor",
+      "text": "Instructor"
+    },
+    {
+      "id": "u.tables.speakers.intercom",
+      "text": "Intercom"
+    },
+    {
+      "id": "u.tables.speakers.interviewer",
+      "text": "Interviewer"
+    },
+    {
+      "id": "u.tables.speakers.intruder",
+      "text": "Intruder"
+    },
+    {
+      "id": "u.tables.speakers.investor",
+      "text": "Investor"
+    },
+    {
+      "id": "u.tables.speakers.italian",
+      "text": "Italian"
+    },
+    {
+      "id": "u.tables.speakers.j_wang",
+      "text": "J-Wang"
+    },
+    {
+      "id": "u.tables.speakers.jack_hoffman",
+      "text": "Jack Hoffman"
+    },
+    {
+      "id": "u.tables.speakers.jack_of_hearts",
+      "text": "Jack Of Hearts"
+    },
+    {
+      "id": "u.tables.speakers.jacki",
+      "text": "Jacki"
+    },
+    {
+      "id": "u.tables.speakers.jackie",
+      "text": "Jackie"
+    },
+    {
+      "id": "u.tables.speakers.jackson",
+      "text": "Jackson"
+    },
+    {
+      "id": "u.tables.speakers.jada_watts",
+      "text": "Jada Watts"
+    },
+    {
+      "id": "u.tables.speakers.janet",
+      "text": "Janet"
+    },
+    {
+      "id": "u.tables.speakers.jasen",
+      "text": "Jasen"
+    },
+    {
+      "id": "u.tables.speakers.jasir",
+      "text": "Jasir"
+    },
+    {
+      "id": "u.tables.speakers.jaso_n",
+      "text": "Jaso'n"
+    },
+    {
+      "id": "u.tables.speakers.jason",
+      "text": "Jason"
+    },
+    {
+      "id": "u.tables.speakers.jason_and_lucia",
+      "text": "Jason and Lucia"
+    },
+    {
+      "id": "u.tables.speakers.jasoo",
+      "text": "Jasoo"
+    },
+    {
+      "id": "u.tables.speakers.jaylah",
+      "text": "Jaylah"
+    },
+    {
+      "id": "u.tables.speakers.jeff",
+      "text": "Jeff"
+    },
+    {
+      "id": "u.tables.speakers.jenna",
+      "text": "Jenna"
+    },
+    {
+      "id": "u.tables.speakers.jenny",
+      "text": "Jenny"
+    },
+    {
+      "id": "u.tables.speakers.jeremy",
+      "text": "Jeremy"
+    },
+    {
+      "id": "u.tables.speakers.jerenny",
+      "text": "Jerenny"
+    },
+    {
+      "id": "u.tables.speakers.jescn",
+      "text": "Jescn"
+    },
+    {
+      "id": "u.tables.speakers.jeson",
+      "text": "Jeson"
+    },
+    {
+      "id": "u.tables.speakers.jess",
+      "text": "Jess"
+    },
+    {
+      "id": "u.tables.speakers.jimmy",
+      "text": "Jimmy"
+    },
+    {
+      "id": "u.tables.speakers.jimmy_s_friend",
+      "text": "Jimmy's Friend"
+    },
+    {
+      "id": "u.tables.speakers.jk",
+      "text": "JK"
+    },
+    {
+      "id": "u.tables.speakers.joey",
+      "text": "Joey"
+    },
+    {
+      "id": "u.tables.speakers.jordan",
+      "text": "Jordan"
+    },
+    {
+      "id": "u.tables.speakers.jordy",
+      "text": "Jordy"
+    },
+    {
+      "id": "u.tables.speakers.jos",
+      "text": "José"
+    },
+    {
+      "id": "u.tables.speakers.jpson",
+      "text": "Jpson"
+    },
+    {
+      "id": "u.tables.speakers.juan_carlos",
+      "text": "Juan Carlos"
+    },
+    {
+      "id": "u.tables.speakers.judd",
+      "text": "Judd"
+    },
+    {
+      "id": "u.tables.speakers.judge",
+      "text": "Judge"
+    },
+    {
+      "id": "u.tables.speakers.judge_screech",
+      "text": "Judge Screech"
+    },
+    {
+      "id": "u.tables.speakers.junkie",
+      "text": "Junkie"
+    },
+    {
+      "id": "u.tables.speakers.kai",
+      "text": "Kai"
+    },
+    {
+      "id": "u.tables.speakers.kala",
+      "text": "Kala"
+    },
+    {
+      "id": "u.tables.speakers.kamal",
+      "text": "Kamal"
+    },
+    {
+      "id": "u.tables.speakers.kandi",
+      "text": "Kandi"
+    },
+    {
+      "id": "u.tables.speakers.karim",
+      "text": "Karim"
+    },
+    {
+      "id": "u.tables.speakers.kat",
+      "text": "Kat"
+    },
+    {
+      "id": "u.tables.speakers.kd",
+      "text": "KD"
+    },
+    {
+      "id": "u.tables.speakers.kent",
+      "text": "Kent"
+    },
+    {
+      "id": "u.tables.speakers.kenton",
+      "text": "Kenton"
+    },
+    {
+      "id": "u.tables.speakers.kevin",
+      "text": "Kevin"
+    },
+    {
+      "id": "u.tables.speakers.kid",
+      "text": "Kid"
+    },
+    {
+      "id": "u.tables.speakers.kingfisher",
+      "text": "Kingfisher"
+    },
+    {
+      "id": "u.tables.speakers.kingfishers",
+      "text": "Kingfishers"
+    },
+    {
+      "id": "u.tables.speakers.kingpin",
+      "text": "Kingpin"
+    },
+    {
+      "id": "u.tables.speakers.kirk",
+      "text": "Kirk"
+    },
+    {
+      "id": "u.tables.speakers.kodak",
+      "text": "Kodak"
+    },
+    {
+      "id": "u.tables.speakers.kolt",
+      "text": "Kolt"
+    },
+    {
+      "id": "u.tables.speakers.kolt_leader",
+      "text": "Kolt Leader"
+    },
+    {
+      "id": "u.tables.speakers.kordell",
+      "text": "Kordell"
+    },
+    {
+      "id": "u.tables.speakers.kordell_s_wife",
+      "text": "Kordell's Wife"
+    },
+    {
+      "id": "u.tables.speakers.kyle",
+      "text": "Kyle"
+    },
+    {
+      "id": "u.tables.speakers.kylie",
+      "text": "Kylie"
+    },
+    {
+      "id": "u.tables.speakers.l_licia",
+      "text": "L Licia"
+    },
+    {
+      "id": "u.tables.speakers.lady",
+      "text": "Lady"
+    },
+    {
+      "id": "u.tables.speakers.landlord",
+      "text": "Landlord"
+    },
+    {
+      "id": "u.tables.speakers.lauren",
+      "text": "Lauren"
+    },
+    {
+      "id": "u.tables.speakers.lavaughn",
+      "text": "LaVaughn"
+    },
+    {
+      "id": "u.tables.speakers.leader",
+      "text": "Leader"
+    },
+    {
+      "id": "u.tables.speakers.leif_land",
+      "text": "Leif Åland"
+    },
+    {
+      "id": "u.tables.speakers.levi",
+      "text": "Levi"
+    },
+    {
+      "id": "u.tables.speakers.lexy_campbell",
+      "text": "Lexy Campbell"
+    },
+    {
+      "id": "u.tables.speakers.lieutenant",
+      "text": "Lieutenant"
+    },
+    {
+      "id": "u.tables.speakers.linda",
+      "text": "Linda"
+    },
+    {
+      "id": "u.tables.speakers.little_sam",
+      "text": "Little Sam"
+    },
+    {
+      "id": "u.tables.speakers.liz",
+      "text": "Liz"
+    },
+    {
+      "id": "u.tables.speakers.loader",
+      "text": "Loader"
+    },
+    {
+      "id": "u.tables.speakers.local",
+      "text": "Local"
+    },
+    {
+      "id": "u.tables.speakers.locals",
+      "text": "Locals"
+    },
+    {
+      "id": "u.tables.speakers.lookout",
+      "text": "Lookout"
+    },
+    {
+      "id": "u.tables.speakers.lorena",
+      "text": "Lorena"
+    },
+    {
+      "id": "u.tables.speakers.lori",
+      "text": "Lori"
+    },
+    {
+      "id": "u.tables.speakers.loti",
+      "text": "Loti"
+    },
+    {
+      "id": "u.tables.speakers.lucia",
+      "text": "Lucia"
+    },
+    {
+      "id": "u.tables.speakers.lucie",
+      "text": "Lucie"
+    },
+    {
+      "id": "u.tables.speakers.lucip",
+      "text": "Lucip"
+    },
+    {
+      "id": "u.tables.speakers.lucky",
+      "text": "Lucky"
+    },
+    {
+      "id": "u.tables.speakers.ludia",
+      "text": "Ludia"
+    },
+    {
+      "id": "u.tables.speakers.luis",
+      "text": "Luis"
+    },
+    {
+      "id": "u.tables.speakers.lupia",
+      "text": "Lupia"
+    },
+    {
+      "id": "u.tables.speakers.luqia",
+      "text": "Luqia"
+    },
+    {
+      "id": "u.tables.speakers.lycia",
+      "text": "Lycia"
+    },
+    {
+      "id": "u.tables.speakers.male_fan",
+      "text": "Male Fan"
+    },
+    {
+      "id": "u.tables.speakers.maleek",
+      "text": "Maleek"
+    },
+    {
+      "id": "u.tables.speakers.maleek_rivers",
+      "text": "Maleek Rivers"
+    },
+    {
+      "id": "u.tables.speakers.man",
+      "text": "Man"
+    },
+    {
+      "id": "u.tables.speakers.manager",
+      "text": "Manager"
+    },
+    {
+      "id": "u.tables.speakers.mandy",
+      "text": "Mandy"
+    },
+    {
+      "id": "u.tables.speakers.manny_muscles",
+      "text": "Manny Muscles"
+    },
+    {
+      "id": "u.tables.speakers.manuel",
+      "text": "Manuel"
+    },
+    {
+      "id": "u.tables.speakers.marcel",
+      "text": "Marcel"
+    },
+    {
+      "id": "u.tables.speakers.marco",
+      "text": "Marco"
+    },
+    {
+      "id": "u.tables.speakers.marine",
+      "text": "Marine"
+    },
+    {
+      "id": "u.tables.speakers.mario",
+      "text": "Mario"
+    },
+    {
+      "id": "u.tables.speakers.marlon",
+      "text": "Marlon"
+    },
+    {
+      "id": "u.tables.speakers.marshall",
+      "text": "Marshall"
+    },
+    {
+      "id": "u.tables.speakers.marta",
+      "text": "Marta"
+    },
+    {
+      "id": "u.tables.speakers.marti",
+      "text": "Marti"
+    },
+    {
+      "id": "u.tables.speakers.martin",
+      "text": "Martin"
+    },
+    {
+      "id": "u.tables.speakers.marv",
+      "text": "Marv"
+    },
+    {
+      "id": "u.tables.speakers.maryam",
+      "text": "Maryam"
+    },
+    {
+      "id": "u.tables.speakers.mascot",
+      "text": "Mascot"
+    },
+    {
+      "id": "u.tables.speakers.matthias",
+      "text": "Matthias"
+    },
+    {
+      "id": "u.tables.speakers.mattia",
+      "text": "Mattia"
+    },
+    {
+      "id": "u.tables.speakers.matty",
+      "text": "Matty"
+    },
+    {
+      "id": "u.tables.speakers.mechanic",
+      "text": "Mechanic"
+    },
+    {
+      "id": "u.tables.speakers.megan",
+      "text": "Megan"
+    },
+    {
+      "id": "u.tables.speakers.merc",
+      "text": "Merc"
+    },
+    {
+      "id": "u.tables.speakers.merman",
+      "text": "Merman"
+    },
+    {
+      "id": "u.tables.speakers.mia",
+      "text": "Mia"
+    },
+    {
+      "id": "u.tables.speakers.micky",
+      "text": "Micky"
+    },
+    {
+      "id": "u.tables.speakers.middleman",
+      "text": "Middleman"
+    },
+    {
+      "id": "u.tables.speakers.minimart_weirdo",
+      "text": "Minimart Weirdo"
+    },
+    {
+      "id": "u.tables.speakers.miss_mojo",
+      "text": "Miss Mojo"
+    },
+    {
+      "id": "u.tables.speakers.mister_mangrove",
+      "text": "Mister Mangrove"
+    },
+    {
+      "id": "u.tables.speakers.mitch",
+      "text": "Mitch"
+    },
+    {
+      "id": "u.tables.speakers.mobster",
+      "text": "Mobster"
+    },
+    {
+      "id": "u.tables.speakers.model",
+      "text": "Model"
+    },
+    {
+      "id": "u.tables.speakers.molly",
+      "text": "Molly"
+    },
+    {
+      "id": "u.tables.speakers.monterossa",
+      "text": "Monterossa"
+    },
+    {
+      "id": "u.tables.speakers.moses",
+      "text": "Moses"
+    },
+    {
+      "id": "u.tables.speakers.mother",
+      "text": "Mother"
+    },
+    {
+      "id": "u.tables.speakers.ms_sharleen",
+      "text": "Ms. Sharleen"
+    },
+    {
+      "id": "u.tables.speakers.mugger",
+      "text": "Mugger"
+    },
+    {
+      "id": "u.tables.speakers.mutandis_agent",
+      "text": "Mutandis Agent"
+    },
+    {
+      "id": "u.tables.speakers.m_ndez",
+      "text": "Méndez"
+    },
+    {
+      "id": "u.tables.speakers.narrator",
+      "text": "Narrator"
+    },
+    {
+      "id": "u.tables.speakers.nason",
+      "text": "Nason"
+    },
+    {
+      "id": "u.tables.speakers.natalie",
+      "text": "Natalie"
+    },
+    {
+      "id": "u.tables.speakers.nate",
+      "text": "Nate"
+    },
+    {
+      "id": "u.tables.speakers.nayib",
+      "text": "Nayib"
+    },
+    {
+      "id": "u.tables.speakers.neighbor",
+      "text": "Neighbor"
+    },
+    {
+      "id": "u.tables.speakers.nicole",
+      "text": "Nicole"
+    },
+    {
+      "id": "u.tables.speakers.noah",
+      "text": "Noah"
+    },
+    {
+      "id": "u.tables.speakers.noose",
+      "text": "NOOSE"
+    },
+    {
+      "id": "u.tables.speakers.nurse",
+      "text": "Nurse"
+    },
+    {
+      "id": "u.tables.speakers.o_brian",
+      "text": "O Brian"
+    },
+    {
+      "id": "u.tables.speakers.officer",
+      "text": "Officer"
+    },
+    {
+      "id": "u.tables.speakers.officer_gutierrez",
+      "text": "Officer Gutierrez"
+    },
+    {
+      "id": "u.tables.speakers.officer_jackson",
+      "text": "Officer Jackson"
+    },
+    {
+      "id": "u.tables.speakers.officers",
+      "text": "Officers"
+    },
+    {
+      "id": "u.tables.speakers.oil_baron",
+      "text": "Oil Baron"
+    },
+    {
+      "id": "u.tables.speakers.old_man",
+      "text": "Old Man"
+    },
+    {
+      "id": "u.tables.speakers.omar",
+      "text": "Omar"
+    },
+    {
+      "id": "u.tables.speakers.onlooker",
+      "text": "Onlooker"
+    },
+    {
+      "id": "u.tables.speakers.opponent",
+      "text": "Opponent"
+    },
+    {
+      "id": "u.tables.speakers.owner",
+      "text": "Owner"
+    },
+    {
+      "id": "u.tables.speakers.papa_audacity",
+      "text": "Papa Audacity"
+    },
+    {
+      "id": "u.tables.speakers.paramedic",
+      "text": "Paramedic"
+    },
+    {
+      "id": "u.tables.speakers.paramedics",
+      "text": "Paramedics"
+    },
+    {
+      "id": "u.tables.speakers.parole_officer",
+      "text": "Parole Officer"
+    },
+    {
+      "id": "u.tables.speakers.parrot",
+      "text": "Parrot"
+    },
+    {
+      "id": "u.tables.speakers.partygoer",
+      "text": "Partygoer"
+    },
+    {
+      "id": "u.tables.speakers.pason",
+      "text": "Pason"
+    },
+    {
+      "id": "u.tables.speakers.passenger",
+      "text": "Passenger"
+    },
+    {
+      "id": "u.tables.speakers.passerby",
+      "text": "Passerby"
+    },
+    {
+      "id": "u.tables.speakers.patient",
+      "text": "Patient"
+    },
+    {
+      "id": "u.tables.speakers.patron",
+      "text": "Patron"
+    },
+    {
+      "id": "u.tables.speakers.patty",
+      "text": "Patty"
+    },
+    {
+      "id": "u.tables.speakers.paul",
+      "text": "Paul"
+    },
+    {
+      "id": "u.tables.speakers.paulo",
+      "text": "Paulo"
+    },
+    {
+      "id": "u.tables.speakers.peck_peck",
+      "text": "Peck Peck"
+    },
+    {
+      "id": "u.tables.speakers.peewee_staff",
+      "text": "Peewee Staff"
+    },
+    {
+      "id": "u.tables.speakers.peggy",
+      "text": "Peggy"
+    },
+    {
+      "id": "u.tables.speakers.penelope",
+      "text": "Penelope"
+    },
+    {
+      "id": "u.tables.speakers.pepe",
+      "text": "Pepe"
+    },
+    {
+      "id": "u.tables.speakers.pete",
+      "text": "Pete"
+    },
+    {
+      "id": "u.tables.speakers.petra",
+      "text": "Petra"
+    },
+    {
+      "id": "u.tables.speakers.pharmacist",
+      "text": "Pharmacist"
+    },
+    {
+      "id": "u.tables.speakers.phonecall_recording",
+      "text": "Phonecall Recording"
+    },
+    {
+      "id": "u.tables.speakers.pianist",
+      "text": "Pianist"
+    },
+    {
+      "id": "u.tables.speakers.pilot",
+      "text": "Pilot"
+    },
+    {
+      "id": "u.tables.speakers.pilot_pete",
+      "text": "Pilot Pete"
+    },
+    {
+      "id": "u.tables.speakers.pimple",
+      "text": "Pimple"
+    },
+    {
+      "id": "u.tables.speakers.podcast_guru",
+      "text": "Podcast Guru"
+    },
+    {
+      "id": "u.tables.speakers.police",
+      "text": "Police"
+    },
+    {
+      "id": "u.tables.speakers.pooch",
+      "text": "Pooch"
+    },
+    {
+      "id": "u.tables.speakers.prankster",
+      "text": "Prankster"
+    },
+    {
+      "id": "u.tables.speakers.president_russo",
+      "text": "President Russo"
+    },
+    {
+      "id": "u.tables.speakers.pricilla",
+      "text": "Pricilla"
+    },
+    {
+      "id": "u.tables.speakers.prison_escapees",
+      "text": "Prison Escapees"
+    },
+    {
+      "id": "u.tables.speakers.prison_guard",
+      "text": "Prison Guard"
+    },
+    {
+      "id": "u.tables.speakers.prison_recording",
+      "text": "Prison Recording"
+    },
+    {
+      "id": "u.tables.speakers.prisoner",
+      "text": "Prisoner"
+    },
+    {
+      "id": "u.tables.speakers.producer",
+      "text": "Producer"
+    },
+    {
+      "id": "u.tables.speakers.prosecutor",
+      "text": "Prosecutor"
+    },
+    {
+      "id": "u.tables.speakers.protester",
+      "text": "Protester"
+    },
+    {
+      "id": "u.tables.speakers.racer",
+      "text": "Racer"
+    },
+    {
+      "id": "u.tables.speakers.radio",
+      "text": "Radio"
+    },
+    {
+      "id": "u.tables.speakers.rafa",
+      "text": "Rafa"
+    },
+    {
+      "id": "u.tables.speakers.raina",
+      "text": "Raina"
+    },
+    {
+      "id": "u.tables.speakers.randy",
+      "text": "Randy"
+    },
+    {
+      "id": "u.tables.speakers.ranger",
+      "text": "Ranger"
+    },
+    {
+      "id": "u.tables.speakers.raph",
+      "text": "Raph"
+    },
+    {
+      "id": "u.tables.speakers.raul",
+      "text": "Raul"
+    },
+    {
+      "id": "u.tables.speakers.raymond",
+      "text": "Raymond"
+    },
+    {
+      "id": "u.tables.speakers.real_estate_agent",
+      "text": "Real Estate Agent"
+    },
+    {
+      "id": "u.tables.speakers.receptionist",
+      "text": "Receptionist"
+    },
+    {
+      "id": "u.tables.speakers.recruit",
+      "text": "Recruit"
+    },
+    {
+      "id": "u.tables.speakers.reporter",
+      "text": "Reporter"
+    },
+    {
+      "id": "u.tables.speakers.reseller",
+      "text": "Reseller"
+    },
+    {
+      "id": "u.tables.speakers.resident",
+      "text": "Resident"
+    },
+    {
+      "id": "u.tables.speakers.rhonda",
+      "text": "Rhonda"
+    },
+    {
+      "id": "u.tables.speakers.ricardo",
+      "text": "Ricardo"
+    },
+    {
+      "id": "u.tables.speakers.ricky",
+      "text": "Ricky"
+    },
+    {
+      "id": "u.tables.speakers.rider",
+      "text": "Rider"
+    },
+    {
+      "id": "u.tables.speakers.rita",
+      "text": "Rita"
+    },
+    {
+      "id": "u.tables.speakers.rob",
+      "text": "Rob"
+    },
+    {
+      "id": "u.tables.speakers.robber",
+      "text": "Robber"
+    },
+    {
+      "id": "u.tables.speakers.robot",
+      "text": "Robot"
+    },
+    {
+      "id": "u.tables.speakers.robot_voice",
+      "text": "Robot Voice"
+    },
+    {
+      "id": "u.tables.speakers.rocco_s_handler",
+      "text": "Rocco's Handler"
+    },
+    {
+      "id": "u.tables.speakers.rochelle",
+      "text": "Rochelle"
+    },
+    {
+      "id": "u.tables.speakers.rocky",
+      "text": "Rocky"
+    },
+    {
+      "id": "u.tables.speakers.rodney",
+      "text": "Rodney"
+    },
+    {
+      "id": "u.tables.speakers.rolo",
+      "text": "Rolo"
+    },
+    {
+      "id": "u.tables.speakers.rondell",
+      "text": "Rondell"
+    },
+    {
+      "id": "u.tables.speakers.ronny",
+      "text": "Ronny"
+    },
+    {
+      "id": "u.tables.speakers.roscoe",
+      "text": "Roscoe"
+    },
+    {
+      "id": "u.tables.speakers.rosebud",
+      "text": "Rosebud"
+    },
+    {
+      "id": "u.tables.speakers.roxy",
+      "text": "Roxy"
+    },
+    {
+      "id": "u.tables.speakers.royce",
+      "text": "Royce"
+    },
+    {
+      "id": "u.tables.speakers.rude_fan",
+      "text": "Rude Fan"
+    },
+    {
+      "id": "u.tables.speakers.runner",
+      "text": "Runner"
+    },
+    {
+      "id": "u.tables.speakers.runthagauntlet",
+      "text": "RunThaGauntlet"
+    },
+    {
+      "id": "u.tables.speakers.rydeme",
+      "text": "RydeMe"
+    },
+    {
+      "id": "u.tables.speakers.ryleigh",
+      "text": "Ryleigh"
+    },
+    {
+      "id": "u.tables.speakers.sahara_ai",
+      "text": "Sahara AI"
+    },
+    {
+      "id": "u.tables.speakers.sal",
+      "text": "SAL"
+    },
+    {
+      "id": "u.tables.speakers.sal_59cc0f",
+      "text": "Sal"
+    },
+    {
+      "id": "u.tables.speakers.salesman",
+      "text": "Salesman"
+    },
+    {
+      "id": "u.tables.speakers.saleswoman",
+      "text": "Saleswoman"
+    },
+    {
+      "id": "u.tables.speakers.sam",
+      "text": "Sam"
+    },
+    {
+      "id": "u.tables.speakers.sam_b",
+      "text": "Sam B"
+    },
+    {
+      "id": "u.tables.speakers.sam_the_bookie",
+      "text": "Sam the Bookie"
+    },
+    {
+      "id": "u.tables.speakers.samantha",
+      "text": "Samantha"
+    },
+    {
+      "id": "u.tables.speakers.sandy",
+      "text": "Sandy"
+    },
+    {
+      "id": "u.tables.speakers.santiago",
+      "text": "Santiago"
+    },
+    {
+      "id": "u.tables.speakers.santino",
+      "text": "Santino"
+    },
+    {
+      "id": "u.tables.speakers.sasha",
+      "text": "Sasha"
+    },
+    {
+      "id": "u.tables.speakers.savon",
+      "text": "Savon"
+    },
+    {
+      "id": "u.tables.speakers.saxophonist",
+      "text": "Saxophonist"
+    },
+    {
+      "id": "u.tables.speakers.scarlet_sun",
+      "text": "Scarlet Sun"
+    },
+    {
+      "id": "u.tables.speakers.scarlett",
+      "text": "Scarlett"
+    },
+    {
+      "id": "u.tables.speakers.scav",
+      "text": "Scav"
+    },
+    {
+      "id": "u.tables.speakers.scientist",
+      "text": "Scientist"
+    },
+    {
+      "id": "u.tables.speakers.scumbag",
+      "text": "Scumbag"
+    },
+    {
+      "id": "u.tables.speakers.seashark_dog",
+      "text": "Seashark Dog"
+    },
+    {
+      "id": "u.tables.speakers.security",
+      "text": "Security"
+    },
+    {
+      "id": "u.tables.speakers.security_guard",
+      "text": "Security Guard"
+    },
+    {
+      "id": "u.tables.speakers.security_system",
+      "text": "Security System"
+    },
+    {
+      "id": "u.tables.speakers.self_driving_car",
+      "text": "Self Driving Car"
+    },
+    {
+      "id": "u.tables.speakers.selina",
+      "text": "Selina"
+    },
+    {
+      "id": "u.tables.speakers.seller",
+      "text": "Seller"
+    },
+    {
+      "id": "u.tables.speakers.sergeant_quacks",
+      "text": "Sergeant Quacks"
+    },
+    {
+      "id": "u.tables.speakers.server",
+      "text": "Server"
+    },
+    {
+      "id": "u.tables.speakers.sex_robots",
+      "text": "Sex Robots"
+    },
+    {
+      "id": "u.tables.speakers.sexyy_red",
+      "text": "Sexyy Red"
+    },
+    {
+      "id": "u.tables.speakers.shanese",
+      "text": "Shanese"
+    },
+    {
+      "id": "u.tables.speakers.shayna",
+      "text": "Shayna"
+    },
+    {
+      "id": "u.tables.speakers.shirley",
+      "text": "Shirley"
+    },
+    {
+      "id": "u.tables.speakers.shooter",
+      "text": "Shooter"
+    },
+    {
+      "id": "u.tables.speakers.silas",
+      "text": "Silas"
+    },
+    {
+      "id": "u.tables.speakers.sir_todd_bancroft",
+      "text": "Sir Todd Bancroft"
+    },
+    {
+      "id": "u.tables.speakers.skye",
+      "text": "Skye"
+    },
+    {
+      "id": "u.tables.speakers.smoker",
+      "text": "Smoker"
+    },
+    {
+      "id": "u.tables.speakers.smuggler",
+      "text": "Smuggler"
+    },
+    {
+      "id": "u.tables.speakers.smuggler_leader",
+      "text": "Smuggler Leader"
+    },
+    {
+      "id": "u.tables.speakers.sniper",
+      "text": "Sniper"
+    },
+    {
+      "id": "u.tables.speakers.snitch",
+      "text": "Snitch"
+    },
+    {
+      "id": "u.tables.speakers.soap_woman",
+      "text": "Soap Woman"
+    },
+    {
+      "id": "u.tables.speakers.soldier",
+      "text": "Soldier"
+    },
+    {
+      "id": "u.tables.speakers.sparky",
+      "text": "Sparky"
+    },
+    {
+      "id": "u.tables.speakers.spectator",
+      "text": "Spectator"
+    },
+    {
+      "id": "u.tables.speakers.spirit",
+      "text": "Spirit"
+    },
+    {
+      "id": "u.tables.speakers.sprunk_scientist",
+      "text": "Sprunk Scientist"
+    },
+    {
+      "id": "u.tables.speakers.sprunk_security",
+      "text": "Sprunk Security"
+    },
+    {
+      "id": "u.tables.speakers.staff",
+      "text": "Staff"
+    },
+    {
+      "id": "u.tables.speakers.staff_member",
+      "text": "Staff Member"
+    },
+    {
+      "id": "u.tables.speakers.stefanie",
+      "text": "Stefanie"
+    },
+    {
+      "id": "u.tables.speakers.stefanie_gates",
+      "text": "Stefanie Gates"
+    },
+    {
+      "id": "u.tables.speakers.steve",
+      "text": "Steve"
+    },
+    {
+      "id": "u.tables.speakers.stevie_j",
+      "text": "Stevie J"
+    },
+    {
+      "id": "u.tables.speakers.store_manager",
+      "text": "Store Manager"
+    },
+    {
+      "id": "u.tables.speakers.store_owner",
+      "text": "Store Owner"
+    },
+    {
+      "id": "u.tables.speakers.stranaer",
+      "text": "Stranaer"
+    },
+    {
+      "id": "u.tables.speakers.stranger",
+      "text": "Stranger"
+    },
+    {
+      "id": "u.tables.speakers.strangers",
+      "text": "Strangers"
+    },
+    {
+      "id": "u.tables.speakers.stripper",
+      "text": "Stripper"
+    },
+    {
+      "id": "u.tables.speakers.stylist",
+      "text": "Stylist"
+    },
+    {
+      "id": "u.tables.speakers.sunner",
+      "text": "Sunner"
+    },
+    {
+      "id": "u.tables.speakers.supervisor",
+      "text": "Supervisor"
+    },
+    {
+      "id": "u.tables.speakers.suspect",
+      "text": "Suspect"
+    },
+    {
+      "id": "u.tables.speakers.suzette",
+      "text": "Suzette"
+    },
+    {
+      "id": "u.tables.speakers.swamp_creature",
+      "text": "Swamp Creature"
+    },
+    {
+      "id": "u.tables.speakers.swamp_witch",
+      "text": "Swamp Witch"
+    },
+    {
+      "id": "u.tables.speakers.swat",
+      "text": "SWAT"
+    },
+    {
+      "id": "u.tables.speakers.swat_leader",
+      "text": "SWAT Leader"
+    },
+    {
+      "id": "u.tables.speakers.sweatjuicy",
+      "text": "Sweatjuicy"
+    },
+    {
+      "id": "u.tables.speakers.sweetpiecosmo",
+      "text": "SWEETPIECOSMO"
+    },
+    {
+      "id": "u.tables.speakers.synthol_user",
+      "text": "Synthol User"
+    },
+    {
+      "id": "u.tables.speakers.table_lady",
+      "text": "Table Lady"
+    },
+    {
+      "id": "u.tables.speakers.taxi_driver",
+      "text": "Taxi Driver"
+    },
+    {
+      "id": "u.tables.speakers.teagan",
+      "text": "Teagan"
+    },
+    {
+      "id": "u.tables.speakers.teller",
+      "text": "Teller"
+    },
+    {
+      "id": "u.tables.speakers.terro",
+      "text": "Terro"
+    },
+    {
+      "id": "u.tables.speakers.the_dimez",
+      "text": "The Dimez"
+    },
+    {
+      "id": "u.tables.speakers.the_gentrifier",
+      "text": "The Gentrifier"
+    },
+    {
+      "id": "u.tables.speakers.the_man",
+      "text": "The Man"
+    },
+    {
+      "id": "u.tables.speakers.the_other_man",
+      "text": "The Other Man"
+    },
+    {
+      "id": "u.tables.speakers.thiago",
+      "text": "Thiago"
+    },
+    {
+      "id": "u.tables.speakers.thief",
+      "text": "Thief"
+    },
+    {
+      "id": "u.tables.speakers.thug",
+      "text": "Thug"
+    },
+    {
+      "id": "u.tables.speakers.tiger",
+      "text": "Tiger"
+    },
+    {
+      "id": "u.tables.speakers.tip_dollaz",
+      "text": "Tip Dollaz"
+    },
+    {
+      "id": "u.tables.speakers.tipline",
+      "text": "Tipline"
+    },
+    {
+      "id": "u.tables.speakers.todd",
+      "text": "Todd"
+    },
+    {
+      "id": "u.tables.speakers.tommy",
+      "text": "Tommy"
+    },
+    {
+      "id": "u.tables.speakers.tootsie",
+      "text": "Tootsie"
+    },
+    {
+      "id": "u.tables.speakers.tough_guy",
+      "text": "Tough Guy"
+    },
+    {
+      "id": "u.tables.speakers.tourist",
+      "text": "Tourist"
+    },
+    {
+      "id": "u.tables.speakers.tourists",
+      "text": "Tourists"
+    },
+    {
+      "id": "u.tables.speakers.tow_truck_driver",
+      "text": "Tow Truck Driver"
+    },
+    {
+      "id": "u.tables.speakers.trafficker",
+      "text": "Trafficker"
+    },
+    {
+      "id": "u.tables.speakers.trainer",
+      "text": "Trainer"
+    },
+    {
+      "id": "u.tables.speakers.trapped_driver",
+      "text": "Trapped Driver"
+    },
+    {
+      "id": "u.tables.speakers.troy",
+      "text": "Troy"
+    },
+    {
+      "id": "u.tables.speakers.truck_driver",
+      "text": "Truck Driver"
+    },
+    {
+      "id": "u.tables.speakers.truckdriver",
+      "text": "Truckdriver"
+    },
+    {
+      "id": "u.tables.speakers.trucker",
+      "text": "Trucker"
+    },
+    {
+      "id": "u.tables.speakers.trunk_challenger",
+      "text": "Trunk Challenger"
+    },
+    {
+      "id": "u.tables.speakers.tyler",
+      "text": "Tyler"
+    },
+    {
+      "id": "u.tables.speakers.tyrone",
+      "text": "Tyrone"
+    },
+    {
+      "id": "u.tables.speakers.uason",
+      "text": "Uason"
+    },
+    {
+      "id": "u.tables.speakers.undercover_cop",
+      "text": "Undercover Cop"
+    },
+    {
+      "id": "u.tables.speakers.undercover_guard",
+      "text": "Undercover Guard"
+    },
+    {
+      "id": "u.tables.speakers.uucia",
+      "text": "Uucia"
+    },
+    {
+      "id": "u.tables.speakers.vagrant",
+      "text": "Vagrant"
+    },
+    {
+      "id": "u.tables.speakers.vagrants",
+      "text": "Vagrants"
+    },
+    {
+      "id": "u.tables.speakers.valentina",
+      "text": "Valentina"
+    },
+    {
+      "id": "u.tables.speakers.valet",
+      "text": "Valet"
+    },
+    {
+      "id": "u.tables.speakers.vault_manager",
+      "text": "Vault Manager"
+    },
+    {
+      "id": "u.tables.speakers.vero",
+      "text": "Vero"
+    },
+    {
+      "id": "u.tables.speakers.vet",
+      "text": "Vet"
+    },
+    {
+      "id": "u.tables.speakers.vicki",
+      "text": "Vicki"
+    },
+    {
+      "id": "u.tables.speakers.victim",
+      "text": "Victim"
+    },
+    {
+      "id": "u.tables.speakers.vinny",
+      "text": "Vinny"
+    },
+    {
+      "id": "u.tables.speakers.vip",
+      "text": "VIP"
+    },
+    {
+      "id": "u.tables.speakers.viper",
+      "text": "Viper"
+    },
+    {
+      "id": "u.tables.speakers.visitor",
+      "text": "Visitor"
+    },
+    {
+      "id": "u.tables.speakers.vocalist",
+      "text": "Vocalist"
+    },
+    {
+      "id": "u.tables.speakers.voice",
+      "text": "Voice"
+    },
+    {
+      "id": "u.tables.speakers.voicemail",
+      "text": "Voicemail"
+    },
+    {
+      "id": "u.tables.speakers.voiceover",
+      "text": "Voiceover"
+    },
+    {
+      "id": "u.tables.speakers.vucia",
+      "text": "Vucia"
+    },
+    {
+      "id": "u.tables.speakers.vypertec",
+      "text": "Vypertec"
+    },
+    {
+      "id": "u.tables.speakers.wade_howard",
+      "text": "Wade Howard"
+    },
+    {
+      "id": "u.tables.speakers.waiter",
+      "text": "Waiter"
+    },
+    {
+      "id": "u.tables.speakers.waitress",
+      "text": "Waitress"
+    },
+    {
+      "id": "u.tables.speakers.wanda",
+      "text": "Wanda"
+    },
+    {
+      "id": "u.tables.speakers.watcher",
+      "text": "Watcher"
+    },
+    {
+      "id": "u.tables.speakers.wax",
+      "text": "Wax"
+    },
+    {
+      "id": "u.tables.speakers.wells",
+      "text": "Wells"
+    },
+    {
+      "id": "u.tables.speakers.wendy",
+      "text": "Wendy"
+    },
+    {
+      "id": "u.tables.speakers.wesley",
+      "text": "Wesley"
+    },
+    {
+      "id": "u.tables.speakers.whiskers",
+      "text": "Whiskers"
+    },
+    {
+      "id": "u.tables.speakers.wife",
+      "text": "Wife"
+    },
+    {
+      "id": "u.tables.speakers.willy",
+      "text": "Willy"
+    },
+    {
+      "id": "u.tables.speakers.woman",
+      "text": "Woman"
+    },
+    {
+      "id": "u.tables.speakers.worker",
+      "text": "Worker"
+    },
+    {
+      "id": "u.tables.speakers.workers",
+      "text": "Workers"
+    },
+    {
+      "id": "u.tables.speakers.writer",
+      "text": "Writer"
+    },
+    {
+      "id": "u.tables.speakers.wyman",
+      "text": "Wyman"
+    },
+    {
+      "id": "u.tables.speakers.yago",
+      "text": "Yago"
+    },
+    {
+      "id": "u.tables.speakers.yard_sale_owner",
+      "text": "Yard Sale Owner"
+    },
+    {
+      "id": "u.tables.speakers.yarelis",
+      "text": "Yarelis"
+    },
+    {
+      "id": "u.tables.speakers.yasmani",
+      "text": "Yasmani"
+    },
+    {
+      "id": "u.tables.speakers.yolanda",
+      "text": "Yolanda"
+    },
+    {
+      "id": "u.tables.speakers.yvonne",
+      "text": "Yvonne"
+    },
+    {
+      "id": "u.tables.speakers.zach",
+      "text": "Zach"
+    },
+    {
+      "id": "u.tables.speakers.zaria",
+      "text": "ZARIA"
+    },
+    {
+      "id": "u.tables.speakers.zeek",
+      "text": "Zeek"
+    },
+    {
+      "id": "u.tables.speakers.zeitman",
+      "text": "Zeitman"
+    },
+    {
+      "id": "u.tables.speakers.zeke",
+      "text": "Zeke"
+    },
+    {
+      "id": "u.tables.speakers.zoe",
+      "text": "Zoe"
+    },
+    {
+      "id": "u.tables.speakers.zoey",
+      "text": "Zoey"
+    },
+    {
+      "id": "u.tables.speakers.lucia_6326e0",
+      "text": "lucia"
+    },
+    {
+      "id": "u.tables.speakers.jason_06b9a6",
+      "text": "jason"
+    },
+    {
+      "id": "u.tables.speakers.cal_f28c5d",
+      "text": "cal"
+    },
+    {
+      "id": "u.tables.speakers.boobie_f7052d",
+      "text": "boobie"
+    },
+    {
+      "id": "u.tables.speakers.dre_quan_772506",
+      "text": "dre'quan"
+    },
+    {
+      "id": "u.tables.speakers.drequan",
+      "text": "drequan"
+    },
+    {
+      "id": "u.tables.speakers.brian_f3fe5a",
+      "text": "brian"
+    },
+    {
+      "id": "u.tables.speakers.raul_bbb0b5",
+      "text": "raul"
+    },
+    {
+      "id": "u.tables.speakers.bae_luxe_5b0146",
+      "text": "bae-luxe"
+    },
+    {
+      "id": "u.tables.speakers.roxy_d94e00",
+      "text": "roxy"
+    },
+    {
+      "id": "u.tables.speakers.real_dimez",
+      "text": "real dimez"
+    },
+    {
+      "id": "u.tables.speakers.mike",
+      "text": "mike"
+    },
+    {
+      "id": "u.tables.speakers.michael",
+      "text": "michael"
+    },
+    {
+      "id": "u.tables.speakers.trevor",
+      "text": "trevor"
+    },
+    {
+      "id": "u.tables.speakers.franklin",
+      "text": "franklin"
+    },
+    {
+      "id": "u.tables.speakers.lamar",
+      "text": "lamar"
+    }
+  ],
+  "type": "lex"
+}

@@ -1,0 +1,4 @@
+{"critical":true,"ctx":"the line under \"CHANGE CONTROL SCHEME?\" (English reconstructed: the pages script has none)","en":"If you choose not to save your changes, they will be reverted to their previous values.","id":"u.dialogs.change_control_scheme.line","ns":"ui.dialogs"}
+{"en":"CHANGE CONTROL SCHEME?","id":"u.dialogs.change_control_scheme.title","ns":"ui.dialogs"}
+{"ctx":"the line under \"CONTROLLER DISCONNECTED\" (English reconstructed: the pages script has none)","en":"Connect your {controller} wireless controller to play the game.","id":"u.dialogs.controller_disconnected.line","ns":"ui.dialogs"}
+{"en":"CONTROLLER DISCONNECTED","id":"u.dialogs.controller_disconnected.title","ns":"ui.dialogs"}

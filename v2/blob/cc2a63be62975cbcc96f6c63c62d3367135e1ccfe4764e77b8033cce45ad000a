@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.look_actions.view_on_map",
+      "text": "VIEW ON MAP"
+    },
+    {
+      "id": "u.tables.look_actions.set_destination",
+      "text": "SET DESTINATION",
+      "to": "str:u.buttons.set_destination_42fa9a"
+    }
+  ],
+  "type": "lex"
+}

@@ -1,0 +1,45 @@
+{
+  "detect": {
+    "helper": {
+      "fn": "failed",
+      "params": {
+        "blue": "#14a1dc",
+        "blue_near": [
+          20,
+          161,
+          220
+        ],
+        "page": "gta6_failed",
+        "red": "#d7303a",
+        "red_near": [
+          215,
+          48,
+          56
+        ],
+        "template": "failed",
+        "template_w": 400,
+        "title": "str:u.screens.failed",
+        "title_color": "#eb2537",
+        "title_en": "Failed"
+      }
+    }
+  },
+  "id": "gta6_failed",
+  "kind": "takeover",
+  "priority": 80,
+  "read": {
+    "slots": [
+      {
+        "fn": "failed",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "reread_ms": 1500,
+  "same": {
+    "by": "helper"
+  },
+  "switch": "mission_failed",
+  "tier": "declarative"
+}

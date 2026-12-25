@@ -1,0 +1,107 @@
+{
+  "any_of": [
+    "pause_home",
+    "pause_map",
+    "pause_brief",
+    "pause_jason_lucia",
+    "pause_progress",
+    "pause_help",
+    "pause_settings",
+    "pause_tabs",
+    "pause_map_index",
+    "pause_map_box",
+    "pause_map_buttons"
+  ],
+  "buttons_rect": [
+    0.45,
+    0.935,
+    0.535,
+    0.05
+  ],
+  "detect": {
+    "helper": {
+      "fn": "pause",
+      "params": {
+        "couple_tab": "JASON & LUCIA",
+        "kind": "hub",
+        "map_icons": {
+          "2D VIEW": "R3",
+          "3D VIEW": "R3",
+          "ADD MARKER": "SQUARE",
+          "CLOSE MENU": "CIRCLE",
+          "EXIT": "CIRCLE",
+          "RECENTER": "L3",
+          "REMOVE MARKER": "SQUARE",
+          "SET DESTINATION": "X"
+        },
+        "map_keep_areas": [
+          "instructions"
+        ],
+        "map_tab": "MAP",
+        "page": "gta6_pause",
+        "parts": {
+          "help": "pause_help",
+          "home": "pause_home",
+          "map": "pause_map",
+          "map_box": "pause_map_box",
+          "map_buttons": "pause_map_buttons",
+          "map_index": "pause_map_index",
+          "progress": "pause_progress",
+          "settings": "pause_settings",
+          "tabs": "pause_tabs"
+        },
+        "pink": [
+          244,
+          130,
+          187
+        ],
+        "progress_tab": "PROGRESS",
+        "progress_tabs": [
+          "GENERAL",
+          "JASON",
+          "LUCIA"
+        ],
+        "story_title": "STORY",
+        "tab_parts": {
+          "BRIEF": "pause_brief",
+          "JASON & LUCIA": "pause_jason_lucia",
+          "PROGRESS": "pause_progress"
+        }
+      }
+    }
+  },
+  "follow": {
+    "mode": "menu",
+    "same": {
+      "rects": [
+        [
+          0,
+          0.1,
+          1,
+          0.83
+        ]
+      ]
+    }
+  },
+  "group": "pause",
+  "id": "gta6_pause_hub",
+  "kind": "takeover_menu",
+  "priority": 70,
+  "read": {
+    "slots": [
+      {
+        "fn": "pause",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "same": {
+    "by": "helper"
+  },
+  "suppresses": [
+    "widget:phone"
+  ],
+  "switch": "pause_map",
+  "tier": "declarative"
+}

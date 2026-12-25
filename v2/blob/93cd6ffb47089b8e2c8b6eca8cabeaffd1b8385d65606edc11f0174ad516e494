@@ -1,0 +1,120 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.tab_rows.jason_lucia",
+      "kind": "r1",
+      "text": "JASON & LUCIA"
+    },
+    {
+      "id": "u.tables.tab_rows.map",
+      "kind": "r1",
+      "text": "MAP"
+    },
+    {
+      "id": "u.tables.tab_rows.brief",
+      "kind": "r1",
+      "text": "BRIEF"
+    },
+    {
+      "id": "u.tables.tab_rows.progress",
+      "kind": "r1",
+      "text": "PROGRESS"
+    },
+    {
+      "id": "u.tables.tab_rows.basics",
+      "kind": "r2",
+      "text": "BASICS"
+    },
+    {
+      "id": "u.tables.tab_rows.jason_lucia_ad0e76",
+      "kind": "r2",
+      "text": "JASON & LUCIA"
+    },
+    {
+      "id": "u.tables.tab_rows.inventory",
+      "kind": "r2",
+      "text": "INVENTORY"
+    },
+    {
+      "id": "u.tables.tab_rows.vehicles",
+      "kind": "r2",
+      "text": "VEHICLES"
+    },
+    {
+      "id": "u.tables.tab_rows.wanted_heat",
+      "kind": "r2",
+      "text": "WANTED & HEAT"
+    },
+    {
+      "id": "u.tables.tab_rows.combat_movement",
+      "kind": "r2",
+      "text": "COMBAT & MOVEMENT"
+    },
+    {
+      "id": "u.tables.tab_rows.money",
+      "kind": "r2",
+      "text": "MONEY"
+    },
+    {
+      "id": "u.tables.tab_rows.exploration",
+      "kind": "r2",
+      "text": "EXPLORATION"
+    },
+    {
+      "id": "u.tables.tab_rows.control_scheme",
+      "kind": "r3",
+      "text": "CONTROL SCHEME"
+    },
+    {
+      "id": "u.tables.tab_rows.controller",
+      "kind": "r3",
+      "text": "CONTROLLER"
+    },
+    {
+      "id": "u.tables.tab_rows.gameplay",
+      "kind": "r3",
+      "text": "GAMEPLAY"
+    },
+    {
+      "id": "u.tables.tab_rows.display",
+      "kind": "r3",
+      "text": "DISPLAY"
+    },
+    {
+      "id": "u.tables.tab_rows.ui",
+      "kind": "r3",
+      "text": "UI"
+    },
+    {
+      "id": "u.tables.tab_rows.camera",
+      "kind": "r3",
+      "text": "CAMERA"
+    },
+    {
+      "id": "u.tables.tab_rows.audio",
+      "kind": "r3",
+      "text": "AUDIO"
+    },
+    {
+      "id": "u.tables.tab_rows.account",
+      "kind": "r3",
+      "to": "str:u.tabs.account_2d75b7"
+    },
+    {
+      "id": "u.tables.tab_rows.general",
+      "kind": "r4",
+      "text": "GENERAL"
+    },
+    {
+      "id": "u.tables.tab_rows.jason",
+      "kind": "r4",
+      "text": "JASON"
+    },
+    {
+      "id": "u.tables.tab_rows.lucia",
+      "kind": "r4",
+      "text": "LUCIA"
+    }
+  ],
+  "type": "sequence"
+}

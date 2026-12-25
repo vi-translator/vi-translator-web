@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.failed_buttons.quit",
+      "text": "QUIT"
+    },
+    {
+      "id": "u.tables.failed_buttons.restart_mission",
+      "text": "RESTART MISSION"
+    },
+    {
+      "id": "u.tables.failed_buttons.retry",
+      "text": "RETRY"
+    },
+    {
+      "id": "u.tables.failed_buttons.retry_checkpoint",
+      "text": "RETRY CHECKPOINT"
+    },
+    {
+      "id": "u.tables.failed_buttons.skip_checkpoint",
+      "text": "SKIP CHECKPOINT"
+    }
+  ],
+  "type": "lex"
+}

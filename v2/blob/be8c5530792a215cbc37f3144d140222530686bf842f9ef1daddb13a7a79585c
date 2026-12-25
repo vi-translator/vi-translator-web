@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.help_tabs.basics",
+      "kind": "r1",
+      "text": "BASICS"
+    },
+    {
+      "id": "u.tables.help_tabs.inventory",
+      "kind": "r1",
+      "text": "INVENTORY"
+    },
+    {
+      "id": "u.tables.help_tabs.vehicles",
+      "kind": "r1",
+      "text": "VEHICLES"
+    },
+    {
+      "id": "u.tables.help_tabs.wanted_heat",
+      "kind": "r1",
+      "text": "WANTED & HEAT"
+    },
+    {
+      "id": "u.tables.help_tabs.combat_movement",
+      "kind": "r1",
+      "text": "COMBAT & MOVEMENT"
+    },
+    {
+      "id": "u.tables.help_tabs.money",
+      "kind": "r1",
+      "text": "MONEY"
+    },
+    {
+      "id": "u.tables.help_tabs.exploration",
+      "kind": "r1",
+      "text": "EXPLORATION"
+    }
+  ],
+  "type": "sequence"
+}

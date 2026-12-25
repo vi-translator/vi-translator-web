@@ -1,0 +1,25 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.units.ft",
+      "kind": "unit",
+      "text": "ft"
+    },
+    {
+      "id": "u.tables.units.in",
+      "kind": "unit",
+      "text": "in"
+    },
+    {
+      "id": "u.tables.units.lb",
+      "kind": "unit",
+      "text": "lb"
+    },
+    {
+      "id": "u.tables.units.lvl",
+      "kind": "unit",
+      "text": "lvl"
+    }
+  ],
+  "type": "value_pattern"
+}

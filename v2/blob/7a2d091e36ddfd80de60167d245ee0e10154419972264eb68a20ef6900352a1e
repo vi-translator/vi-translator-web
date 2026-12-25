@@ -1,0 +1,25 @@
+{
+  "detect": {
+    "helper": {
+      "fn": "buttons",
+      "params": {
+        "lookup_switch": "place_lookup",
+        "page": "gta6_buttons"
+      }
+    }
+  },
+  "id": "gta6_buttons",
+  "kind": "alongside",
+  "priority": 30,
+  "read": {
+    "slots": [
+      {
+        "fn": "buttons",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "switch": "buttons",
+  "tier": "declarative"
+}

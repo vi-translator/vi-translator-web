@@ -1,0 +1,29 @@
+{"en":"2D VIEW","id":"u.buttons.2d_view_71ddae","ns":"ui.buttons"}
+{"en":"3D VIEW","id":"u.buttons.3d_view_1db6a6","ns":"ui.buttons"}
+{"en":"ADD MARKER","id":"u.buttons.add_marker_5bf723","ns":"ui.buttons"}
+{"en":"BACK","id":"u.buttons.back_639807","ns":"ui.buttons"}
+{"en":"CLOSE MENU","id":"u.buttons.close_menu_5372a9","ns":"ui.buttons"}
+{"critical":true,"en":"DELETE","id":"u.buttons.delete_65daeb","ns":"ui.buttons"}
+{"critical":true,"en":"EXIT","id":"u.buttons.exit_3a0931","ns":"ui.buttons"}
+{"en":"LEGEND","id":"u.buttons.legend_3d8403","ns":"ui.buttons"}
+{"critical":true,"en":"LOAD","id":"u.buttons.load_d43868","ns":"ui.buttons"}
+{"en":"MOVE","id":"u.buttons.move_fa865b","ns":"ui.buttons"}
+{"critical":true,"en":"NO","id":"u.buttons.no_23794d","ns":"ui.buttons"}
+{"critical":true,"en":"OVERWRITE","id":"u.buttons.overwrite_3426c0","ns":"ui.buttons"}
+{"en":"PAUSE PREVIEW","id":"u.buttons.pause_preview_fe04ec","ns":"ui.buttons"}
+{"en":"PHOTO STUDIO","id":"u.buttons.photo_studio_0dc3a3","ns":"ui.buttons"}
+{"en":"PUT ON","id":"u.buttons.put_on_e1eca4","ns":"ui.buttons"}
+{"en":"RECENTER","id":"u.buttons.recenter_85a728","ns":"ui.buttons"}
+{"critical":true,"en":"REMOVE MARKER","id":"u.buttons.remove_marker_823bac","ns":"ui.buttons"}
+{"critical":true,"en":"RESTORE ALL","id":"u.buttons.restore_all_9c2bf5","ns":"ui.buttons"}
+{"critical":true,"en":"RESTORE DEFAULT","id":"u.buttons.restore_default_64cc74","ns":"ui.buttons"}
+{"critical":true,"en":"SAVE","id":"u.buttons.save_c210bf","ns":"ui.buttons"}
+{"en":"SCROLL","id":"u.buttons.scroll_8fdbad","ns":"ui.buttons"}
+{"en":"SELECT","id":"u.buttons.select_6e4261","ns":"ui.buttons"}
+{"en":"SET DESTINATION","id":"u.buttons.set_destination_42fa9a","ns":"ui.buttons"}
+{"en":"TAKE AMMO PACK","id":"u.buttons.take_ammo_pack_ce8f13","ns":"ui.buttons"}
+{"en":"TAKE EXPLOSIVES PACK","id":"u.buttons.take_explosives_pack_d2f905","ns":"ui.buttons"}
+{"en":"TAKE OFF","id":"u.buttons.take_off_462123","ns":"ui.buttons"}
+{"en":"USE","id":"u.buttons.use_b3c2ed","ns":"ui.buttons"}
+{"en":"WEAR STYLE","id":"u.buttons.wear_style_5bd556","ns":"ui.buttons"}
+{"critical":true,"en":"YES","id":"u.buttons.yes_f91711","ns":"ui.buttons"}

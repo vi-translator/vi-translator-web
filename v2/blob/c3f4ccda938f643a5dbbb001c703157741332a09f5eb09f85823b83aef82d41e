@@ -1,0 +1,17 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.look_legend.cinematic",
+      "text": "CINEMATIC"
+    },
+    {
+      "id": "u.tables.look_legend.markers",
+      "text": "MARKERS"
+    },
+    {
+      "id": "u.tables.look_legend.camera",
+      "text": "CAMERA"
+    }
+  ],
+  "type": "lex"
+}

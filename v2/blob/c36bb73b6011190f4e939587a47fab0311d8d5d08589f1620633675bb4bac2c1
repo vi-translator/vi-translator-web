@@ -1,0 +1,50 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.index_titles.personal",
+      "kind": "r1",
+      "text": "PERSONAL"
+    },
+    {
+      "id": "u.tables.index_titles.story",
+      "kind": "r1",
+      "text": "STORY"
+    },
+    {
+      "id": "u.tables.index_titles.robberies",
+      "kind": "r1",
+      "text": "ROBBERIES"
+    },
+    {
+      "id": "u.tables.index_titles.activities",
+      "kind": "r1",
+      "text": "ACTIVITIES"
+    },
+    {
+      "id": "u.tables.index_titles.exploration",
+      "kind": "r1",
+      "text": "EXPLORATION"
+    },
+    {
+      "id": "u.tables.index_titles.vehicles",
+      "kind": "r1",
+      "text": "VEHICLES"
+    },
+    {
+      "id": "u.tables.index_titles.ammu_nations",
+      "kind": "r1",
+      "text": "AMMU-NATIONS"
+    },
+    {
+      "id": "u.tables.index_titles.style",
+      "kind": "r1",
+      "text": "STYLE"
+    },
+    {
+      "id": "u.tables.index_titles.food_drink",
+      "kind": "r1",
+      "text": "FOOD & DRINK"
+    }
+  ],
+  "type": "sequence"
+}

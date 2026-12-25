@@ -1,0 +1,46 @@
+{
+  "buttons_rect": [
+    0.01,
+    0.93,
+    0.35,
+    0.06
+  ],
+  "detect": {
+    "helper": {
+      "fn": "photo",
+      "params": {
+        "page": "gta6_photo"
+      }
+    }
+  },
+  "follow": {
+    "mode": "menu",
+    "same": {
+      "rects": [
+        [
+          0.012,
+          0.08,
+          0.28,
+          0.47
+        ]
+      ]
+    }
+  },
+  "id": "gta6_photo",
+  "kind": "takeover_menu",
+  "priority": 50,
+  "read": {
+    "slots": [
+      {
+        "fn": "photo",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "same": {
+    "by": "helper"
+  },
+  "switch": "photo_mode",
+  "tier": "declarative"
+}

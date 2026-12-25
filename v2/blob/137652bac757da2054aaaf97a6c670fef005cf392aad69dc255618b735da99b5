@@ -1,0 +1,283 @@
+{
+  "detect": {
+    "any": [
+      {
+        "as": "@white",
+        "pixels": {
+          "box_test": {
+            "cx": {
+              "gte": 0.47000000000000003,
+              "lte": 0.5299999999999999
+            },
+            "cy": {
+              "gte": 0.42,
+              "lte": 0.56
+            },
+            "fill": {
+              "gt": 0.25,
+              "lt": 0.9
+            },
+            "h": {
+              "gte": 0.08,
+              "lte": 0.18
+            },
+            "w": {
+              "gte": 0.25,
+              "lte": 0.45
+            }
+          },
+          "in": [
+            0.2,
+            0.3,
+            0.6,
+            0.4
+          ],
+          "pred": {
+            "bright": [
+              225,
+              255
+            ],
+            "spread": [
+              0,
+              40
+            ]
+          },
+          "stride": 3
+        }
+      },
+      {
+        "all": [
+          {
+            "pixels": {
+              "frac": {
+                "lt": 0.0485294
+              },
+              "in": [
+                0,
+                0,
+                1,
+                0.25
+              ],
+              "pred": {
+                "bright": [
+                  60,
+                  255
+                ]
+              },
+              "stride": 8
+            }
+          },
+          {
+            "as": "@red",
+            "pixels": {
+              "box_test": {
+                "cx": {
+                  "gte": 0.47000000000000003,
+                  "lte": 0.5299999999999999
+                },
+                "cy": {
+                  "gte": 0.42,
+                  "lte": 0.56
+                },
+                "fill": {
+                  "gt": 0.25,
+                  "lt": 0.9
+                },
+                "h": {
+                  "gte": 0.08,
+                  "lte": 0.18
+                },
+                "w": {
+                  "gte": 0.25,
+                  "lte": 0.45
+                }
+              },
+              "in": [
+                0.2,
+                0.3,
+                0.6,
+                0.4
+              ],
+              "pred": {
+                "near": "#d7303a",
+                "tol": 60
+              },
+              "stride": 3
+            }
+          }
+        ]
+      },
+      {
+        "all": [
+          {
+            "pixels": {
+              "frac": {
+                "lt": 0.0485294
+              },
+              "in": [
+                0,
+                0,
+                1,
+                0.25
+              ],
+              "pred": {
+                "bright": [
+                  60,
+                  255
+                ]
+              },
+              "stride": 8
+            }
+          },
+          {
+            "as": "@blue",
+            "pixels": {
+              "box_test": {
+                "cx": {
+                  "gte": 0.47000000000000003,
+                  "lte": 0.5299999999999999
+                },
+                "cy": {
+                  "gte": 0.42,
+                  "lte": 0.56
+                },
+                "fill": {
+                  "gt": 0.25,
+                  "lt": 0.9
+                },
+                "h": {
+                  "gte": 0.08,
+                  "lte": 0.18
+                },
+                "w": {
+                  "gte": 0.25,
+                  "lte": 0.45
+                }
+              },
+              "in": [
+                0.2,
+                0.3,
+                0.6,
+                0.4
+              ],
+              "pred": {
+                "near": "#14a1dc",
+                "tol": 60
+              },
+              "stride": 3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "id": "gta6_wasted",
+  "keep_if": "any_slot",
+  "kind": "takeover",
+  "priority": 90,
+  "read": {
+    "slots": [
+      {
+        "color": "#ffffff",
+        "confirm": {
+          "find": {
+            "img": "wasted",
+            "in": [
+              0.22,
+              0.29,
+              0.56,
+              0.4
+            ],
+            "min": 0.7495,
+            "scales": [
+              0.94,
+              1,
+              1.06
+            ],
+            "step": 2,
+            "within": {
+              "capture": "@white",
+              "pad_h": 0.15,
+              "ref_w": 400
+            }
+          }
+        },
+        "reader": "title_overlay",
+        "rect": "@white",
+        "role": "title",
+        "translate": "const:str:u.screens.wasted",
+        "when": "@white"
+      },
+      {
+        "color": "#d7303a",
+        "confirm": {
+          "find": {
+            "img": "wasted",
+            "in": [
+              0.22,
+              0.29,
+              0.56,
+              0.4
+            ],
+            "min": 0.7495,
+            "scales": [
+              0.94,
+              1,
+              1.06
+            ],
+            "step": 2,
+            "within": {
+              "capture": "@red",
+              "pad_h": 0.15,
+              "ref_w": 400
+            }
+          }
+        },
+        "reader": "title_overlay",
+        "rect": "@red",
+        "role": "title",
+        "translate": "const:str:u.screens.wasted",
+        "when": "@red"
+      },
+      {
+        "color": "#14a1dc",
+        "confirm": {
+          "find": {
+            "img": "wasted",
+            "in": [
+              0.22,
+              0.29,
+              0.56,
+              0.4
+            ],
+            "min": 0.7495,
+            "scales": [
+              0.94,
+              1,
+              1.06
+            ],
+            "step": 2,
+            "within": {
+              "capture": "@blue",
+              "pad_h": 0.15,
+              "ref_w": 400
+            }
+          }
+        },
+        "reader": "title_overlay",
+        "rect": "@blue",
+        "role": "title",
+        "translate": "const:str:u.screens.wasted",
+        "when": "@blue"
+      }
+    ]
+  },
+  "same": {
+    "by": "redetect",
+    "miss_ms": 1900,
+    "template_min": 0.5995,
+    "tol": 0.02
+  },
+  "switch": "wasted",
+  "tier": "declarative"
+}

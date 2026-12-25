@@ -1,0 +1,277 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.cues.laughs",
+      "text": "laughs"
+    },
+    {
+      "id": "u.tables.cues.laughing",
+      "text": "laughing"
+    },
+    {
+      "id": "u.tables.cues.laughter",
+      "text": "laughter"
+    },
+    {
+      "id": "u.tables.cues.chuckles",
+      "text": "chuckles"
+    },
+    {
+      "id": "u.tables.cues.chuckling",
+      "text": "chuckling"
+    },
+    {
+      "id": "u.tables.cues.giggles",
+      "text": "giggles"
+    },
+    {
+      "id": "u.tables.cues.sigh",
+      "text": "sigh"
+    },
+    {
+      "id": "u.tables.cues.sighs",
+      "text": "sighs"
+    },
+    {
+      "id": "u.tables.cues.gasp",
+      "text": "gasp"
+    },
+    {
+      "id": "u.tables.cues.gasps",
+      "text": "gasps"
+    },
+    {
+      "id": "u.tables.cues.groans",
+      "text": "groans"
+    },
+    {
+      "id": "u.tables.cues.groaning",
+      "text": "groaning"
+    },
+    {
+      "id": "u.tables.cues.grunts",
+      "text": "grunts"
+    },
+    {
+      "id": "u.tables.cues.grunting",
+      "text": "grunting"
+    },
+    {
+      "id": "u.tables.cues.screams",
+      "text": "screams"
+    },
+    {
+      "id": "u.tables.cues.screaming",
+      "text": "screaming"
+    },
+    {
+      "id": "u.tables.cues.shouts",
+      "text": "shouts"
+    },
+    {
+      "id": "u.tables.cues.shouting",
+      "text": "shouting"
+    },
+    {
+      "id": "u.tables.cues.yells",
+      "text": "yells"
+    },
+    {
+      "id": "u.tables.cues.coughs",
+      "text": "coughs"
+    },
+    {
+      "id": "u.tables.cues.coughing",
+      "text": "coughing"
+    },
+    {
+      "id": "u.tables.cues.cries",
+      "text": "cries"
+    },
+    {
+      "id": "u.tables.cues.crying",
+      "text": "crying"
+    },
+    {
+      "id": "u.tables.cues.sobbing",
+      "text": "sobbing"
+    },
+    {
+      "id": "u.tables.cues.panting",
+      "text": "panting"
+    },
+    {
+      "id": "u.tables.cues.whispers",
+      "text": "whispers"
+    },
+    {
+      "id": "u.tables.cues.whispering",
+      "text": "whispering"
+    },
+    {
+      "id": "u.tables.cues.scoffs",
+      "text": "scoffs"
+    },
+    {
+      "id": "u.tables.cues.sniffs",
+      "text": "sniffs"
+    },
+    {
+      "id": "u.tables.cues.clears_throat",
+      "text": "clears throat"
+    },
+    {
+      "id": "u.tables.cues.exhales",
+      "text": "exhales"
+    },
+    {
+      "id": "u.tables.cues.inhales",
+      "text": "inhales"
+    },
+    {
+      "id": "u.tables.cues.mumbles",
+      "text": "mumbles"
+    },
+    {
+      "id": "u.tables.cues.mumbling",
+      "text": "mumbling"
+    },
+    {
+      "id": "u.tables.cues.whistles",
+      "text": "whistles"
+    },
+    {
+      "id": "u.tables.cues.rattling",
+      "text": "rattling"
+    },
+    {
+      "id": "u.tables.cues.music_playing",
+      "text": "music playing"
+    },
+    {
+      "id": "u.tables.cues.music",
+      "text": "music"
+    },
+    {
+      "id": "u.tables.cues.phone_ringing",
+      "text": "phone ringing"
+    },
+    {
+      "id": "u.tables.cues.phone_buzzing",
+      "text": "phone buzzing"
+    },
+    {
+      "id": "u.tables.cues.phone_vibrates",
+      "text": "phone vibrates"
+    },
+    {
+      "id": "u.tables.cues.siren_wailing",
+      "text": "siren wailing"
+    },
+    {
+      "id": "u.tables.cues.sirens_wailing",
+      "text": "sirens wailing"
+    },
+    {
+      "id": "u.tables.cues.sirens",
+      "text": "sirens"
+    },
+    {
+      "id": "u.tables.cues.alarm_blaring",
+      "text": "alarm blaring"
+    },
+    {
+      "id": "u.tables.cues.gunshot",
+      "text": "gunshot"
+    },
+    {
+      "id": "u.tables.cues.gunshots",
+      "text": "gunshots"
+    },
+    {
+      "id": "u.tables.cues.gunfire",
+      "text": "gunfire"
+    },
+    {
+      "id": "u.tables.cues.explosion",
+      "text": "explosion"
+    },
+    {
+      "id": "u.tables.cues.engine_revving",
+      "text": "engine revving"
+    },
+    {
+      "id": "u.tables.cues.tires_screeching",
+      "text": "tires screeching"
+    },
+    {
+      "id": "u.tables.cues.tyres_screeching",
+      "text": "tyres screeching"
+    },
+    {
+      "id": "u.tables.cues.door_opens",
+      "text": "door opens"
+    },
+    {
+      "id": "u.tables.cues.door_closes",
+      "text": "door closes"
+    },
+    {
+      "id": "u.tables.cues.knocking",
+      "text": "knocking"
+    },
+    {
+      "id": "u.tables.cues.footsteps",
+      "text": "footsteps"
+    },
+    {
+      "id": "u.tables.cues.crowd_cheering",
+      "text": "crowd cheering"
+    },
+    {
+      "id": "u.tables.cues.cheering",
+      "text": "cheering"
+    },
+    {
+      "id": "u.tables.cues.applause",
+      "text": "applause"
+    },
+    {
+      "id": "u.tables.cues.dog_barking",
+      "text": "dog barking"
+    },
+    {
+      "id": "u.tables.cues.beeping",
+      "text": "beeping"
+    },
+    {
+      "id": "u.tables.cues.static",
+      "text": "static"
+    },
+    {
+      "id": "u.tables.cues.indistinct_chatter",
+      "text": "indistinct chatter"
+    },
+    {
+      "id": "u.tables.cues.indistinct",
+      "text": "indistinct"
+    },
+    {
+      "id": "u.tables.cues.slap",
+      "text": "slap"
+    },
+    {
+      "id": "u.tables.cues.thud",
+      "text": "thud"
+    },
+    {
+      "id": "u.tables.cues.crash",
+      "text": "crash"
+    },
+    {
+      "id": "u.tables.cues.muffled",
+      "text": "muffled"
+    }
+  ],
+  "type": "lex"
+}

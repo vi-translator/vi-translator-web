@@ -1,0 +1,86 @@
+{
+  "buttons_rect": [
+    0.45,
+    0.935,
+    0.535,
+    0.05
+  ],
+  "detect": {
+    "helper": {
+      "fn": "wheel",
+      "params": {
+        "items_kind": "items",
+        "page": "gta6_wheel",
+        "tabs": [
+          {
+            "en": "WEAPONS",
+            "inner": {
+              "h": 0.022,
+              "w": 0.053,
+              "x": 0.449,
+              "y": 0.093
+            },
+            "kind": "weapons",
+            "r": {
+              "h": 0.0324,
+              "w": 0.0588,
+              "x": 0.4464,
+              "y": 0.088
+            }
+          },
+          {
+            "en": "ITEMS",
+            "inner": {
+              "h": 0.022,
+              "w": 0.04,
+              "x": 0.512,
+              "y": 0.093
+            },
+            "kind": "items",
+            "r": {
+              "h": 0.0324,
+              "w": 0.0448,
+              "x": 0.5094,
+              "y": 0.088
+            }
+          }
+        ],
+        "weapons_kind": "weapons",
+        "worn_words": [
+          "ON",
+          "OFF"
+        ]
+      }
+    }
+  },
+  "follow": {
+    "mode": "menu",
+    "same": {
+      "rects": [
+        [
+          0.29,
+          0.08,
+          0.7,
+          0.86
+        ]
+      ]
+    }
+  },
+  "id": "gta6_wheel",
+  "kind": "takeover_menu",
+  "priority": 20,
+  "read": {
+    "slots": [
+      {
+        "fn": "wheel",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "same": {
+    "by": "helper"
+  },
+  "switch": "weapon_wheel",
+  "tier": "declarative"
+}

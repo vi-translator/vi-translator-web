@@ -1,0 +1,133 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.lang_tags.spanish",
+      "text": "Spanish"
+    },
+    {
+      "id": "u.tables.lang_tags.italian",
+      "text": "Italian"
+    },
+    {
+      "id": "u.tables.lang_tags.french",
+      "text": "French"
+    },
+    {
+      "id": "u.tables.lang_tags.portuguese",
+      "text": "Portuguese"
+    },
+    {
+      "id": "u.tables.lang_tags.russian",
+      "text": "Russian"
+    },
+    {
+      "id": "u.tables.lang_tags.chinese",
+      "text": "Chinese"
+    },
+    {
+      "id": "u.tables.lang_tags.mandarin",
+      "text": "Mandarin"
+    },
+    {
+      "id": "u.tables.lang_tags.cantonese",
+      "text": "Cantonese"
+    },
+    {
+      "id": "u.tables.lang_tags.japanese",
+      "text": "Japanese"
+    },
+    {
+      "id": "u.tables.lang_tags.korean",
+      "text": "Korean"
+    },
+    {
+      "id": "u.tables.lang_tags.german",
+      "text": "German"
+    },
+    {
+      "id": "u.tables.lang_tags.creole",
+      "text": "Creole"
+    },
+    {
+      "id": "u.tables.lang_tags.haitian_creole",
+      "text": "Haitian Creole"
+    },
+    {
+      "id": "u.tables.lang_tags.arabic",
+      "text": "Arabic"
+    },
+    {
+      "id": "u.tables.lang_tags.hindi",
+      "text": "Hindi"
+    },
+    {
+      "id": "u.tables.lang_tags.vietnamese",
+      "text": "Vietnamese"
+    },
+    {
+      "id": "u.tables.lang_tags.tagalog",
+      "text": "Tagalog"
+    },
+    {
+      "id": "u.tables.lang_tags.polish",
+      "text": "Polish"
+    },
+    {
+      "id": "u.tables.lang_tags.greek",
+      "text": "Greek"
+    },
+    {
+      "id": "u.tables.lang_tags.hebrew",
+      "text": "Hebrew"
+    },
+    {
+      "id": "u.tables.lang_tags.dutch",
+      "text": "Dutch"
+    },
+    {
+      "id": "u.tables.lang_tags.turkish",
+      "text": "Turkish"
+    },
+    {
+      "id": "u.tables.lang_tags.persian",
+      "text": "Persian"
+    },
+    {
+      "id": "u.tables.lang_tags.farsi",
+      "text": "Farsi"
+    },
+    {
+      "id": "u.tables.lang_tags.ukrainian",
+      "text": "Ukrainian"
+    },
+    {
+      "id": "u.tables.lang_tags.armenian",
+      "text": "Armenian"
+    },
+    {
+      "id": "u.tables.lang_tags.patois",
+      "text": "Patois"
+    },
+    {
+      "id": "u.tables.lang_tags.jamaican_patois",
+      "text": "Jamaican Patois"
+    },
+    {
+      "id": "u.tables.lang_tags.swahili",
+      "text": "Swahili"
+    },
+    {
+      "id": "u.tables.lang_tags.filipino",
+      "text": "Filipino"
+    },
+    {
+      "id": "u.tables.lang_tags.albanian",
+      "text": "Albanian"
+    },
+    {
+      "id": "u.tables.lang_tags.unknown_language",
+      "text": "Unknown Language"
+    }
+  ],
+  "type": "lex"
+}

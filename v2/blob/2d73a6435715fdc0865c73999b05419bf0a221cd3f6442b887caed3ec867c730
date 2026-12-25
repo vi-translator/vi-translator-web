@@ -1,0 +1,28 @@
+{
+  "detect": {
+    "helper": {
+      "fn": "lookup",
+      "params": {
+        "card_part": "place_lookup",
+        "page": "gta6_lookup"
+      }
+    }
+  },
+  "id": "gta6_lookup",
+  "kind": "card",
+  "priority": 40,
+  "read": {
+    "slots": [
+      {
+        "fn": "lookup",
+        "reader": "helper",
+        "role": "page"
+      }
+    ]
+  },
+  "same": {
+    "by": "helper"
+  },
+  "switch": "place_lookup",
+  "tier": "declarative"
+}

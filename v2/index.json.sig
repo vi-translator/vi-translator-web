@@ -1,0 +1,1 @@
+{"kind":"signatures","domain":"vi-translator-catalog-v1","body_sha256":"e2bd2a7bbdc58242932bf0eb62a6fba181bfe52f8498f30341841138a5b0d4e5","signatures":[{"keyid":"cat-1","sig":"gYzRSBpXy4qxZR0I/D57mhVXE2lsk1SY82QxNuuuckOvF1UKm1LXyC+cF3B02w7Bm40tqqszQi8m1hK97jIvDA=="}]}

@@ -1,0 +1,321 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.roles.cop",
+      "text": "cop"
+    },
+    {
+      "id": "u.tables.roles.cops",
+      "text": "cops"
+    },
+    {
+      "id": "u.tables.roles.police",
+      "text": "police"
+    },
+    {
+      "id": "u.tables.roles.police_officer",
+      "text": "police officer"
+    },
+    {
+      "id": "u.tables.roles.officer",
+      "text": "officer"
+    },
+    {
+      "id": "u.tables.roles.deputy",
+      "text": "deputy"
+    },
+    {
+      "id": "u.tables.roles.sheriff",
+      "text": "sheriff"
+    },
+    {
+      "id": "u.tables.roles.trooper",
+      "text": "trooper"
+    },
+    {
+      "id": "u.tables.roles.detective",
+      "text": "detective"
+    },
+    {
+      "id": "u.tables.roles.sergeant",
+      "text": "sergeant"
+    },
+    {
+      "id": "u.tables.roles.captain",
+      "text": "captain"
+    },
+    {
+      "id": "u.tables.roles.agent",
+      "text": "agent"
+    },
+    {
+      "id": "u.tables.roles.soldier",
+      "text": "soldier"
+    },
+    {
+      "id": "u.tables.roles.guard",
+      "text": "guard"
+    },
+    {
+      "id": "u.tables.roles.prison_guard",
+      "text": "prison guard"
+    },
+    {
+      "id": "u.tables.roles.security_guard",
+      "text": "security guard"
+    },
+    {
+      "id": "u.tables.roles.security",
+      "text": "security"
+    },
+    {
+      "id": "u.tables.roles.bouncer",
+      "text": "bouncer"
+    },
+    {
+      "id": "u.tables.roles.dispatch",
+      "text": "dispatch"
+    },
+    {
+      "id": "u.tables.roles.dispatcher",
+      "text": "dispatcher"
+    },
+    {
+      "id": "u.tables.roles.operator",
+      "text": "operator"
+    },
+    {
+      "id": "u.tables.roles.pilot",
+      "text": "pilot"
+    },
+    {
+      "id": "u.tables.roles.driver",
+      "text": "driver"
+    },
+    {
+      "id": "u.tables.roles.cashier",
+      "text": "cashier"
+    },
+    {
+      "id": "u.tables.roles.clerk",
+      "text": "clerk"
+    },
+    {
+      "id": "u.tables.roles.teller",
+      "text": "teller"
+    },
+    {
+      "id": "u.tables.roles.bank_teller",
+      "text": "bank teller"
+    },
+    {
+      "id": "u.tables.roles.bartender",
+      "text": "bartender"
+    },
+    {
+      "id": "u.tables.roles.waiter",
+      "text": "waiter"
+    },
+    {
+      "id": "u.tables.roles.waitress",
+      "text": "waitress"
+    },
+    {
+      "id": "u.tables.roles.customer",
+      "text": "customer"
+    },
+    {
+      "id": "u.tables.roles.shopkeeper",
+      "text": "shopkeeper"
+    },
+    {
+      "id": "u.tables.roles.owner",
+      "text": "owner"
+    },
+    {
+      "id": "u.tables.roles.manager",
+      "text": "manager"
+    },
+    {
+      "id": "u.tables.roles.boss",
+      "text": "boss"
+    },
+    {
+      "id": "u.tables.roles.worker",
+      "text": "worker"
+    },
+    {
+      "id": "u.tables.roles.mechanic",
+      "text": "mechanic"
+    },
+    {
+      "id": "u.tables.roles.attendant",
+      "text": "attendant"
+    },
+    {
+      "id": "u.tables.roles.salesman",
+      "text": "salesman"
+    },
+    {
+      "id": "u.tables.roles.dealer",
+      "text": "dealer"
+    },
+    {
+      "id": "u.tables.roles.doctor",
+      "text": "doctor"
+    },
+    {
+      "id": "u.tables.roles.nurse",
+      "text": "nurse"
+    },
+    {
+      "id": "u.tables.roles.paramedic",
+      "text": "paramedic"
+    },
+    {
+      "id": "u.tables.roles.reporter",
+      "text": "reporter"
+    },
+    {
+      "id": "u.tables.roles.news_anchor",
+      "text": "news anchor"
+    },
+    {
+      "id": "u.tables.roles.anchor",
+      "text": "anchor"
+    },
+    {
+      "id": "u.tables.roles.announcer",
+      "text": "announcer"
+    },
+    {
+      "id": "u.tables.roles.host",
+      "text": "host"
+    },
+    {
+      "id": "u.tables.roles.radio_host",
+      "text": "radio host"
+    },
+    {
+      "id": "u.tables.roles.dj",
+      "text": "dj"
+    },
+    {
+      "id": "u.tables.roles.caller",
+      "text": "caller"
+    },
+    {
+      "id": "u.tables.roles.voice",
+      "text": "voice"
+    },
+    {
+      "id": "u.tables.roles.man",
+      "text": "man"
+    },
+    {
+      "id": "u.tables.roles.woman",
+      "text": "woman"
+    },
+    {
+      "id": "u.tables.roles.guy",
+      "text": "guy"
+    },
+    {
+      "id": "u.tables.roles.girl",
+      "text": "girl"
+    },
+    {
+      "id": "u.tables.roles.boy",
+      "text": "boy"
+    },
+    {
+      "id": "u.tables.roles.kid",
+      "text": "kid"
+    },
+    {
+      "id": "u.tables.roles.old_man",
+      "text": "old man"
+    },
+    {
+      "id": "u.tables.roles.old_woman",
+      "text": "old woman"
+    },
+    {
+      "id": "u.tables.roles.homeless_man",
+      "text": "homeless man"
+    },
+    {
+      "id": "u.tables.roles.pedestrian",
+      "text": "pedestrian"
+    },
+    {
+      "id": "u.tables.roles.passerby",
+      "text": "passerby"
+    },
+    {
+      "id": "u.tables.roles.local",
+      "text": "local"
+    },
+    {
+      "id": "u.tables.roles.neighbor",
+      "text": "neighbor"
+    },
+    {
+      "id": "u.tables.roles.neighbour",
+      "text": "neighbour"
+    },
+    {
+      "id": "u.tables.roles.tourist",
+      "text": "tourist"
+    },
+    {
+      "id": "u.tables.roles.stranger",
+      "text": "stranger"
+    },
+    {
+      "id": "u.tables.roles.hostage",
+      "text": "hostage"
+    },
+    {
+      "id": "u.tables.roles.inmate",
+      "text": "inmate"
+    },
+    {
+      "id": "u.tables.roles.prisoner",
+      "text": "prisoner"
+    },
+    {
+      "id": "u.tables.roles.thug",
+      "text": "thug"
+    },
+    {
+      "id": "u.tables.roles.goon",
+      "text": "goon"
+    },
+    {
+      "id": "u.tables.roles.gangster",
+      "text": "gangster"
+    },
+    {
+      "id": "u.tables.roles.gang_member",
+      "text": "gang member"
+    },
+    {
+      "id": "u.tables.roles.biker",
+      "text": "biker"
+    },
+    {
+      "id": "u.tables.roles.crowd",
+      "text": "crowd"
+    },
+    {
+      "id": "u.tables.roles.everyone",
+      "text": "everyone"
+    },
+    {
+      "id": "u.tables.roles.all",
+      "text": "all"
+    }
+  ],
+  "type": "lex"
+}

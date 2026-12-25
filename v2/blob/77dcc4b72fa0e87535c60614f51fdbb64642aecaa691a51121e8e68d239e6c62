@@ -1,0 +1,64 @@
+{
+  "entries": [
+    {
+      "id": "u.tables.box_labels.features",
+      "text": "FEATURES",
+      "to": "str:u.menu.features_d88dd8"
+    },
+    {
+      "id": "u.tables.box_labels.key_valuables",
+      "text": "KEY VALUABLES",
+      "to": "str:u.menu.key_valuables_dbc86e"
+    },
+    {
+      "id": "u.tables.box_labels.security",
+      "text": "SECURITY",
+      "to": "str:u.menu.security_c3a409"
+    },
+    {
+      "id": "u.tables.box_labels.take_value",
+      "text": "TAKE VALUE",
+      "to": "str:u.menu.take_value_9b67a8"
+    },
+    {
+      "id": "u.tables.box_labels.inventory",
+      "text": "INVENTORY"
+    },
+    {
+      "id": "u.tables.box_labels.specialty",
+      "text": "SPECIALTY",
+      "to": "str:u.menu.specialty_b0da09"
+    },
+    {
+      "id": "u.tables.box_labels.style",
+      "text": "STYLE",
+      "to": "str:u.menu.style_fb2f7d"
+    },
+    {
+      "id": "u.tables.box_labels.waiver",
+      "text": "WAIVER",
+      "to": "str:u.menu.waiver_dc28a8"
+    },
+    {
+      "id": "u.tables.box_labels.sell_value",
+      "text": "SELL VALUE",
+      "to": "str:u.menu.sell_value_1c93fb"
+    },
+    {
+      "id": "u.tables.box_labels.specialist",
+      "text": "SPECIALIST",
+      "to": "str:u.menu.specialist_25f3ee"
+    },
+    {
+      "id": "u.tables.box_labels.rating",
+      "text": "RATING",
+      "to": "str:u.menu.rating_8a79bb"
+    },
+    {
+      "id": "u.tables.box_labels.stash_total",
+      "text": "STASH TOTAL",
+      "to": "str:u.menu.stash_total_685e0c"
+    }
+  ],
+  "type": "lex"
+}
